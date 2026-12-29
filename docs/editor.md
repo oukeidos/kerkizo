@@ -8,6 +8,8 @@ Open a subtitle file, a video with audio, or a saved document from the start scr
 
 For a single SRT opened directly, the editor asks before the first overwrite. Adding media, notes, bookmarks or unapplied text requires a work document. Replacing the track revokes permission to overwrite the previous input. Adding or replacing tracks and changing media reset undo history. When exporting every track, select an empty directory.
 
+Pasted line breaks follow the original SRT's LF or CRLF convention. Before replacing the file, Kerkizo reads the generated SRT back and checks its displayed text and cue times. If a NUL character prevents opening a file, check the indicated line and column, verify the source encoding and correct a copy in UTF-8.
+
 To open an existing project, select its `project.toml` and choose a unit. The new-project dialog takes a video and a [workspace registry](usage.md#start-a-project). The editor creates the project folders automatically. The ID `main` identifies a film in that dialog. Other episode IDs create a series. A standalone window can also transfer tracks into an empty registered unit. Assign roles in track order, for example `transcript`, `translation:t0` and `other`. Save the original window separately if needed.
 
 ## Keyboard shortcuts
@@ -43,7 +45,7 @@ Select a row or the corresponding block below the spectrum. Ctrl+click toggles i
 | Shift | A negative offset moves the selection earlier. A positive offset moves it later. Internal gaps and durations are preserved. |
 | Delete | Review the count, intervals and affected links before confirming. |
 
-In a time field the arrows or wheel step by 10 ms. Shift changes the step to 100 ms, Ctrl to 1 ms and Alt to one video frame. Esc closes a preview without applying changes. Use the undo and redo arrows next to the file controls for applied edits.
+In a time field the arrows or wheel step by 10 ms. Shift changes the step to 100 ms, Ctrl to 1 ms and Alt to one video frame. Esc closes a preview without applying changes. Use the undo and redo arrows next to the file controls for applied edits. While a cue has unapplied changes, the toolbar's Undo discards those changes and Redo is disabled. Press Ctrl+Enter to keep the changes.
 
 Splitting a cue preserves its relationship to the other track as a group. Merging combines links without rewriting text or timing on the opposite track. Splitting both sides does not establish one-to-one correspondence. Check partial quotes that cross a split or whose original text can no longer be located.
 
@@ -64,6 +66,8 @@ The detail view keeps the playhead near 42% of the width. The overview shows the
 3. Select a cue and edit placement. Check the number of style users before changing a shared style. Clone the style to isolate a single cue. For signs, specify a separate SRT interval, a join, an insertion or an omission. Record the rationale. SRT shortening and output-only timing leave ASS unchanged.
 4. Compare both previews with the source. The optional Japanese source overlay is for review only. It is excluded from exports and review clips. Comments may apply to both formats or just one.
 5. Save and export each format separately. Adding a profile to a v1 document requires a new v2 file. A project export is a preview until the corresponding `final` command succeeds.
+
+**Wrapping.** An imported ASS file without `WrapStyle` uses smart wrapping (0). Existing documents retain their saved setting. If an older import clips long lines, compare its wrapping with the original ASS before delivery.
 
 **Placement.** Pause on a visible cue and enable ASS position adjustment. Drag the lettering to move it, or drag from another point to set an alignment anchor. Inspect the collision overlay and check simultaneous cues for clipping. Verify the result at the target resolution with the intended fonts.
 

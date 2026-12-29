@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Protected unapplied subtitle text and timing from Redo, including after draft recovery.
+- Rejected NUL characters before editing, normalized pasted line breaks and verified the text and timing of standalone SRT files before overwriting them.
+- Fixed split and merge on newly added standalone tracks. Preserved automatic wrapping when importing ASS files without an explicit `WrapStyle`.
 - Fixed missed rechecks for comments and answers after subtitle splits or merges and made each recheck point to the latest relevant edit.
 
 ## 0.1.0 · 2026-12-29

@@ -23,6 +23,21 @@ def test_roundtrip():
             ass.read(bad)
 
 
+@pytest.mark.parametrize("wrap", [None, "0", "1", "2", "3"])
+def test_ass_wrap_style_roundtrip(wrap):
+    s = sample()
+    assert s["presentation"]["info"]["WrapStyle"] == "2"
+    raw = projection.project(s, "ass")[0]
+    header = b"WrapStyle: 2\n"
+    source = raw.replace(header, f"WrapStyle: {wrap}\n".encode() if wrap else b"")
+    imported = ass.read(source)
+    expected = wrap if wrap is not None else "0"
+    assert imported["presentation"]["info"]["WrapStyle"] == expected
+    assert imported["presentation"]["source"]["raw"].encode() == source
+    output = projection.project(imported, "ass")[0]
+    assert output == raw.replace(header, f"WrapStyle: {expected}\n".encode())
+
+
 def test_edge():
     s = sample()
     c = s["tracks"][0]["cues"][0]

@@ -215,6 +215,9 @@ def inspect(raw):
         or not styles
     ):
         issue(0, "incomplete ASS", True)
+    # An omitted ASS WrapStyle uses smart wrapping. New profiles instead
+    # default to explicit line breaks only, which can clip imported dialogue.
+    info.setdefault("WrapStyle", "0")
     p["info"].update(info)
     if report["status"] == "editable":
         try:

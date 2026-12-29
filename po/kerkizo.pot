@@ -2278,6 +2278,10 @@ msgstr ""
 msgid "My comment"
 msgstr ""
 
+#, python-brace-format
+msgid "NUL character on line {line}, column {column}. Check the encoding and correct a copy of the file."
+msgstr ""
+
 msgid "Name a saved version ·  "
 msgstr ""
 

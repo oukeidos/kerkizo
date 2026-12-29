@@ -249,6 +249,21 @@ def stored_render(t):
     return legacy
 
 
+def check_nul(value, *, context=""):
+    # GTK text buffers stop at the first NUL even when given a longer string.
+    pos = value.find("\0")
+    if pos >= 0:
+        raise ValueError(
+            context
+            + tr(
+                "NUL character on line {line}, column {column}. Check the encoding and correct a copy of the file."
+            ).format(
+                line=value.count("\n", 0, pos) + 1,
+                column=pos - value.rfind("\n", 0, pos),
+            )
+        )
+
+
 def render(t, *, legacy=False):
     fmt = t["serialization"]
     blocks = []
@@ -288,6 +303,7 @@ def export(t, path, *, editor_turn=None):
 
 def import_srt(raw, tid, lang, role, source=None):
     normalized = raw.decode("utf-8-sig").replace("\r\n", "\n")
+    check_nul(normalized)
     value = normalized.rstrip("\n")
     fmt = dict(
         bom=raw.startswith(b"\xef\xbb\xbf"),

@@ -1,5 +1,6 @@
 """Exercise desktop windows with disposable data on a GTK display."""
 
+import json
 import os
 import subprocess
 import sys
@@ -26,11 +27,27 @@ with tempfile.TemporaryDirectory() as temp:
     assert app.home is None and len(app.get_windows()) == 1
     app.get_windows()[0].close()
     print("Welcome, blank and SRT OK")
+    broken = root / "invalid.srt"
+    raw = sample.read_bytes().replace("아침".encode(), b"Alice\0 and Bob")
+    broken.write_bytes(raw)
+    assert app.open_file(broken) is None
+    assert "NUL" in app.message.get_text() and broken.read_bytes() == raw
+    print("Unsafe SRT rejected without truncating the original OK")
     ed = app.launch(options([]))
     assert app.get_accels_for_action("win.import")
     ed.files.track(sample, "ja", True)
     ed.files.track(None, "ko")
     assert ed.track.get_active() == 1 and len(ed.s.state["tracks"]) == 2
+    ed.files.track(sample, "ko")
+    ed.list.select_row(ed.list.get_row_at_index(0))
+    for button, count in ((ed.split_cue, 2), (ed.merge_cue, 1)):
+        assert button.is_sensitive()
+        button.emit("clicked")
+        assert ed.cue_dialog and ed.cue_dialog.accept.is_sensitive()
+        ed.cue_dialog.accept.emit("clicked")
+        assert len(ed.current()["cues"]) == count
+    assert ed.form()[2] == "아\n침"
+    print("Split and merge after standalone import OK")
     dest = root / "out"
     dest.mkdir()
     ed.files.export_all(dest)
@@ -81,6 +98,9 @@ with tempfile.TemporaryDirectory() as temp:
     put(draft.body, "미저장")
     draft.flush()
     assert draft.win.get_title().startswith("*")
+    assert not draft.redo_button.is_sensitive()
+    draft.redo_button.emit("clicked")
+    assert draft.form()[2] == "미저장" and draft.pending
     draft.win.close()
     draft.question_close.emit("response", Gtk.ResponseType.CANCEL)
     assert not draft.closed
@@ -105,6 +125,8 @@ os._exit(0)
     path, info = next(local.drafts())
     recovered = app.restore(path, info)
     assert recovered.form()[2] == "미저장"
+    recovered.undo(True)
+    assert recovered.form()[2] == "미저장" and recovered.pending
     recovered.win.close()
     recovered.question_close.emit("response", Gtk.ResponseType.NO)
     assert recovered.closed and not path.exists()
@@ -172,6 +194,11 @@ os._exit(0)
     ed.selection = [ed.current()["cues"][0]["cue_id"]]
     ed.refresh()
     put(ed.body, "한글로 변경")
+    ed.flush()
+    assert not ed.redo_button.is_sensitive()
+    ed.redo_button.emit("clicked")
+    assert ed.pending and ed.form()[2] == "한글로 변경"
+    assert json.loads(ed.s.file.read_bytes())["ui"]["pending"] == ed.pending
     for action in ("delete", "merge", "up", "down"):
         try:
             ed.action(action)
@@ -181,6 +208,15 @@ os._exit(0)
             raise AssertionError(action)
         assert ed.pending and ed.form()[2] == "한글로 변경"
     ed.action("edit")
+    ed.undo(False)
+    assert ed.redo_button.is_sensitive()
+    put(ed.body, "새 입력")
+    assert not ed.redo_button.is_sensitive()
+    ed.undo(True)
+    assert ed.pending and ed.form()[2] == "새 입력"
+    ed.undo(False)
+    ed.redo_button.emit("clicked")
+    assert not ed.pending and ed.form()[2] == "한글로 변경"
     ed.win.lookup_action("save").activate(None)
     prompt = next(
         w

@@ -26,6 +26,8 @@ Open this repository in your coding agent and ask it to set things up.
 
 The [installation guide](docs/usage.md#install) covers the dependencies. Your agent can check the installation with `./kerkizo help --json`. The [27-second exercise](examples/README.md#lantern-point) uses an original illustration and locally synthesized speech. You can try it without any client files.
 
+You can also open a single SRT, edit a cue and press **Ctrl+Enter** to apply it. **Ctrl+S** asks before the first overwrite. See the [editor guide](docs/editor.md#files-and-projects) for file checks and [how to resume an interrupted save](docs/editor.md#saving-and-recovery).
+
 ## From footage to finished subtitles
 
 You’re a professional subtitler working from English into Spanish. An independent producer hires you to subtitle *Lantern Point*, a short documentary about a retired lighthouse keeper. It’s been selected for a festival. The Spanish SRT is due in a week.

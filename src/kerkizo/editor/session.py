@@ -9,7 +9,7 @@ from pathlib import Path
 from .. import document, inspection
 from ..api import core
 from ..environment import full_verify
-from ..formats import bounds, digest, encode, export, text, uid, window
+from ..formats import bounds, check_nul, digest, encode, export, text, uid, window
 from ..i18n import tr
 from ..presentation import adjust_lines
 from ..protection import check_fields
@@ -21,10 +21,28 @@ from .draft import pack
 from .targets import validate_target
 
 
+def normalize_newlines(value):
+    return value.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def check_editor_text(state, ui):
+    # Older snapshots can legitimately be part of a project's history. Only
+    # check text being loaded for editing, never rewrite historical bytes.
+    for track in state["tracks"]:
+        for number, cue in enumerate(track["cues"], 1):
+            for line in cue["lines"]:
+                if "\0" in line["text"]:
+                    check_nul(text(cue), context=f"{track['track_id']} #{number} · ")
+    if pending := ui.get("pending"):
+        check_nul(pending[2])
+
+
 def lines(value):
-    if not all(s.strip() for s in value.split("\n")):
+    check_nul(value)
+    parts = normalize_newlines(value).split("\n")
+    if not all(s.strip() for s in parts):
         raise ValueError(tr("Blank lines can only be saved in drafts"))
-    return [dict(text=s) for s in value.split("\n")]
+    return [dict(text=s) for s in parts]
 
 
 def edit_cue(cue, value, dialogue, left, right):
@@ -269,6 +287,7 @@ class Session(Lookup):
             key = uid()
         if not self.base["tracks"]:
             raise ValueError(tr("No tracks"))
+        check_editor_text(self.base, self.ui)
         if any(
             bounds(c)[1] > self.limit for t in self.base["tracks"] for c in t["cues"]
         ):
@@ -358,6 +377,7 @@ class Session(Lookup):
                     view.pop("auto_anchor")
                     view.update(anchor=None, note="")
             if old["base"] == self.base:
+                check_editor_text(old["state"], old["ui"])
                 self.state, self.notes, self.ui = old["state"], old["notes"], old["ui"]
                 if self.saving:
                     self.commit()
@@ -414,9 +434,20 @@ class Session(Lookup):
             ):
                 raise ValueError(tr("Choose a new path for standalone v2"))
         elif path.suffix.lower() == ".srt" and self.simple():
-            from ..formats import render
+            from ..formats import displayed, import_srt, render, require
 
-            data = render(self.state["tracks"][0])
+            track = self.state["tracks"][0]
+            data = render(track)
+            # Validate the actual standalone file before replacing the original.
+            parsed = import_srt(data, track["track_id"], track["language"], "other")
+            require(
+                len(track["cues"]) == len(parsed["cues"])
+                and all(
+                    bounds(a) == bounds(b) and displayed(a) == text(b)
+                    for a, b in zip(track["cues"], parsed["cues"])
+                ),
+                "noncanonical SRT",
+            )
         else:
             raise ValueError(tr("Use .subwork for video, notes or multiple tracks"))
         self.expected = document.replace_file(path, data, expected)
@@ -777,6 +808,13 @@ class Session(Lookup):
         c = selected[0] if selected else None
         result = []
         parents = nxt["lineage"].setdefault(track["track_id"], [])
+        # Standalone tracks appended after opening have no saved ancestors.
+        base_ids = set()
+        if kind in ("split", "merge"):
+            for original in self.base["tracks"]:
+                if original["track_id"] == track["track_id"]:
+                    base_ids = {cue["cue_id"] for cue in original["cues"]}
+                    break
 
         def make(left, right, content, old):
             child = dict(
@@ -788,7 +826,7 @@ class Session(Lookup):
             for x in old:
                 k = x["cue_id"]
                 sources = {p["parent_id"] for p in parents if p["child_id"] == k}
-                if any(z["cue_id"] == k for z in self.base["tracks"][t]["cues"]):
+                if k in base_ids:
                     sources.add(k)
                 for src in sorted(sources):
                     pair = dict(parent_id=src, child_id=child["cue_id"])

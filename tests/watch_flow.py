@@ -121,6 +121,39 @@ with sandbox() as root:
     assert bounds(core("open", unit)["snapshot"]["tracks"][1]["cues"][0]) == (20, 810)
     print("Time entry apply, save, cancel and confirm quote refresh OK")
     ed.win.close()
+    sample = root / "paste.srt"
+    original = b"1\n00:00:00,000 --> 00:00:01,000\nOriginal\n"
+    sample.write_bytes(original)
+    ed = app.open_file(sample)
+    ed.list.select_row(ed.list.get_row_at_index(0))
+    ed.body.grab_focus()
+    subprocess.run(
+        ["xdotool", "windowfocus", str(ed.win.get_surface().get_xid())], check=True
+    )
+    settle()
+    ed.body.get_clipboard().set("One\r\nTwo")
+    key("ctrl+a")
+    key("ctrl+v")
+    assert ed.form()[2] == "One\nTwo" and ed.pending
+    ed.flush()
+    ed.canvas.grab_focus()
+    key("ctrl+y")
+    assert ed.form()[2] == "One\nTwo" and ed.pending
+    ed.action("edit")
+    ed.files.save()
+    confirm = next(
+        w
+        for w in Gtk.Window.list_toplevels()
+        if w.get_transient_for() == ed.win and w.get_visible()
+    )
+    confirm.get_child().get_last_child().emit("clicked")
+    assert sample.read_bytes() == original.replace(b"Original", b"One\nTwo")
+    ed.win.close()
+    ed = app.open_file(sample)
+    ed.list.select_row(ed.list.get_row_at_index(0))
+    assert ed.form()[2] == "One\nTwo"
+    ed.win.close()
+    print("Clipboard CRLF, redo shortcut, overwrite and reopen OK")
     f = root / "long.srt"
     f.write_text(
         "".join(

@@ -8,7 +8,39 @@ from turn_fixtures import change
 
 from kerkizo.api import core
 from kerkizo.editor.links import quote_notice
-from kerkizo.formats import index, names, tracks
+from kerkizo.formats import import_srt, index, names, render, tracks
+
+
+@pytest.mark.parametrize("empty", [False, True])
+def test_standalone_added_track_lineage(tmp_path, monkeypatch, empty):
+    from test_document import new
+
+    from kerkizo.editor.session import Session
+
+    s, args, path = new(tmp_path, monkeypatch)
+    first = render(s.state["tracks"][0])
+    raw = b"1\n00:00:00,000 --> 00:00:02,000\nAB\n"
+    # Like Actions.track, append to the working copy of an open document.
+    added = import_srt(b"" if empty else raw, "t1", "en", "other")
+    s.state["tracks"].append(added)
+    if empty:
+        s.edit(1, "add", [], "AB", 0, 2000)
+    key = names(s.state["tracks"][1]["cues"])[0]
+    children = s.edit(1, "split", [key], "AB", 1000, cut=1)
+    assert len(children) == 2 and not s.state["lineage"]["t1"]
+    s.restore(False)
+    assert names(s.state["tracks"][1]["cues"]) == [key]
+    s.restore(True)
+    (merged,) = s.edit(1, "merge", children, "AB")
+    assert not s.state["lineage"]["t1"]
+    assert render(s.state["tracks"][0]) == first
+    s.write(path)
+    args.document = path
+    reopened = Session(args)
+    children = reopened.edit(1, "split", [merged], "AB", 1000, cut=1)
+    assert reopened.state["lineage"]["t1"] == [
+        dict(parent_id=merged, child_id=k) for k in children
+    ]
 
 
 @pytest.fixture

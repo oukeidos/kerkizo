@@ -26,7 +26,7 @@ from .hints import Hints
 from .inbox import Inbox
 from .player import Player
 from .save_job import SaveJob
-from .session import Session
+from .session import Session, normalize_newlines
 from .style import style
 from .targets import SCOPES, scope_of
 from .timeline import Timeline
@@ -142,7 +142,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             tr("Undo subtitle edit · Ctrl+Z"),
             lambda: self.guard(lambda: self.undo(False)),
         )
-        icon_button(
+        self.redo_button = icon_button(
             top,
             "edit-redo",
             tr("Redo subtitle edit · Ctrl+Y"),
@@ -897,7 +897,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
         return [
             raw_time(self.left),
             raw_time(self.right),
-            string(self.body),
+            normalize_newlines(string(self.body)),
             bool(self.dialogue.get_active()),
         ]
 
@@ -1464,6 +1464,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
         n = len(self.selection)
         one = n == 1
         free = not self.pending
+        self.update_redo()
         self.new_cue.set_sensitive(free or not n)
         self.edit_cue.set_sensitive(one)
         self.edit_cue.set_label(
@@ -1701,9 +1702,19 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
         )
         w.present()
 
+    def update_redo(self):
+        self.redo_button.set_sensitive(not self.pending and bool(self.s.redo))
+
     def undo(self, forward):
         if self.blind:
             self.status.set_text(tr("Reveal candidates first."))
+            return
+        # Only an explicit Undo may revert an unapplied form. Shortcuts can
+        # still arrive when the toolbar button is disabled.
+        if forward and self.pending:
+            self.status.set_text(tr("Apply or undo the text draft first"))
+            return
+        if forward and not self.s.redo:
             return
         if not self.pending:
             self.s.restore(forward, persist=False)
@@ -1723,6 +1734,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             raise ValueError(tr("Close the change preview first"))
         self.capture_ui()
         self.save_job = job = SaveJob(self.s, path, expected)
+        self.update_redo()
         if track_patch:
             job.worker._track_patch = track_patch
         self.committing = True
@@ -1740,6 +1752,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             repeat, self.repeat_save = self.repeat_save, False
             ok = future.exception() is None
             job.merge(self.s, ok)
+            self.update_redo()
             self.commit_controls()
             if not ok:
                 self.changed = True

@@ -2277,6 +2277,10 @@ msgstr "候補複数"
 msgid "My comment"
 msgstr "自分のコメント"
 
+#, python-brace-format
+msgid "NUL character on line {line}, column {column}. Check the encoding and correct a copy of the file."
+msgstr "{line} 行 {column} 列に NUL 文字があります。文字コードを確認し、ファイルのコピーを修正してください。"
+
 msgid "Name a saved version ·  "
 msgstr "保存版に名前を付ける ·  "
 
