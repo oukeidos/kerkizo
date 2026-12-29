@@ -2,7 +2,7 @@
 
 **Review and revise subtitles with your AI coding agent in one shared project.**
 
-Kerkizo grew out of subtitling films with Codex and the latest frontier models. Each round of review meant creating and tracking temporary files for drafts, questions, replies and corrections. Even a short answer had to be matched to the right line in the right draft.
+Kerkizo grew out of subtitling films with coding agents powered by the latest frontier models. Each round of review meant creating and tracking temporary files for drafts, questions, replies and corrections. Even a short answer had to be matched to the right line in the right draft.
 
 ![Kerkizo showing a lighthouse scene and a listening question. The translator has selected “Fifteen seconds” and added a note from the field log.](docs/images/lantern-point.png)
 
