@@ -95,6 +95,31 @@ def exercise(root):
     print(
         "Single save during another process read, bounded lock wait and further edits OK"
     )
+    # Retyping the saved text after a concurrent edit must leave only a note
+    # to submit, even though the in-flight snapshot had a different SRT hash.
+    gate.clear()
+    with patch.object(SaveJob, "run", delayed):
+        put(e.body, "원복할 문구")
+        e.files.save()
+        try:
+            assert e.committing
+            put(e.body, "저장 중 변경")
+            e.action("edit")
+        finally:
+            gate.set()
+        pump(lambda: not e.committing)
+    put(e.body, "원복할 문구")
+    e.action("edit")
+    assert not e.s.dirty()
+    e.scope.set_active(0)
+    put(e.note, "상대 자막 확인")
+    e.addnote()
+    e.files.save()
+    e.files.save()
+    pump(lambda: not e.committing)
+    assert not e.s.dirty() and len(core("history", u)) == 6
+    assert [n["memo"] for n in core("comments", u)] == ["상대 자막 확인"]
+    print("Comment-only save after restoring text typed during a save OK")
     e.win.close()
     print("Project concurrent edits, undo, redo, close guard and repeat save OK")
     path = root / "single.srt"

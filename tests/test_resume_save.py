@@ -1,6 +1,7 @@
 """Exact plan resumption after GTK worker publication failures."""
 
-from unittest.mock import patch
+import errno
+from unittest.mock import Mock, patch
 
 import pytest
 from test_project_save import edit, note, record, request
@@ -87,6 +88,90 @@ def test_resume(u, at, reopen):
     s.release()
     assert core("turn", u)["owner"] == "free"
     check_batch(u)
+
+
+def fail_first_temp(s, stage, *, fail_marker=False):
+    """Fail inside persist, before linking a first response or comment."""
+    job = SaveJob(s)
+    temporary = store.tempfile.NamedTemporaryFile
+    attempted = []
+
+    def create(*args, **kwargs):
+        folder = kwargs["dir"]
+        if fail_marker and attempted and folder == s.unit / "state":
+            raise OSError(errno.ENOSPC, "disk full")
+        if not folder.is_relative_to(s.unit / "reviews"):
+            return temporary(*args, **kwargs)
+        attempted.append(folder)
+        error = OSError(errno.ENOSPC, "disk full")
+        if stage == "create":
+            raise error
+        f = temporary(*args, **kwargs)
+        f.write = Mock(side_effect=error)
+        return f
+
+    with (
+        patch.object(store.tempfile, "NamedTemporaryFile", create),
+        pytest.raises(OSError, match="disk full"),
+    ):
+        job.run()
+    job.merge(s, False)
+    assert s.saving and len(attempted) == 1
+    return attempted[0]
+
+
+@pytest.mark.parametrize("reopen", [False, True])
+@pytest.mark.parametrize("stage", ["create", "write"])
+def test_first_review_file_failure(u, stage, reopen):
+    s = prepare(u)
+    fail_first_temp(s, stage)
+    assert not s.outdated()
+    assert len(core("history", u)) == 1 and not core("comments", u)
+    if reopen:
+        s.turn.detach()  # No further draft write before restart.
+        s = window(u)
+    else:
+        assert s.commit()
+    check_batch(u)
+    assert not s.dirty() and not s.commit()
+    s.release()
+    assert core("turn", u)["owner"] == "free"
+
+
+def test_first_comment_file_failure(u):
+    s = window(u)
+    note(s)
+    fail_first_temp(s, "create")
+    assert not s.outdated() and not core("comments", u)
+    s.turn.detach()
+    s = window(u)
+    assert len(core("comments", u)) == 1 and not core("history", u)
+    assert not s.dirty() and not s.commit()
+    s.release()
+
+
+def test_retry_when_disk_full_also_prevents_marker_update(u):
+    s = prepare(u)
+    fail_first_temp(s, "create", fail_marker=True)
+    assert not s.outdated() and s.commit()
+    check_batch(u)
+    s.release()
+    assert core("turn", u)["owner"] == "free"
+
+
+@pytest.mark.parametrize("fail_marker", [False, True])
+def test_replaced_directory_after_failed_first_write(u, fail_marker):
+    s = prepare(u)
+    folder = fail_first_temp(s, "write", fail_marker=fail_marker)
+    assert not s.outdated()
+    folder.rename(u / "old")
+    folder.mkdir()
+    assert s.outdated()
+    with pytest.raises(ValueError, match="External change"):
+        s.commit()
+    s.release()
+    assert not prompt(u).can_restore
+    assert not core("comments", u)
 
 
 def test_later_input(u):

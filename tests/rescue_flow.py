@@ -262,7 +262,7 @@ with sandbox() as root:
     check_batch(u)
     assert e.s.dirty() and e.s.unfinished()
     assert "재개" in e.status.get_text()
-    assert string(e.body) == "미적용 본문" and string(e.note) == "추가 의견"
+    assert string(e.body) == "Unapplied text" and string(e.note) == "Another comment"
     assert e.ui["reply_input"] and e.ui["answers"]
     assert text(e.s.state["tracks"][1]["cues"][0]) == "두 번째"
     run("begin", u, fail=2)

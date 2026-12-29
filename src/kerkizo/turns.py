@@ -255,6 +255,22 @@ def check(u, editor=None, *, human=False, locked=False):
     return row
 
 
+def verify_base(u, base, plan=None):
+    if base != basis(u, base):
+        # Disk exhaustion can also prevent advancing the marker. Accept only
+        # changes proven by this batch's pinned outputs and unchanged remainder.
+        guard = (plan or {}).get("guard", {})
+        require(
+            "pins" in guard and guard.get("start") == base and can_resume(u, plan),
+            tr("External change. Keep the draft and reopen."),
+        )
+    elif plan is not None:
+        require(
+            can_resume(u, plan),
+            tr("Version changed. Inspect the interrupted save."),
+        )
+
+
 @contextmanager
 def writing(u, op, editor, plan=None):
     # Called under the short writer lock. Idle one-shot calls own that lock
@@ -265,15 +281,7 @@ def writing(u, op, editor, plan=None):
         if plan is not None and "guard" not in plan:
             plan["guard"] = start(u, plan, row["base"])
         else:
-            require(
-                row["base"] == basis(u, row["base"]),
-                tr("External change. Keep the draft and reopen."),
-            )
-            if plan is not None:
-                require(
-                    can_resume(u, plan),
-                    tr("Version changed. Inspect the interrupted save."),
-                )
+            verify_base(u, row["base"], plan)
     if plan is not None:
         plan["guard"]["start"] = row["base"]
 

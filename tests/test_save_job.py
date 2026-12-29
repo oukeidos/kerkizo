@@ -3,6 +3,7 @@ from types import SimpleNamespace
 import pytest
 from recovery import make
 from test_project_save import edit, note, record, request, session
+from test_turn import window
 
 from kerkizo.api import core
 from kerkizo.editor.save_job import SaveJob
@@ -16,6 +17,54 @@ def change(s, t=1):
     s.apply_edit(
         *s.prepare_edit(t, "edit", [c["cue_id"]], "두 번째", 0, 890), persist=False
     )
+
+
+def test_return_to_saved_text_after_background_edit(tmp_path, monkeypatch):
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path / "cache"))
+    u = make(tmp_path)
+    qid = request(u)
+    s = window(u)
+    edit(s)
+    job = SaveJob(s)
+    change(s)
+    assert job.run()
+    job.merge(s, True)
+    assert s.dirty() and text(s.state["tracks"][1]["cues"][0]) == "두 번째"
+
+    # Retype the published text, without using the undo snapshot.
+    edit(s)
+    assert not s.dirty()
+    s.restore(False)
+    assert s.dirty() and text(s.state["tracks"][1]["cues"][0]) == "두 번째"
+    s.restore(True)
+    assert not s.dirty() and not s.commit()
+    note(s)
+    record(s, qid)
+    assert s.commit()
+    s.release()
+    assert len(core("history", u)) == len(core("comments", u)) == 1
+    row = next(
+        r for r in core("open", u)["reviews"] if r["request"]["request_id"] == qid
+    )
+    assert len(row["submissions"]) == 1
+    assert core("turn", u)["owner"] == "free"
+
+
+def test_reopen_draft_with_old_srt_digest(tmp_path, monkeypatch):
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path / "cache"))
+    u = make(tmp_path)
+    s = window(u)
+    old = s.base["tracks"][1]["srt_sha256"]
+    edit(s)
+    assert s.commit()
+    # Older versions carried this derived value over from the previous base.
+    s.state["tracks"][1] = dict(s.state["tracks"][1], srt_sha256=old)
+    note(s)
+    s.release()
+    s = window(u)
+    assert s.dirty() and s.commit() and not s.dirty()
+    s.release()
+    assert len(core("history", u)) == len(core("comments", u)) == 1
 
 
 @pytest.mark.parametrize("fail", [False, True])

@@ -234,7 +234,8 @@ def still_verified(u, info):
 
 
 def persist(path, raw, replace=False, *, publication=None):
-    path.parent.mkdir(parents=True, exist_ok=True)
+    if publication is None:
+        path.parent.mkdir(parents=True, exist_ok=True)
     if not replace and path.exists():
         require(path.read_bytes() == raw, f"immutable collision {path}")
         return
@@ -1375,6 +1376,10 @@ def _save_editor(u, info, plan, checkpoint):
     checkpoint()
     if publish_patch:
         publish_patch(hook)
+    if hook and writes:
+        from .turn_proof import prepare_directories
+
+        prepare_directories(u, plan, writes, checkpoint)
     for path, raw in writes:
         persist(path, raw, publication=hook)
         stop("editor-write")

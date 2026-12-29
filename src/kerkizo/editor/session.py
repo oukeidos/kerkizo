@@ -379,6 +379,10 @@ class Session(Lookup):
             if old["base"] == self.base:
                 check_editor_text(old["state"], old["ui"])
                 self.state, self.notes, self.ui = old["state"], old["notes"], old["ui"]
+                if self.unit:
+                    from .project_save import draft_tracks
+
+                    self.state["tracks"] = draft_tracks(self.base, self.state)
                 if self.saving:
                     self.commit()
                 if self.unit:
@@ -533,15 +537,13 @@ class Session(Lookup):
 
     def outdated(self):
         if self.turn:
-            from ..turns import basis, check
+            from ..turns import check, verify_base
 
             try:
-                if check(self.turn.u, self.turn)["base"] != basis(self.turn.u):
-                    return True
+                row = check(self.turn.u, self.turn)
+                verify_base(self.turn.u, row["base"], self.saving)
                 if self.saving:
-                    from ..turns import can_resume
-
-                    return not can_resume(self.turn.u, self.saving)
+                    return False
             except (OSError, ValueError):
                 return True
         return bool(

@@ -176,14 +176,38 @@ def start(u, plan, base):
     return guard
 
 
+def prepare_directories(u, plan, writes, checkpoint):
+    """Pin new review directories before any temporary file can fail."""
+    guard = plan["guard"]
+    planned = set(guard["created"]) - guard["pins"].keys()
+    added = {}
+    try:
+        # Use validated destinations, never paths supplied by a recovery record.
+        # A new request precedes its responses in the publication order.
+        for folder in dict.fromkeys(path.parent for path, _ in writes):
+            name = str(folder.relative_to(u))
+            if name in planned:
+                folder.mkdir()  # Refuse a directory created by another writer.
+                added[name] = identity(folder, stamp(folder))
+    finally:
+        if added:
+            guard["pins"] = guard["pins"] | added
+            checkpoint()
+
+
 @contextmanager
 def pin(u, plan, path, tmp, checkpoint):
     """Record identities before publication so a restart can verify even identical bytes."""
     guard = plan["guard"]
-    previous = dict(guard["pins"])
-    for name in guard["created"]:
-        if (u / name) in path.parents:
-            previous.setdefault(name, identity(u / name, stamp(u / name)))
+    previous = guard["pins"]
+    for folder in path.parents:
+        if not folder.is_relative_to(u / "reviews"):
+            break
+        name = str(folder.relative_to(u))
+        if name in previous:
+            require(
+                previous[name] == identity(folder, stamp(folder)), changed_message()
+            )
     pins = dict(previous)
     pins[str(path.relative_to(u))] = identity(tmp, stamp(tmp))
     if path == u / "state/current.txt":

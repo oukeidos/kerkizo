@@ -1,7 +1,7 @@
 """One Save action. Only recorded answers and registered comments leave the draft."""
 
 from ..edit import decision, diff
-from ..formats import base, encode, request, require, sha, uid
+from ..formats import base, encode, request, require, sha, tracks, uid
 from ..i18n import tr
 from ..store import load, project, snapshot_reads
 from .targets import validate_target
@@ -113,12 +113,23 @@ def prepare(s):
     return dict(base=base(origin, raw), patch=patch, comments=comments, replies=replies)
 
 
+def draft_tracks(base, state):
+    """Keep local cue edits, but use the SRT digests of their saved base."""
+    published = tracks(base)
+    return [
+        dict(t, srt_sha256=published[t["track_id"]]["srt_sha256"])
+        for t in state["tracks"]
+    ]
+
+
 def rebase(base, state):
     """Carry edits made in the same window while a save was running."""
     base = dict(base)
     if "presentation" in state:
         base["presentation"] = state["presentation"]
-    return dict(base, tracks=state["tracks"], links=state["links"], lineage={})
+    return dict(
+        base, tracks=draft_tracks(base, state), links=state["links"], lineage={}
+    )
 
 
 def commit(s):
