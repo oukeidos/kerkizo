@@ -1,6 +1,6 @@
 # Kerkizo changelog
 
-## Unreleased
+## 0.1.1 · 2026-12-30
 
 - Protected unapplied subtitle text and timing from Redo, including after draft recovery.
 - Rejected NUL characters before editing, normalized pasted line breaks and verified the text and timing of standalone SRT files before overwriting them.

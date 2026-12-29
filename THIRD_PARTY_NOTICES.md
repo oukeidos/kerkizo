@@ -1,7 +1,7 @@
 # Third-party notices
 
 The MIT license in `LICENSE` covers Kerkizo's own code and documentation.
-Kerkizo 0.1.0 installs Python dependencies separately and uses libraries and
+Kerkizo 0.1.1 installs Python dependencies separately and uses libraries and
 programs supplied by the operating system. The source release and Python
 wheel do not bundle those dependencies. Each component retains its own
 copyright and license.
