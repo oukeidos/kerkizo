@@ -58,6 +58,8 @@ page = pending_details(u, base)
 
 `ask` creates a request. An empty array allows free comments. A notice provides information without a response requirement. A draft is local to its storage mechanism. A submitted response belongs to a request and a correction cites the previous submission through `supersedes`. Deferred answers, unanswered questions and decisions awaiting review have different meanings. Withdrawal only applies to unanswered questions.
 
+A deferred decision retains the language and output scope of the submission it cites. A correction can introduce a separate review item. Preserve the complete submission chain, including responses cited in later reassessments. If Kerkizo reports a missing or modified historical response, restore the original bytes under `reviews/REQUEST_ID/responses/RESPONSE_ID.json` from a verified copy and rerun `status` before finalizing.
+
 `preview` validates a proposed patch against the project, its evidence and history. `simulate` evaluates the snapshot transformation alone. `apply` records a revision, QA results and a receipt. Retrying identical bytes after an interruption can return the existing receipt. A changed payload with the same ID is rejected. After a concurrent edit or corrected response, read the new base and review heads again.
 
 A manual edit saved through the editor is already in the snapshot. A conflicting replacement needs an explicit reason and evidence. An active field lock blocks the change. A later edit to the reviewed target can reopen a decision. `trace` follows a cue and its descendants. `kerkizo.effects.attach` can bind a decision to specific before/after cue IDs and link changes for display in the comparison view.

@@ -8,16 +8,41 @@ from .formats import bounds, encode, keyed, require, sha, tracks, uid
 from .translation import cue
 
 
-def opinion_refs(unit):
+def _opinions(unit):
     for x in core("status", unit)["unprocessed"]:
         if "entry" in x:
             entry = x["entry"]
-            yield dict(
+            ref = dict(
                 kind="review",
                 response_id=x["response_id"],
                 response_sha256=x["sha256"],
                 entry_id=entry.get("note_id") or entry["answer_id"],
             )
+            yield ref, x["base"]
+
+
+def opinion_refs(unit):
+    for ref, _ in _opinions(unit):
+        yield ref
+
+
+def opinion_evidence(action, refs, base):
+    ref = action["opinion"]
+    origin = next((b for candidate, b in refs if candidate == ref), None)
+    require(origin is not None, "unknown or stale opinion")
+    if origin == base:
+        require("reassess" not in action, "reassess requires an earlier opinion")
+        return ref
+    require(
+        action.get("reassess") is True,
+        "Opinion refers to an earlier revision. Compare the original and current "
+        "cues, then set reassess=true on the edit action.",
+    )
+    return dict(
+        kind="agent",
+        locator=f"reassess/{ref['response_id']}/{ref['entry_id']}",
+        sha256=ref["response_sha256"],
+    )
 
 
 def edit(work, track, actions, *, mapping=None):
@@ -35,7 +60,7 @@ def edit(work, track, actions, *, mapping=None):
         require(not audit(s, track, {}, mapping)["issues"], "stale sample mapping")
     cues = t["cues"]
     byid = keyed(cues, "cue_id")
-    refs = list(opinion_refs(work.unit))
+    refs = list(_opinions(work.unit))
     issues, edits, links, effects = [], [], [], []
     seen = set()
     fields = {
@@ -51,14 +76,14 @@ def edit(work, track, actions, *, mapping=None):
         require(
             why.strip()
             and op in fields
-            and a.keys() <= fields[op] | {"action", "reason", "opinion"},
+            and a.keys() <= fields[op] | {"action", "reason", "opinion", "reassess"}
+            and ("reassess" not in a or a.get("opinion") is not None),
             "invalid edit",
         )
         ref = a.get("opinion")
         evidence = [dict(kind="agent", locator=f"action/{i}", sha256=sha(encode(a)))]
         if ref is not None:
-            require(ref in refs, "unknown or stale opinion")
-            evidence.append(ref)
+            evidence.append(opinion_evidence(a, refs, work.base))
         iid = f"action-{i}"
         issues.append(
             dict(

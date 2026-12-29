@@ -27,7 +27,10 @@ def produce(unit, spec):
                 recheck=work.intake["recheck"],
                 pending_summary=work.intake["brief"]["pending_summary"],
                 opinion_refs=list(opinion_refs(unit)),
-                opinions=work.opinions,
+                opinions=[
+                    dict(row, requires_reassessment=row["base"] != work.base)
+                    for row in work.opinions
+                ],
                 manual=work.manual_changes,
             )
         if op == "publish":

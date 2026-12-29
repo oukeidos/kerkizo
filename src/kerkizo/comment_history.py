@@ -2,7 +2,7 @@
 
 from copy import deepcopy
 
-from .formats import bounds, canonical, index, names, sha
+from .formats import bounds, canonical, index, names, require, sha
 
 
 def collect_notes(rows, request, origin, head, files, cues):
@@ -43,6 +43,16 @@ def signatures(entries, rid, digest, previous):
     return current
 
 
+def review_token(ev):
+    """Identify the original submission, including a later reassessment."""
+    if ev["kind"] == "review":
+        return ev["response_id"], ev["entry_id"], ev["response_sha256"]
+    if ev["kind"] == "agent" and ev.get("locator", "").startswith("reassess/"):
+        parts = ev["locator"].split("/")
+        require(len(parts) == 3 and ev.get("sha256"), "invalid reassessment evidence")
+        return parts[1], parts[2], ev["sha256"]
+
+
 def decisions(past):
     # History is ordered newest first. Only a matching submission hash counts.
     decisions = {}
@@ -63,14 +73,8 @@ def decisions(past):
                 decision = "resolved"
                 why, closing = closed[key]
             for ev in issue["evidence"]:
-                if ev["kind"] == "review":
-                    token = ev["response_id"], ev["entry_id"], ev["response_sha256"]
-                elif ev["kind"] == "agent" and ev.get("locator", "").startswith(
-                    "reassess/"
-                ):
-                    _, rid, nid = ev["locator"].split("/")
-                    token = rid, nid, ev["sha256"]
-                else:
+                token = review_token(ev)
+                if token is None:
                     continue
                 decisions.setdefault(
                     token,

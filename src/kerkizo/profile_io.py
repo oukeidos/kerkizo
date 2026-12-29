@@ -195,12 +195,12 @@ def verify_outputs(u, plan, name):
                 )
 
 
-def release(op, u, s, ref, reviews, past, read, policy, data, verify):
+def release(op, u, s, ref, reviews, past, read, policy, data, verify, *, cited=None):
     from .store import persist
 
     name, fmt = data
     p = checked(s, name, fmt)
-    report = output_review.status(s, reviews, past, read, policy, fmt)
+    report = output_review.status(s, reviews, past, read, policy, fmt, cited=cited)
     raw = None
     config = profile(u, p["body"])
     if not report.get("invalid"):

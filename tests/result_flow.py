@@ -64,7 +64,7 @@ with sandbox() as root:
         if w.get_visible() and w.get_title() == tr("Decision and changes")
     )
     (view,) = find(saved, Gtk.TextView)
-    assert "첫째 변경" in string(view) and "둘째 변경" in string(view)
+    assert "First change" in string(view) and "Second change" in string(view)
     click(saved, tr("Close"))
     click(ed.mail_box, tr("Review results"))
     assert (
@@ -117,22 +117,22 @@ with sandbox() as root:
         win, view = compare(card)
         body = string(view)
         for phrase in (
-            "표현 확인",
-            "말투 수정",
+            "Check wording",
+            "Adjust tone",
             tr("Start") + " +50ms",
             tr("End") + " -100ms",
             tr("   · Linked cues"),
-            "첫째 변경",
+            "First change",
             "朝だ",
             tr(
                 "Items were handled together. Only related changes are shown. Individual reasons cannot be separated."
             ),
         ):
             assert phrase in body, body
-        assert "둘째 변경" not in body
+        assert "Second change" not in body
         click(win, tr("All changes saved together · {count}").format(count=3))
         click(win, tr("Next"))
-        assert "둘째 변경" in string(view) and "첫째 변경" not in string(view)
+        assert "Second change" in string(view) and "First change" not in string(view)
         click(win, tr("Previous"))
         click(win, tr("Related changes · {count}").format(count=2))
         assert string(view) == body
@@ -141,9 +141,11 @@ with sandbox() as root:
     assert string(ed.note) == "작성 중인 메모"
     ed.reset_note()
     win, view = compare(cards["keep"][1])
-    assert "기존 표현 유지" in string(view) and tr("Before change") not in string(view)
+    assert "Retain the wording" in string(view) and tr("Before change") not in string(
+        view
+    )
     click(win, tr("All changes saved together · {count}").format(count=3))
-    assert "둘째 변경" in string(view)
+    assert "Second change" in string(view)
     click(win, tr("Request another review"))
 
     def request():
@@ -154,7 +156,7 @@ with sandbox() as root:
         )
 
     dialog = request()
-    assert any("유지할까요" in w.get_text() for w in find(dialog, Gtk.Label))
+    assert any("Keep it" in w.get_text() for w in find(dialog, Gtk.Label))
     (field,) = find(dialog, Gtk.TextView)
     put(field, "재청취 부탁")
     click(dialog, tr("Close draft"))
@@ -169,8 +171,8 @@ with sandbox() as root:
         next(pair for pair in ed.entries if pair[1].get("item_id") == "second")
     )
     win, view = compare(ed.mail_box)
-    assert "두 번째 표현" in string(view) and "둘째 변경" in string(view)
-    assert "첫째 변경" not in string(view) and "朝だ" not in string(view)
+    assert "Second phrase" in string(view) and "Second change" in string(view)
+    assert "First change" not in string(view) and "朝だ" not in string(view)
     click(win, tr("▶ At decision time"))
     assert ed.region == (1000, 2000, False) and not win.get_visible()
     pump(lambda: ed.region is None)

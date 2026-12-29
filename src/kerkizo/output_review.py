@@ -261,7 +261,7 @@ def adjust(s, out, edges=()):
     out["presentation"] = p
 
 
-def status(s, reviews, past, read, config, fmt):
+def status(s, reviews, past, read, config, fmt, *, cited=None):
     from .finalization import track_status
     from .projection import project
 
@@ -274,7 +274,7 @@ def status(s, reviews, past, read, config, fmt):
         if tr["role"] == "reference" and any(c["cue_id"] in refs for c in tr["cues"]):
             tids.append(tid)
     for tid in tids:
-        r = track_status(s, reviews, past, tid, read, config, fmt=fmt)
+        r = track_status(s, reviews, past, tid, read, config, fmt=fmt, cited=cited)
         for field, items in r.items():
             if tid not in members and field not in (
                 "deferred",

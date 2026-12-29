@@ -28,7 +28,13 @@ from . import (
     rounds,
 )
 from .agent import evidence, handoff, qa, status
-from .comment_history import annotate, collect_notes, resolve_notes, signatures
+from .comment_history import (
+    annotate,
+    collect_notes,
+    resolve_notes,
+    review_token,
+    signatures,
+)
 from .edit import actor_of, apply, reverse, verify_inverse
 from .environment import full_verify
 from .finalization import track_status
@@ -477,10 +483,19 @@ def _read_review(raw, kind):
     return value, fingerprint
 
 
-def chain(s, cues, q, fingerprint, files):
+def chain(s, cues, q, fingerprint, files, cited=None):
     successors = {}
+    items = {i["item_id"]: i for i in q["items"]} if cited else {}
     for r, digest_value in files:
         entries = response_entries(s, cues, q, fingerprint, r)
+        # Preserve the exact original target of a cited entry. A correction
+        # can break decision carry-over without changing the earlier evidence.
+        if cited:
+            for key, entry in entries.items():
+                token = r["response_id"], key, digest_value
+                if token in cited:
+                    target = items[entry["item_id"]] if "item_id" in entry else entry
+                    cited[token] = q["base"], target, entry
         prev = r.get("supersedes")
         require(
             r["status"] == "submitted" and prev not in successors, "response branch"
@@ -532,7 +547,7 @@ def review_origin(u, rid, current, proof):
     return origin, ref, cues
 
 
-def collect(u, s, revs, extra=None, notes=None):
+def collect(u, s, revs, extra=None, notes=None, *, cited=None):
     submitted = set()
     reviews = []
     entries = {}
@@ -577,7 +592,7 @@ def collect(u, s, revs, extra=None, notes=None):
             )
             submitted.add(k)
         head, current, fingerprints = chain(
-            origin, cues, q, fingerprint, parsed.values()
+            origin, cues, q, fingerprint, parsed.values(), cited
         )
         if notes is not None:
             collect_notes(notes, q, origin, head, parsed, cues)
@@ -615,19 +630,26 @@ def collect(u, s, revs, extra=None, notes=None):
     return entries, reviews
 
 
-def check_history(past, reviews):
-    for p in past:
+def check_history(past, cited):
+    earlier = set()
+    for p in reversed(past):
         for e in evidence(p):
-            if e["kind"] == "review":
-                require(
-                    any(
-                        q["request"]["base"] == p["base"]
-                        and q["submissions"].get(e["response_id"])
-                        == e["response_sha256"]
-                        for q in reviews
-                    ),
-                    "missing or modified historical response",
-                )
+            token = review_token(e)
+            if token is None:
+                continue
+            original = cited.get(token)
+            require(
+                original is not None,
+                f"missing or modified historical response {token[0]} (entry {token[1]})",
+            )
+            origin = original[0]
+            require(
+                origin == p["base"]
+                if e["kind"] == "review"
+                else origin["revision_id"] in earlier,
+                "wrong historical review base",
+            )
+        earlier.add(p["base"]["revision_id"])
 
 
 def reassessment(p, reviews):
@@ -844,20 +866,51 @@ def read_context(u, info, with_notes):
     )
     past, ever, revs, proof = history(u, s, raw)
     notes = [] if with_notes else None
-    entries, reviews = collect(u, s, revs, notes=notes)
-    check_history(past, reviews)
+    cited = {
+        token: None
+        for patch in past
+        for ev in evidence(patch)
+        if (token := review_token(ev)) is not None
+    }
+    entries, reviews = collect(u, s, revs, notes=notes, cited=cited)
+    check_history(past, cited)
     original = reviews
     reviews = annotate(reviews, past, lambda rid: load(u, rid)[0])
-    return current, s, raw, past, ever, revs, notes, entries, original, reviews, proof
+    return (
+        current,
+        s,
+        raw,
+        past,
+        ever,
+        revs,
+        notes,
+        entries,
+        original,
+        cited,
+        reviews,
+        proof,
+    )
 
 
 def _locked(op, u, info, data, *, editor=False, stage=False, context=None):
     expanded = op == "handoff" and data in ("--context", "--human-changes")
     if op == "init":
         return initialize(u, info, data)
-    current, s, raw, past, ever, revs, notes, entries, original, reviews, proof = (
-        context or read_context(u, info, expanded or op in ("open", "comments"))
-    )
+    ctx = context or read_context(u, info, expanded or op in ("open", "comments"))
+    (
+        current,
+        s,
+        raw,
+        past,
+        ever,
+        revs,
+        notes,
+        entries,
+        original,
+        cited,
+        reviews,
+        proof,
+    ) = ctx
     if op in ("branch", "restore-plan", "editor-restore", "restore-apply"):
         from .commits import Journal
         from .restore_commit import branch, plan
@@ -866,19 +919,6 @@ def _locked(op, u, info, data, *, editor=False, stage=False, context=None):
         if op == "branch":
             return branch(journal, *data, info["path"])
         human = op == "editor-restore"
-        ctx = (
-            current,
-            s,
-            raw,
-            past,
-            ever,
-            revs,
-            notes,
-            entries,
-            original,
-            reviews,
-            proof,
-        )
 
         def preview(patch):
             return _locked("preview", u, info, encode(patch), editor=human, context=ctx)
@@ -1082,6 +1122,7 @@ def _locked(op, u, info, data, *, editor=False, stage=False, context=None):
             info["qa"],
             data,
             verify,
+            cited=cited,
         )
     if op in ("status", "final") and data is not None:
         if (
@@ -1096,7 +1137,7 @@ def _locked(op, u, info, data, *, editor=False, stage=False, context=None):
         ):
             raise ValueError("use profile final")
         report = track_status(
-            s, reviews, past, data, lambda rid: load(u, rid)[0], info["qa"]
+            s, reviews, past, data, lambda rid: load(u, rid)[0], info["qa"], cited=cited
         )
         if op == "status":
             return report

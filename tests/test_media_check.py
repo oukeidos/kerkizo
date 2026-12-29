@@ -161,8 +161,8 @@ def test_final_scans_once_and_rechecks_stamp(sample, monkeypatch):
     u, movie, scan = sample
     original = store.track_status
 
-    def race(*args):
-        status = original(*args)
+    def race(*args, **kwargs):
+        status = original(*args, **kwargs)
         movie.touch()
         return status
 

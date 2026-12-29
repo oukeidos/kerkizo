@@ -53,6 +53,8 @@ A changed base, response, input or configuration can invalidate a plan. After in
 
 Each edit action takes `action` and `reason`. `replace` takes a cue ID and text with optional timing and layout. `insert` requires text and both times. `keep` and `omit` identify an existing cue. `restore` reconnects a translation to checked `source_ids` and can group further `also_target_ids`. Use `decide` with `reviewed`, `omit` or `retire` to resolve individual pending items.
 
+To address feedback, copy its current `inspect.opinion_refs` object into the edit action's `opinion` field. Check `requires_reassessment` on the matching item in `opinions`, `previous` or `recheck`. For an earlier revision, compare the submitted target with the current cues and their descendants using [the review API](review-api.md#inspect-a-saved-review). Only after checking the changes, add `"reassess": true` to that action and explain the decision in `reason`. Omit this flag for current-revision feedback. If a response changes, run `inspect` again and review the new submission.
+
 ## Python sessions
 
 Set `UNIT` to the directory of a registered unit. This example checks the media description and audits the English translation in the [practice project](../examples/first-review.md). Substitute your own track ID for `en`.

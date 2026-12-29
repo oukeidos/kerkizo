@@ -2,10 +2,11 @@
 
 from .agent import status
 from .catalog import deliverable
+from .comment_history import review_token
 from .formats import require, tracks
 
 
-def track_status(s, reviews, past, tid, read, config=None, *, fmt=None):
+def track_status(s, reviews, past, tid, read, config=None, *, fmt=None, cited=None):
     catalog = tracks(s)
     require(tid in catalog, "unknown track")
     relevant = {tid}
@@ -14,7 +15,7 @@ def track_status(s, reviews, past, tid, read, config=None, *, fmt=None):
 
     owners = {}
 
-    def scope(row, target, entry=None):
+    def scope(base, target, entry=None):
         if fmt and target.get("output_format", fmt) != fmt:
             return {"!other-format"}
         if target.get("category") == "scope/unit":
@@ -22,7 +23,7 @@ def track_status(s, reviews, past, tid, read, config=None, *, fmt=None):
         ids = set(target.get("check_tracks", []))
         cues = target.get("cue_ids", [])
         if cues:
-            rid = row["request"]["base"]["revision_id"]
+            rid = base["revision_id"]
             if rid not in owners:
                 origin = s if rid == s["revision_id"] else read(rid)
                 owners[rid] = {
@@ -46,7 +47,7 @@ def track_status(s, reviews, past, tid, read, config=None, *, fmt=None):
         q = row["request"]
         items = {i["item_id"]: i for i in q["items"]}
         questions[q["request_id"]] = {
-            key for key, item in items.items() if blocks(scope(row, item))
+            key for key, item in items.items() if blocks(scope(q["base"], item))
         }
         if not row["head"]:
             continue
@@ -54,21 +55,18 @@ def track_status(s, reviews, past, tid, read, config=None, *, fmt=None):
         for entry in response["answers"] + response["notes"]:
             key = entry.get("answer_id", entry.get("note_id"))
             target = items[entry["item_id"]] if "answer_id" in entry else entry
-            ids = scope(row, target, entry)
+            ids = scope(q["base"], target, entry)
             for token in row["fingerprints"][key]["tokens"]:
                 entries[tuple(token)] = ids
 
     def deferred(issue):
         targets = []
         for ev in issue["evidence"]:
-            if ev["kind"] == "review":
-                key = (ev["response_id"], ev["entry_id"], ev["response_sha256"])
-            elif ev.get("locator", "").startswith("reassess/"):
-                _, rid, k = ev["locator"].split("/")
-                key = (rid, k, ev.get("sha256"))
-            else:
+            key = review_token(ev)
+            if key is None:
                 continue
-            targets.append(entries.get(key))
+            # A hold retains its own original scope even after a correction.
+            targets.append(scope(*cited[key]) if cited else entries.get(key))
         return not targets or any(map(blocks, targets))
 
     report = status(s, reviews, past, config)
