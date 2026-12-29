@@ -14,7 +14,7 @@ Open this repository in your coding agent and ask it to set things up.
 
 > Install Kerkizo on my Linux desktop and check that it works. Open the example from the screenshot so I can try a review.
 
-The [installation guide](docs/usage.md#install) covers the dependencies. The [27-second exercise](examples/README.md#lantern-point) uses an original illustration and locally synthesized speech. You can try it without any client files.
+The [installation guide](docs/usage.md#install) covers the dependencies. Your agent can check the installation with `./kerkizo help --json`. The [27-second exercise](examples/README.md#lantern-point) uses an original illustration and locally synthesized speech. You can try it without any client files.
 
 ## From footage to finished subtitles
 

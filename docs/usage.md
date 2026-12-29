@@ -147,7 +147,7 @@ Save your work, close all editor windows and rerun `./setup`. Reopen existing fi
 
 The document format value `subwork`, schema IDs beginning with `subwork.`, lock paths and local XDG directories remain stable. Leave recovery files in their original locations. The legacy `SUBWORK_TURN` and `SUBWORK_FULL_VERIFY` variables still work. Conflicting turn tokens prevent writes and release. The scratch helper supplies both variable names to child processes.
 
-Source installations include `./subwork` and legacy module aliases for older scripts. The wheel provides the current package and entry points. Upgrade all writers before saving newer fields. Removing fields by hand can break references and invalidate fingerprints.
+Update older scripts to call `./kerkizo` or `python -m kerkizo` and import from `kerkizo`. The former launcher and Python package alias have been removed. Existing `.subwork` files need no conversion. Upgrade all writers before saving newer fields. Removing fields by hand can break references and invalidate fingerprints.
 
 ## About the name
 

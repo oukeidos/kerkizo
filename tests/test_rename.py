@@ -8,14 +8,12 @@ from pathlib import Path
 from kerkizo.environment import full_verify
 
 
-def test_checkout_commands_keep_wire_format():
+def test_cli_and_module_keep_wire_format():
     root = Path(__file__).resolve().parents[1]
     expected = subprocess.check_output([root / "kerkizo", "capabilities"])
     assert json.loads(expected)["schema"] == "subwork.capabilities.v1"
-    assert subprocess.check_output([root / "subwork", "capabilities"]) == expected
-    for module in ("kerkizo", "subwork"):
-        cmd = [sys.executable, "-B", "-m", module, "capabilities"]
-        assert subprocess.check_output(cmd, cwd=root / "src") == expected
+    cmd = [sys.executable, "-B", "-m", "kerkizo", "capabilities"]
+    assert subprocess.check_output(cmd, cwd=root / "src") == expected
 
 
 def test_full_verify_accepts_either_name(monkeypatch):

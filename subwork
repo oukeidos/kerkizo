@@ -1,5 +1,0 @@
-#!/bin/sh
-# Compatibility for existing workspace scripts. Only kerkizo is installed.
-set -eu
-dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
-exec "$dir/kerkizo" "$@"
