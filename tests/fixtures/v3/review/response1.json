@@ -1,0 +1,26 @@
+{
+  "schema": "subwork.response.v3",
+  "identity": {
+    "project_id": "harbour",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "request_id": "q1",
+  "request_sha256": "0135d709d4b5d93f7044f3aaae291d5f57edfb395bc5ed8cfe1b7a16839aab65",
+  "response_id": "a1",
+  "status": "submitted",
+  "answers": [],
+  "notes": [
+    {
+      "note_id": "n1",
+      "at_ms": 1100,
+      "cue_ids": [
+        "b"
+      ],
+      "category": "Translation",
+      "memo": "Please remove the second phrase."
+    }
+  ]
+}

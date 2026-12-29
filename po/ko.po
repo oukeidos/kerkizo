@@ -1,0 +1,4490 @@
+msgid ""
+msgstr "Project-Id-Version: Kerkizo\nLanguage: ko\nPO-Revision-Date: 2026-12-29 00:00+0000\nLast-Translator: Kerkizo\nLanguage-Team: ko\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+#, python-brace-format
+msgid "\nMappings {count}\n"
+msgstr "\n대응 {count}건\n"
+
+msgid "   Below minimum duration"
+msgstr "   최소 시간 미달"
+
+#, python-brace-format
+msgid "   Cues {value} · Responses {value2}"
+msgstr "   자막 {value}건   응답 {value2}건"
+
+msgid "   Short"
+msgstr "   짧음"
+
+msgid "   Too fast"
+msgstr "   속도 초과"
+
+msgid "   · Linked cues"
+msgstr "   ·   연결 자막"
+
+msgid "  No current linked cues"
+msgstr "  현재 연결된 자막 없음"
+
+msgid "  · Registered"
+msgstr "  ·  등록판"
+
+#, python-brace-format
+msgid " and {value} more"
+msgstr " 외 {value}개"
+
+msgid " back · ←"
+msgstr " 뒤로 이동 · ←"
+
+msgid " comparison · No automatic changes"
+msgstr " 대조 · 자동 적용 안 함"
+
+msgid " forward · →"
+msgstr " 앞으로 이동 · →"
+
+msgid " locked"
+msgstr " 잠금"
+
+msgid " time · 00:02.320"
+msgstr " 시각 · 00:02.320"
+
+#, python-brace-format
+msgid " · Comments {notes}"
+msgstr " · 코멘트 {notes}건"
+
+#, python-brace-format
+msgid " · New results {unseen}"
+msgstr " · 새 결과 {unseen}"
+
+msgid " · New subtitle version"
+msgstr " · 자막 새 버전"
+
+msgid " · Notes changed"
+msgstr " · 메모 변경"
+
+msgid " · Output settings changed"
+msgstr " · 출력 구성 변경"
+
+msgid " · Record again after editing."
+msgstr " · 변경 후 다시 기록하세요."
+
+msgid " · Shortened "
+msgstr " · 축약 "
+
+msgid " · Unfinished input kept in drafts"
+msgstr " · 작성 중인 내용은 초안에 유지"
+
+#, python-brace-format
+msgid " · Unsaved {count}"
+msgstr " · 저장 전 {count}건"
+
+msgid "--episode requires --project"
+msgstr "--episode에는 --project가 필요합니다"
+
+msgid "0.1 s"
+msgstr "0.1초"
+
+msgid "0.5 s"
+msgstr "0.5초"
+
+msgid "0–8 kHz · Drag edges or move cues"
+msgstr "주파수 0–8 kHz   ·   드래그로 경계 / 위치 조정"
+
+msgid "1 frame"
+msgstr "1프레임"
+
+msgid "1 s"
+msgstr "1초"
+
+msgid "10 s"
+msgstr "10초"
+
+msgid "2 s"
+msgstr "2초"
+
+msgid "5 s"
+msgstr "5초"
+
+msgid "A command is required"
+msgstr "실행 명령이 필요합니다"
+
+msgid "ASS 5+1 · SRT 5 · 1 introduction · Original fingerprint matches"
+msgstr "ASS 5+1 · SRT 5 · 소개 1회 · 원본 지문 일치"
+
+msgid "ASS bounds check failed · "
+msgstr "ASS 영역 검사 실패 · "
+
+msgid "ASS exceeds the 4 MiB limit"
+msgstr "ASS 크기 한도 4 MiB 초과"
+
+msgid "ASS font size  "
+msgstr "ASS 글자 크기  "
+
+msgid "ASS layout and style"
+msgstr "ASS 배치와 스타일"
+
+msgid "ASS only"
+msgstr "ASS만"
+
+msgid "ASS position · "
+msgstr "ASS 위치 · "
+
+msgid "ASS positioning · Show collisions"
+msgstr "ASS 위치 조정 · 충돌 표시"
+
+msgid "ASS sizes and line count differ · "
+msgstr "ASS 줄별 크기와 대상 줄 수 불일치 · "
+
+msgid "ASS · Compare source"
+msgstr "ASS · 원문 대조"
+
+msgid "Accept"
+msgstr "채택"
+
+msgid "Accept remaining"
+msgstr "남은 항목 채택"
+
+msgid "Accept structure"
+msgstr "구조 채택"
+
+msgid "Accepting another language requires consent."
+msgstr "다른 언어 본문 채택은 명시적인 동의가 필요합니다."
+
+msgid "Action"
+msgstr "작업"
+
+msgid "Active"
+msgstr "진행 중"
+
+msgid "Active comments"
+msgstr "진행 중인 코멘트"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "Add and manage tracks"
+msgstr "트랙 추가 및 관리"
+
+msgid "Add another track to compare first."
+msgstr "비교할 다른 트랙을 먼저 추가하세요."
+
+msgid "Add cue"
+msgstr "자막 추가"
+
+msgid "Add empty track"
+msgstr "빈 트랙 추가"
+
+msgid "Add or cancel the unfinished comment first"
+msgstr "작성 중인 코멘트를 먼저 추가하거나 취소하세요"
+
+msgid "Add the new cue or undo"
+msgstr "새 자막을 추가하거나 실행 취소하세요"
+
+msgid "Add track"
+msgstr "트랙 추가"
+
+#, python-brace-format
+msgid "Add {step} ms to the shift."
+msgstr "이동할 시간에 {step}ms를 더합니다."
+
+msgid "Add, duplicate or archive tracks…"
+msgstr "트랙 추가·복제·보관…"
+
+msgid "Additional comment"
+msgstr "추가 의견"
+
+msgid "Adjust playback padding and spectrum height."
+msgstr "구간 앞뒤의 재생 여백과 스펙트럼 높이를 조정합니다."
+
+msgid "Adjust touching cue edges together.\nMoving one end moves the next start too."
+msgstr "맞닿은 두 자막의 경계를 함께 조정합니다.\n종료 시각을 옮기면 이어지는 자막의 시작도 이동합니다."
+
+msgid "Adjust touching edges of adjacent cues together"
+msgstr "맞닿은 이웃 자막의 시작이나 종료도 함께 조정"
+
+#, python-brace-format
+msgid "Adjust {name} · Current {value}\nDrag to adjust · Shift for new range · Alt disables snapping"
+msgstr "{name} 시각 조정 · 현재 {value}\n끌어서 조정 · Shift 새 구간 · Alt 자동 맞춤 해제"
+
+msgid "Adopt copy"
+msgstr "사본 채택"
+
+msgid "Adopt review copy"
+msgstr "검토 사본 채택"
+
+msgid "Adopt selected properties from the comparison"
+msgstr "비교 화면에서 선택한 속성 채택"
+
+msgid "Advanced · Export registered drafts (JSON)…"
+msgstr "고급 · 등록한 초안 내보내기 (JSON)…"
+
+msgid "After"
+msgstr "바꾼 후"
+
+msgid "After a manual edit, apply and save it, then check with --edited."
+msgstr "직접 자막을 고친 뒤에는 적용과 저장을 마치고 --edited로 확인하세요."
+
+msgid "After adding"
+msgstr "추가 후"
+
+msgid "After change"
+msgstr "변경 후"
+
+msgid "After editing"
+msgstr "수정 후"
+
+msgid "After merge"
+msgstr "병합 후"
+
+msgid "After merging"
+msgstr "합친 후"
+
+msgid "After saving"
+msgstr "저장 후"
+
+msgid "After shifting"
+msgstr "이동 후"
+
+msgid "After split"
+msgstr "분할 후"
+
+msgid "After splitting"
+msgstr "나눈 후"
+
+msgid "Afterwards"
+msgstr "뒤"
+
+msgid "Agent"
+msgstr "에이전트"
+
+msgid "Agent decision ·   "
+msgstr "에이전트 판정   ·   "
+
+#, python-brace-format
+msgid "Agent saves {count} · Latest {value}"
+msgstr "에이전트 저장 {count}회 · 최신 {value}"
+
+msgid "Agent ·  "
+msgstr "에이전트  ·  "
+
+#, python-brace-format
+msgid "Agent · Pending {pending}"
+msgstr "에이전트 · 대기 {pending}"
+
+msgid "Alignment 1–9 · Blank for style"
+msgstr "정렬 1–9 · 빈칸은 스타일"
+
+msgid "All changes"
+msgstr "모든 변경"
+
+#, python-brace-format
+msgid "All changes saved together · {count}"
+msgstr "함께 저장된 전체 변경  {count}"
+
+msgid "All choices take effect only with Apply and save in the confirmation window."
+msgstr "모든 선택은 변경 확인 창에서 ‘적용하고 저장’을 눌러야 반영됩니다."
+
+msgid "All records"
+msgstr "전체 기록"
+
+msgid "All subtitle changes in that save."
+msgstr "해당 저장판의 자막 변경 전체입니다."
+
+msgid "All targets"
+msgstr "모든 대상"
+
+msgid "All tracks"
+msgstr "전체 트랙"
+
+msgid "Allow changes to a manually edited cue?"
+msgstr "직접 편집한 자막을 변경해도 될까요?"
+
+msgid "Allow speech time removal or choose Display only."
+msgstr "발화 시각 삭제에 동의하거나 표시만 선택하세요."
+
+#, python-brace-format
+msgid "Allow text from another language · {b} → {a} (not needed for timing only)"
+msgstr "다른 언어의 본문을 가져오는 데 동의합니다 · {b} → {a} (시간만 채택할 때는 불필요)"
+
+msgid "Already applied"
+msgstr "이미 반영"
+
+msgid "An ASS replay record is required"
+msgstr "ASS 복원 기록 필요"
+
+msgid "Annotation position or cue timing changed"
+msgstr "SRT 주석 위치 또는 대사 시각 변경"
+
+msgid "Another editor holds the lock. Save and close the episode or run finish."
+msgstr "다른 작업자가 작업권을 사용 중입니다. 저장 후 편을 닫거나 finish로 반납하세요."
+
+msgid "Another item has a draft. Register or cancel it in Follow-up draft."
+msgstr "다른 항목에 작성 중인 의견이 있습니다. ‘재검토 초안’에서 등록하거나 취소하세요."
+
+msgid "Another operation is running. Try again shortly."
+msgstr "다른 작업 진행 중 · 잠시 후 다시 시도하세요"
+
+msgid "Another response arrived. Check the review first."
+msgstr "다른 답변이 도착했습니다. 먼저 검수 내용을 확인하세요."
+
+msgid "Answer only the first question and save the project."
+msgstr "첫 질문만 답변 기록한 뒤 프로젝트를 저장하세요."
+
+msgid "Answered"
+msgstr "답변 완료"
+
+#, python-brace-format
+msgid "Applied at · {tid} · Count {count} · {value}"
+msgstr "반영 위치 · {tid} · {count}건 · {value}"
+
+msgid "Applied · "
+msgstr "반영 · "
+
+msgid "Apply"
+msgstr "적용"
+
+msgid "Apply and save"
+msgstr "적용하고 저장"
+
+msgid "Apply edits"
+msgstr "수정 적용"
+
+msgid "Apply or undo pending changes first."
+msgstr "먼저 작성 중인 변경을 적용하거나 실행 취소하세요."
+
+msgid "Apply or undo text and timing edits"
+msgstr "변경한 본문·시각을 적용하거나 실행 취소하세요"
+
+msgid "Apply or undo the cue changes first."
+msgstr "먼저 자막 변경을 적용하거나 실행 취소하세요."
+
+msgid "Apply or undo the cue in progress."
+msgstr "작성 중인 자막을 먼저 적용하거나 실행 취소하세요."
+
+msgid "Apply or undo the text draft"
+msgstr "본문 초안을 적용하거나 실행 취소하세요"
+
+msgid "Apply or undo the text draft first"
+msgstr "본문 초안을 먼저 적용하거나 실행 취소하세요"
+
+msgid "Apply settings"
+msgstr "구성 적용"
+
+msgid "Apply text and choose an empty folder"
+msgstr "본문 적용 후 빈 폴더를 선택하세요"
+
+msgid "Apply text or save, then retry"
+msgstr "본문 적용 또는 저장 후 다시 시도하세요"
+
+msgid "Apply the changes shown."
+msgstr "화면에 표시된 변경을 적용합니다."
+
+msgid "Apply the text and specify a language in standalone mode"
+msgstr "독립 작업의 본문을 적용하고 언어를 지정하세요"
+
+msgid "Apply the text draft"
+msgstr "본문 초안 적용 필요"
+
+msgid "Apply the text in standalone mode first"
+msgstr "독립 작업에서 본문을 먼저 적용하세요"
+
+msgid "Apply this preview. Undo with Ctrl+Z."
+msgstr "미리보기 내용을 작업에 적용합니다. Ctrl+Z로 되돌릴 수 있습니다."
+
+msgid "Apply verified mapping"
+msgstr "확인한 대응 적용"
+
+msgid "Archive"
+msgstr "보관"
+
+msgid "Archive folder"
+msgstr "보관함"
+
+msgid "Archive on this computer. Pending decisions are kept."
+msgstr "이 컴퓨터의 보관함으로 옮깁니다. 미결 판정은 유지됩니다."
+
+msgid "Archived track"
+msgstr "보관된 트랙"
+
+msgid "Archived · "
+msgstr "보관 · "
+
+msgid "Archiving keeps review history and locks."
+msgstr "보관해도 검수 이력과 잠금은 유지됩니다."
+
+msgid "At screen edge, outside screen or invisible"
+msgstr "화면 경계·이탈 또는 미표시"
+
+msgid "Attach a video first"
+msgstr "먼저 영상을 연결하세요"
+
+msgid "Attach the reference video from the File menu first"
+msgstr "먼저 파일 메뉴에서 기준 영상을 연결하세요"
+
+msgid "Attach video"
+msgstr "영상 연결"
+
+msgid "Audio index (from 0)"
+msgstr "오디오 번호 (0부터)"
+
+#, python-brace-format
+msgid "Audio {index}"
+msgstr "오디오 {index}"
+
+msgid "Auto-format selected two-line dialogue"
+msgstr "선택한 두 줄 대시를 자동 서식으로 변환"
+
+msgid "Auto-locked"
+msgstr "자동 고정"
+
+msgid "Automatic base starts at opening this episode or the last manual commit."
+msgstr "기준을 자동으로 두면 이번에 편을 연 시점 또는 마지막 수동 커밋부터 묶습니다."
+
+msgid "Awaiting review"
+msgstr "검토 대기"
+
+msgid "Back"
+msgstr "돌아가기"
+
+msgid "Back to list"
+msgstr "목록으로"
+
+msgid "Base"
+msgstr "기준"
+
+msgid "Base changed"
+msgstr "기준 변경"
+
+msgid "Base changed · Previous draft kept "
+msgstr "기준 변경 · 이전 초안 보존 "
+
+msgid "Base changed. Compare the draft."
+msgstr "기준 변경 · 초안을 대조하세요"
+
+msgid "Base changed. Draft kept. Open the latest version to check the copy."
+msgstr "기준 변경 · 초안을 보존했습니다. 최신판을 열어 사본을 확인하세요."
+
+msgid "Base mismatch"
+msgstr "기준 불일치"
+
+msgid "Base transcript"
+msgstr "기준 전사"
+
+msgid "Base version "
+msgstr "기준 "
+
+msgid "Base version changed"
+msgstr "기준판 변경"
+
+#, python-brace-format
+msgid "Batch {count} / {count2} recorded · Ctrl+S saves recorded replies only."
+msgstr "요청 묶음 {count} / {count2}건 기록 · Ctrl+S로 기록한 답변만 저장합니다."
+
+msgid "Before"
+msgstr "앞"
+
+msgid "Before change"
+msgstr "변경 전"
+
+msgid "Before correction"
+msgstr "정정 전"
+
+msgid "Before correction · "
+msgstr "정정 전 · "
+
+msgid "Before merge"
+msgstr "병합 전"
+
+msgid "Before split"
+msgstr "분할 전"
+
+msgid "Blank lines can only be saved in drafts"
+msgstr "빈 줄은 초안으로만 저장됩니다"
+
+msgid "Blind listening"
+msgstr "가림 청취"
+
+msgid "Blind listening active. Reveal candidates before adjusting cues."
+msgstr "가림 청취 중입니다. 후보 공개 후 자막을 조정할 수 있습니다."
+
+msgid "Blind listening · Listen to the original audio first"
+msgstr "가림 청취 · 원음을 먼저 들어 주세요"
+
+msgid "Blind listening · Reveal candidates to edit or compare."
+msgstr "가림 청취 중 · 후보 공개 후 편집과 대조를 사용할 수 있습니다."
+
+msgid "Body track ID"
+msgstr "본문 트랙 ID"
+
+#, python-brace-format
+msgid "Body {body} · Screen {screen} · SRT matches {merged}"
+msgstr "본문 {body} · 화면 {screen} · SRT {merged} 일치"
+
+msgid "Bold (-1 or 0)"
+msgstr "굵게 (-1 또는 0)"
+
+#, python-brace-format
+msgid "Bookmarks · {count}"
+msgstr "북마크 {count}개"
+
+msgid "Both"
+msgstr "공통"
+
+msgid "Both languages"
+msgstr "두 언어"
+
+msgid "Busy. Keep the draft and save again."
+msgstr "다른 작업 진행 중 · 초안 유지, 다시 저장하세요"
+
+msgid "Cancel"
+msgstr "취소"
+
+msgid "Cancel input"
+msgstr "입력 취소"
+
+msgid "Cancel target changes and restore the previous target."
+msgstr "대상 변경을 취소하고 이전 대상을 복원합니다."
+
+msgid "Cancel the comment in progress. · Esc"
+msgstr "작성 중인 코멘트를 취소합니다. · Esc"
+
+msgid "Cancel without applying changes."
+msgstr "변경을 적용하지 않고 취소합니다."
+
+msgid "Canceled draft input for this item only."
+msgstr "이 문항의 임시 입력만 취소했습니다."
+
+msgid "Canceling check…"
+msgstr "검사 취소 중…"
+
+msgid "Candidate"
+msgstr "후보"
+
+#, python-brace-format
+msgid "Candidate {value}"
+msgstr "후보 {value}"
+
+msgid "Cannot combine --unit with standalone input"
+msgstr "--unit과 독립 작업 입력은 함께 사용할 수 없습니다"
+
+msgid "Cannot combine a path with input options"
+msgstr "파일 경로와 입력 옵션을 동시에 사용할 수 없습니다"
+
+msgid "Cannot combine project and standalone input"
+msgstr "프로젝트와 독립 작업 입력은 함께 사용할 수 없습니다"
+
+msgid "Cannot determine frame rate."
+msgstr "영상 프레임률을 확인할 수 없습니다."
+
+msgid "Cannot isolate changes for this target. Check all changes."
+msgstr "이 대상에 해당하는 변경을 특정할 수 없습니다. 전체 변경을 확인하세요."
+
+msgid "Cannot load ASS bounds checker · "
+msgstr "ASS 영역 검사 도구를 불러올 수 없습니다 · "
+
+msgid "Cannot read copy · "
+msgstr "사본을 읽을 수 없습니다 · "
+
+msgid "Cannot read notices · "
+msgstr "전달사항을 읽을 수 없습니다 · "
+
+msgid "Cannot read the unit. Check the path printed at the start of the exercise."
+msgstr "편을 읽을 수 없습니다. 연습을 시작할 때 출력한 편 경로를 확인하세요."
+
+msgid "Cannot save to a symbolic link"
+msgstr "심볼릭 링크에는 저장할 수 없습니다"
+
+msgid "Cannot verify unfinished input from the older version."
+msgstr "이전 버전의 미완료 입력을 확인할 수 없습니다."
+
+msgid "Change"
+msgstr "변경"
+
+msgid "Change target"
+msgstr "대상 변경"
+
+msgid "Change the comment target or register the comment first."
+msgstr "작성 중인 코멘트의 대상을 변경하거나 먼저 등록하세요."
+
+msgid "Changed"
+msgstr "변경 반영"
+
+msgid "Changed during project commit"
+msgstr "작품 커밋 중 변경"
+
+msgid "Changes by save"
+msgstr "저장별 변경"
+
+#, python-brace-format
+msgid "Changes {count} · Ranges {count2}"
+msgstr "변경 {count}건 · {count2}구간"
+
+msgid "Changing"
+msgstr "변경 중"
+
+msgid "Check"
+msgstr "검사"
+
+msgid "Check again"
+msgstr "다시 검사"
+
+msgid "Check and next"
+msgstr "확인 후 다음"
+
+msgid "Check audio index"
+msgstr "오디오 인덱스 확인"
+
+msgid "Check changes to line formats or inline text"
+msgstr "줄별 서식 또는 대사 안 삽입 변경을 확인하세요"
+
+msgid "Check comment time"
+msgstr "코멘트 시각을 확인하세요"
+
+msgid "Check commit revert scope"
+msgstr "커밋 되돌리기 범위 확인"
+
+msgid "Check comparison base order"
+msgstr "비교 기준 순서를 확인하세요"
+
+msgid "Check comparison order"
+msgstr "비교 순서 확인"
+
+msgid "Check complete"
+msgstr "검사 완료"
+
+msgid "Check complete · Finishing up"
+msgstr "검사 완료 · 마무리 중"
+
+msgid "Check conversion choice "
+msgstr "전환 선택 확인 "
+
+#, python-brace-format
+msgid "Check conversion mapping · {field} · {options}"
+msgstr "전환 대응 확인 · {field} · {options}"
+
+msgid "Check conversion tracks"
+msgstr "전환 트랙 확인"
+
+msgid "Check current edits and comments and press Ctrl+S. Unfinished notes are kept."
+msgstr "현재 편집과 등록한 의견을 먼저 확인하고 Ctrl+S로 저장하세요. 작성 중인 메모는 유지됩니다."
+
+msgid "Check differences for each line"
+msgstr "각 행의 차이를 확인하세요"
+
+msgid "Check display and reading speed. Convert two-line dashes only if output stays identical."
+msgstr "최종 표시와 읽기 속도를 확인합니다. 선택한 일반 자막의 두 줄 대시는 출력이 같을 때만 바꿉니다."
+
+msgid "Check editable ASS range"
+msgstr "ASS 편집 범위 확인"
+
+msgid "Check format links and individual sizes"
+msgstr "줄별 서식 연결과 개별 크기를 확인하세요"
+
+msgid "Check how deletion affects selected cues and links before deleting."
+msgstr "선택한 자막과 연결에 미칠 영향을 확인한 후 삭제합니다."
+
+msgid "Check inline SRT annotation target and evidence"
+msgstr "SRT 대사 안 주석의 대상과 근거를 확인하세요"
+
+msgid "Check later order changes"
+msgstr "이후 순서 변경 확인"
+
+msgid "Check line format"
+msgstr "줄별 서식을 확인하세요"
+
+msgid "Check line format changes"
+msgstr "줄별 서식 변경 목록을 확인하세요"
+
+msgid "Check line format name"
+msgstr "줄별 서식 이름을 확인하세요"
+
+msgid "Check lock target"
+msgstr "잠금 대상 확인"
+
+msgid "Check mapping"
+msgstr "대응 확인"
+
+msgid "Check new files from the interrupted older save. Inspect history before recovery."
+msgstr "구버전 중단 저장의 새 파일을 확인하세요. 저장 내역을 살펴본 뒤 복구를 선택하세요."
+
+msgid "Check or Ctrl+click at least two cues."
+msgstr "체크 또는 Ctrl+클릭으로 자막을 두 개 이상 선택하세요."
+
+msgid "Check or change line, language and range"
+msgstr "대사·언어·구간 확인 및 변경"
+
+msgid "Check order and timing after the swap."
+msgstr "교환 후 대사 순서와 시각을 확인합니다."
+
+msgid "Check output removal with reverse on the last edit"
+msgstr "출력 구성 제거는 직전 편집의 reverse로 확인하세요"
+
+msgid "Check output settings again"
+msgstr "출력 구성을 다시 확인하세요"
+
+msgid "Check playback state"
+msgstr "재생 상태를 다시 확인하세요"
+
+msgid "Check project and episode"
+msgstr "작품·편 확인"
+
+msgid "Check range"
+msgstr "구간 확인"
+
+msgid "Check restore target or property"
+msgstr "복원 대상 또는 속성 확인"
+
+msgid "Check result"
+msgstr "결과 확인"
+
+msgid "Check save status and blind listening, then retry."
+msgstr "저장 상태와 가림 청취를 확인한 후 다시 시도하세요."
+
+msgid "Check saved version and review base"
+msgstr "저장판·검토 기준 확인"
+
+msgid "Check screen track"
+msgstr "화면 트랙 확인"
+
+msgid "Check settings or two-track copy"
+msgstr "기존 구성 또는 두 트랙 사본 확인"
+
+msgid "Check speaker layout first."
+msgstr "화자 배치를 먼저 확인하세요."
+
+msgid "Check standalone file"
+msgstr "독립 파일 확인"
+
+msgid "Check start < end ≤ video length"
+msgstr "시작 < 종료 ≤ 영상 길이를 확인하세요"
+
+msgid "Check targets"
+msgstr "대상 확인"
+
+#, python-brace-format
+msgid "Check targets of {notes} linked comments. Their contents are kept."
+msgstr "연결된 코멘트 {notes}개의 대상을 확인하세요. 코멘트 내용은 유지됩니다."
+
+msgid "Check template links"
+msgstr "양식 링크 확인 필요"
+
+msgid "Check text cursor and split time"
+msgstr "본문 커서와 분할 시각을 확인하세요"
+
+msgid "Check that only the second cue on the en track was edited as instructed."
+msgstr "en 트랙의 두 번째 대사만 연습문대로 고쳤는지 변경 내역을 확인하세요."
+
+msgid "Check the comparison track ID"
+msgstr "대조 트랙 ID를 확인하세요"
+
+msgid "Check the dialogue or range referenced by this comment."
+msgstr "코멘트가 가리키는 대사나 시간 구간을 확인합니다."
+
+msgid "Check the interrupted save first."
+msgstr "중단된 저장을 먼저 확인하세요."
+
+msgid "Check the list before committing. Current episode versions are kept."
+msgstr "목록 확인 후 커밋하세요. 각 편의 현재판은 유지됩니다."
+
+msgid "Check the new format name"
+msgstr "새 서식 이름을 확인하세요"
+
+msgid "Check the path printed at the start of the exercise."
+msgstr "연습을 시작할 때 출력한 경로를 확인하세요."
+
+msgid "Check the review request again."
+msgstr "검수 요청을 다시 확인하세요."
+
+msgid "Check the selection and compare again. To revert, select a commit as the result."
+msgstr "조건을 확인하고 다시 비교하세요. 커밋 되돌리기는 결과에서 커밋을 선택해야 합니다."
+
+msgid "Check the text"
+msgstr "본문을 확인하세요"
+
+msgid "Check the working copy"
+msgstr "작업본을 다시 확인하세요"
+
+msgid "Check this result and move to the next unchecked comment. Find it again in All records."
+msgstr "이 결과를 확인한 뒤 다음 미확인 코멘트로 이동합니다. 전체 기록에서 다시 볼 수 있습니다."
+
+msgid "Check time · Example 00:02.320"
+msgstr "시각을 확인하세요 · 예 00:02.320"
+
+msgid "Check timing"
+msgstr "시각 확인"
+
+msgid "Check track restoration in the CLI first"
+msgstr "트랙 구성 복원은 CLI에서 먼저 확인하세요"
+
+msgid "Check work name"
+msgstr "작업 이름을 확인하세요"
+
+msgid "Check your selection"
+msgstr "선택을 다시 확인하세요"
+
+msgid "Checked decisions"
+msgstr "확인한 처리 결과"
+
+msgid "Checked · "
+msgstr "확인함 · "
+
+msgid "Checked · View again in All records."
+msgstr "확인 완료 · 전체 기록에서 다시 볼 수 있습니다."
+
+msgid "Checking current version and cues"
+msgstr "현재 판본과 자막 확인 중"
+
+msgid "Checking files"
+msgstr "파일 확인 중"
+
+#, python-brace-format
+msgid "Checking fingerprint · {percent}%"
+msgstr "파일 지문 확인 중 · {percent}%"
+
+msgid "Checking for version and review changes"
+msgstr "판본과 검수 자료 변경 여부 확인 중"
+
+#, python-brace-format
+msgid "Checking history · Checked {count}"
+msgstr "판본 이력 검사 중 · {count}건 확인"
+
+msgid "Checking input files"
+msgstr "입력 파일 확인 중"
+
+msgid "Checking media duration and audio tracks"
+msgstr "미디어 길이와 오디오 트랙 확인 중"
+
+msgid "Checking project and input"
+msgstr "작품과 입력 파일 확인 중"
+
+msgid "Checking received proposals."
+msgstr "받은 제안을 확인하고 있습니다."
+
+msgid "Checking recent work…"
+msgstr "최근 작업 확인 중…"
+
+msgid "Checking requests and replies"
+msgstr "검수 요청과 응답 확인 중"
+
+#, python-brace-format
+msgid "Checking reviews · Checked {count}"
+msgstr "검수 자료 검사 중 · {count}건 확인"
+
+msgid "Checking versions and fingerprints…"
+msgstr "판본과 지문 확인 중…"
+
+msgid "Chinese"
+msgstr "중국어"
+
+msgid "Choose SRT and ASS output settings in File first"
+msgstr "파일 메뉴에서 SRT·ASS 출력 구성을 먼저 선택하세요"
+
+msgid "Choose a .subwork file inside this episode"
+msgstr "선택한 편 안의 .subwork 파일을 지정하세요"
+
+msgid "Choose a candidate"
+msgstr "후보를 선택하세요"
+
+msgid "Choose a candidate and select Find differences."
+msgstr "후보를 고르고 차이 찾기를 누르세요."
+
+msgid "Choose a comment target"
+msgstr "코멘트 대상을 선택하세요"
+
+msgid "Choose a comparison track and select Find differences."
+msgstr "비교할 트랙을 고르고 차이 찾기를 누르세요."
+
+msgid "Choose a cue"
+msgstr "큐를 선택하세요"
+
+msgid "Choose a file outside the episode. Use exports for renders inside it."
+msgstr "편 밖의 파일을 선택하세요. 편 안의 합성 결과는 exports를 사용하세요."
+
+msgid "Choose a language track"
+msgstr "언어 트랙을 선택하세요"
+
+msgid "Choose a new .subwork path"
+msgstr "새 .subwork 경로를 지정하세요"
+
+msgid "Choose a new path for standalone v2"
+msgstr "독립 v2는 새 경로를 선택하세요"
+
+msgid "Choose a project.toml file"
+msgstr "project.toml을 선택하세요"
+
+msgid "Choose a reference video to register a new project."
+msgstr "기준 영상을 선택해 새 작품을 등록합니다."
+
+msgid "Choose a split with text on both sides."
+msgstr "양쪽에 글자가 남도록 본문 중간을 선택하세요."
+
+msgid "Choose an SRT or ASS file"
+msgstr "SRT 또는 ASS 파일을 지정하세요"
+
+msgid "Choose an answer or put it on hold"
+msgstr "답을 선택하거나 보류하세요"
+
+msgid "Choose an empty folder"
+msgstr "빈 폴더 선택"
+
+#, python-brace-format
+msgid "Choose an interface language · {options}"
+msgstr "화면 언어를 선택하세요 · {options}"
+
+msgid "Choose dialogue contained in the on-screen interval."
+msgstr "화면 표시 구간 안에 들어가는 대사를 선택하세요."
+
+msgid "Choose display to retain speech timing. Removal requires allow_drop_speech=true."
+msgstr "발화 시각을 보존하려면 display만 선택하세요. 삭제하려면 allow_drop_speech=true가 필요합니다."
+
+msgid "Choose from the revealed candidates."
+msgstr "공개한 후보에서 선택합니다."
+
+msgid "Choose if no candidate fits."
+msgstr "후보 중 맞는 표현이 없을 때 선택합니다."
+
+msgid "Choose insertion point"
+msgstr "삽입 위치 선택"
+
+msgid "Choose language"
+msgstr "언어 선택"
+
+msgid "Choose plain cues with both lines starting with “- ”."
+msgstr "두 줄 모두 ‘- ’로 시작하는 일반 자막만 선택하세요."
+
+msgid "Choose the duration shown in the spectrum."
+msgstr "스펙트럼에 한 번에 표시할 시간을 선택합니다."
+
+msgid "Choose the project's project.toml, then an episode."
+msgstr "작품의 project.toml을 고른 뒤 편을 선택합니다."
+
+msgid "Choose the version manually after structural changes"
+msgstr "구조 변경 뒤에는 복원할 판본을 직접 선택하세요"
+
+msgid "Choose two tracks to compare"
+msgstr "비교할 두 트랙을 선택하세요"
+
+msgid "Choose workspace.toml"
+msgstr "workspace.toml을 선택하세요"
+
+msgid "Choose workspace.toml for registration"
+msgstr "등록할 workspace.toml 선택"
+
+msgid "Circular reference"
+msgstr "순환 참조"
+
+msgid "Clear only this item's draft selection and notes and return to its last record."
+msgstr "이 문항의 임시 선택과 메모만 지우고 마지막 기록으로 돌아갑니다."
+
+msgid "Clear range · Esc"
+msgstr "구간 해제 · Esc"
+
+msgid "Clear scope · Show all rounds"
+msgstr "작업 범위 해제 · 모든 회차 보기"
+
+msgid "Click list or timeline · Ctrl to add, Shift for range"
+msgstr "목록·시간축에서 클릭해 선택 · Ctrl로 추가 · Shift로 범위 선택"
+
+msgid "Click or drag to seek."
+msgstr "클릭하거나 끌어 영상의 재생 위치를 옮깁니다."
+
+msgid "Click or use arrow keys to split the text. Adjust the time with the slider."
+msgstr "본문을 클릭하거나 방향키로 나눌 곳을 정하고, 슬라이더로 시각을 맞추세요."
+
+msgid "Click to seek · Drag to select · Shift for new range · Middle button or Space to pan · Wheel to zoom"
+msgstr "클릭 이동 · 드래그 구간 선택 · Shift 새 구간 · 가운데 버튼 또는 Space로 끌기 · 휠 확대"
+
+msgid "Click to switch editing language, then drag to adjust."
+msgstr "클릭해 편집 언어를 전환한 뒤 끌어서 조정합니다."
+
+msgid "Close"
+msgstr "닫기"
+
+msgid "Close after saving finishes"
+msgstr "저장이 끝난 뒤 닫아 주세요"
+
+msgid "Close draft"
+msgstr "초안 닫기"
+
+msgid "Close episode and release lock"
+msgstr "편 닫기 · 작업권 반납"
+
+msgid "Close the change preview first"
+msgstr "자막 변경 미리보기를 먼저 닫으세요"
+
+msgid "Close this window."
+msgstr "현재 창을 닫습니다."
+
+msgid "Close work"
+msgstr "작업 닫기"
+
+msgid "Color &HAABBGGRR"
+msgstr "색상 &HAABBGGRR"
+
+msgid "Combined"
+msgstr "병기"
+
+msgid "Combined SRT and split text differ · "
+msgstr "통합 SRT와 분리 문구 불일치 · "
+
+msgid "Comment and review markers on spectrum and timeline"
+msgstr "스펙트럼과 전체 시간축의 코멘트·검수 표식"
+
+msgid "Comment target · Selected dialogue, range, position, language or entire project"
+msgstr "코멘트 대상 · 선택한 대사, 시간 구간, 현재 시점, 한 언어 또는 작품 전체"
+
+msgid "Comments"
+msgstr "코멘트"
+
+msgid "Comments outside filter"
+msgstr "현재 필터 밖의 코멘트"
+
+#, python-brace-format
+msgid "Comments {count} · "
+msgstr "코멘트 {count}건 · "
+
+#, python-brace-format
+msgid "Comments · {count}"
+msgstr "코멘트  {count}"
+
+msgid "Commit"
+msgstr "커밋"
+
+#, python-brace-format
+msgid "Commit failed. Saved work is safe. Close again to skip the commit. {exc}"
+msgstr "커밋 실패 · 저장판은 유지됩니다. 커밋 없이 닫으려면 다시 닫으세요. {exc}"
+
+msgid "Commit history and review"
+msgstr "커밋 이력과 변경 검수"
+
+msgid "Commit history and review…"
+msgstr "커밋 이력과 변경 검수…"
+
+msgid "Commit through current version"
+msgstr "현재판까지 커밋"
+
+msgid "Compare ASS lines"
+msgstr "ASS 행별 차이 확인"
+
+msgid "Compare a conflict copy with current cues, comments and replies."
+msgstr "보관한 충돌 사본과 현재 자막·코멘트·답변을 확인합니다."
+
+msgid "Compare again"
+msgstr "다시 비교"
+
+msgid "Compare changes"
+msgstr "변경 비교"
+
+msgid "Compare combined SRT and split copy"
+msgstr "통합 SRT와 분리 사본 대조"
+
+msgid "Compare same track"
+msgstr "같은 트랙 비교"
+
+msgid "Compare this target first. See other edits from the same save under All changes."
+msgstr "이 대상의 변경 전후를 먼저 봅니다. 전체 변경 탭에서 같은 저장의 다른 수정도 확인합니다."
+
+msgid "Compare tracks"
+msgstr "트랙 비교"
+
+msgid "Compare tracks…"
+msgstr "트랙 비교…"
+
+#, python-brace-format
+msgid "Comparing edits · {current}/{total}"
+msgstr "편집 내역 비교 중 · {current}/{total}"
+
+msgid "Comparing file metadata and fingerprint samples"
+msgstr "영상 지문 확인 · 파일 상태와 표본 대조 중"
+
+msgid "Comparing registered version and specification"
+msgstr "등록된 판본과 명세 대조 중"
+
+msgid "Comparison candidate"
+msgstr "비교 후보"
+
+msgid "Comparison cue"
+msgstr "비교 자막"
+
+msgid "Comparison track ID (linked source first)"
+msgstr "대조 트랙 ID (연결 원문 우선)"
+
+msgid "Concurrent source"
+msgstr "동시 원문"
+
+msgid "Confirm"
+msgstr "확정"
+
+msgid "Confirm as is"
+msgstr "현재 내용 확인"
+
+msgid "Confirm changes"
+msgstr "변경 확인"
+
+msgid "Confirm target"
+msgstr "변경 확정"
+
+msgid "Confirm the target change first"
+msgstr "대상 변경을 먼저 확정하세요"
+
+msgid "Conflict copy "
+msgstr "충돌 사본 "
+
+msgid "Conflicts with a manual edit. Provide verified evidence and a reason. ask UNIT --conflicts PATCH"
+msgstr "사용자 직접 수정과 충돌합니다. 확인한 근거와 사유가 필요합니다. ask UNIT --conflicts PATCH"
+
+msgid "Conflicts with later changes"
+msgstr "이후 변경과 충돌합니다"
+
+msgid "Consecutive saves by one editor. This may differ from the number of handoffs."
+msgstr "작업자가 바뀔 때까지의 연속 저장입니다. 실제 교대 횟수와 다를 수 있습니다."
+
+msgid "Content"
+msgstr "내용"
+
+msgid "Conversion stopped because output changed"
+msgstr "출력 변경으로 변환 중단"
+
+msgid "Convert to new project…"
+msgstr "새 프로젝트로 전환…"
+
+msgid "Copy comments kept separately"
+msgstr "사본 의견은 별도 보존"
+
+msgid "Copy only sizes from a cue with the same line count"
+msgstr "같은 줄 수의 자막에서 크기만 복사"
+
+msgid "Copy original unchanged…"
+msgstr "원본 그대로 복사…"
+
+msgid "Copy to new file"
+msgstr "새 파일로 복사"
+
+msgid "Correct"
+msgstr "교정"
+
+msgid "Correct manually"
+msgstr "직접 교정"
+
+msgid "Could not log additional input for recovery"
+msgstr "추가 입력 복구 기록 실패"
+
+msgid "Could not refresh video subtitles · "
+msgstr "영상 자막 갱신 실패 · "
+
+msgid "Could not release lock · "
+msgstr "작업권 반납 실패 · "
+
+#, python-brace-format
+msgid "Could not save diagnostics. Temporary folder retained · {path}"
+msgstr "진단 자료 보관 실패 · 임시 폴더 유지 {path}"
+
+msgid "Could not save position"
+msgstr "위치 저장 실패"
+
+msgid "Could not save recent work · "
+msgstr "최근 작업 기록 실패 · "
+
+msgid "Create a cue"
+msgstr "새 자막 만들기"
+
+msgid "Create a cue at the playhead and review its timing and text."
+msgstr "재생 위치에 새 자막을 만들고 시각과 본문을 검토합니다."
+
+msgid "Create a new workspace for subtitle projects."
+msgstr "자막 프로젝트에 사용할 작업 공간을 새로 만듭니다."
+
+msgid "Criteria changed. Select Compare again."
+msgstr "조건이 바뀌었습니다. 다시 비교를 누르세요."
+
+msgid "Ctrl+Enter Apply · Ctrl+S Save · mm:ss.mmm · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 frame"
+msgstr "Ctrl+Enter 적용 · Ctrl+S 저장 · 분:초.밀리초 · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 한 프레임"
+
+msgid "Ctrl+Enter applies the text. Select Review changes to preview."
+msgstr "본문을 입력한 뒤 Ctrl+Enter로 적용합니다. 미리 보려면 변경 검토를 누르세요."
+
+msgid "Ctrl+Enter to register · Esc to cancel"
+msgstr "Ctrl+Enter로 등록 · Esc로 작성 취소"
+
+msgid "Ctrl+S only saves. Check unfinished input and close with Ctrl+W to release the lock."
+msgstr "Ctrl+S는 저장만 합니다. 미등록 입력을 확인하고 Ctrl+W로 편을 닫아 작업권을 넘기세요."
+
+msgid "Ctrl+click toggles · Shift+click selects range · Drag to move together"
+msgstr "Ctrl+클릭 추가·해제 · Shift+클릭 범위 선택 · 끌어서 함께 이동"
+
+msgid "Cue changed · Draft saved · Undo available"
+msgstr "자막 변경 · 초안 저장됨 · 실행 취소 가능"
+
+msgid "Cue changed · Undo available"
+msgstr "자막 변경 · 실행 취소 가능"
+
+msgid "Cue deleted later"
+msgstr "이후 삭제된 자막"
+
+msgid "Cue lock changed"
+msgstr "자막 잠금 변경"
+
+msgid "Cue outside video"
+msgstr "영상 범위 밖 자막"
+
+msgid "Cue playback padding (ms)"
+msgstr "자막 앞뒤 재생 여백 (ms)"
+
+msgid "Cue protection"
+msgstr "자막 보호"
+
+#, python-brace-format
+msgid "Cue {value} → {i}"
+msgstr "{value}번 → {i}번"
+
+msgid "Cues"
+msgstr "자막 목록"
+
+msgid "Cues to delete"
+msgstr "삭제할 자막"
+
+#, python-brace-format
+msgid "Cues · {count}"
+msgstr "자막 목록  {count}"
+
+#, python-brace-format
+msgid "Cues · {cues} · Changes in plan · {changes}"
+msgstr "자막 {cues}개 · 계획 전체 변경 {changes}건"
+
+msgid "Current"
+msgstr "현재"
+
+#, python-brace-format
+msgid "Current candidate {i}"
+msgstr "현재 후보 {i}"
+
+msgid "Current cue"
+msgstr "현재 자막"
+
+msgid "Current line"
+msgstr "현재 대사"
+
+msgid "Current location"
+msgstr "현재 위치"
+
+msgid "Current order"
+msgstr "현재 순서"
+
+msgid "Current position"
+msgstr "현재 시점"
+
+msgid "Current saved version"
+msgstr "현재 저장판"
+
+msgid "Current target · "
+msgstr "현재 대상 · "
+
+msgid "Current work"
+msgstr "현재 작업"
+
+#, python-brace-format
+msgid "Current {current}\nProposed {proposed}"
+msgstr "현재 {current}\n제안 {proposed}"
+
+msgid "Current · "
+msgstr "현재 · "
+
+msgid "Decision"
+msgstr "판정"
+
+msgid "Decision and changes"
+msgstr "판정과 변경 전후"
+
+msgid "Decision patch · "
+msgstr "판정 패치 · "
+
+msgid "Decision record missing. Reopen the episode."
+msgstr "판정 기록을 찾을 수 없습니다. 편을 다시 열어 주세요."
+
+msgid "Decision · "
+msgstr "판정 · "
+
+msgid "Default"
+msgstr "기본"
+
+msgid "Default style size"
+msgstr "스타일 기본 글자 크기"
+
+msgid "Default subtitle language"
+msgstr "기본 자막 언어"
+
+msgid "Delete"
+msgstr "삭제"
+
+msgid "Delete only the cues below in this track. Keep other tracks and video."
+msgstr "현재 트랙에서 아래 자막만 삭제합니다. 다른 트랙과 영상은 유지됩니다."
+
+msgid "Delete shared format"
+msgstr "공유 서식 삭제"
+
+msgid "Delete this comment?\n"
+msgstr "코멘트를 삭제할까요?\n"
+
+#, python-brace-format
+msgid "Delete {n}"
+msgstr "{n}개 삭제"
+
+#, python-brace-format
+msgid "Delete {n} cue?"
+msgid_plural "Delete {n} cues?"
+msgstr[0] "{n}개 자막을 삭제할까요?"
+
+msgid "Deleted or split"
+msgstr "삭제 또는 분할됨"
+
+msgid "Details"
+msgstr "상세"
+
+msgid "Detected version or review changes outside the interrupted save."
+msgstr "중단된 저장 이외의 판본 또는 검수 변경을 감지했습니다."
+
+msgid "Dialogue"
+msgstr "대사"
+
+msgid "Dialogue format (same display)"
+msgstr "대사 서식 (표시 동일)"
+
+msgid "Dialogue or screen text changed. Check the dialogue and insertion point."
+msgstr "대사 또는 화면 문구 변경 · 대사와 삽입 위치를 다시 확인하세요."
+
+msgid "Dialogue requires two lines"
+msgstr "대화는 두 줄입니다"
+
+msgid "Diff summary"
+msgstr "차이 요약"
+
+msgid "Different edition, links or combined SRT"
+msgstr "다른 판본·연결 또는 통합 SRT"
+
+msgid "Different editions"
+msgstr "판본이 다릅니다"
+
+msgid "Different segmentation. Choose Structure or specify individual mappings."
+msgstr "다른 분할입니다. 구조를 선택하거나 개별 대응을 직접 지정하세요."
+
+msgid "Different speaker"
+msgstr "별도 화자"
+
+msgid "Different video"
+msgstr "다른 영상"
+
+msgid "Discard additional comments. Closing the window keeps a follow-up draft."
+msgstr "추가 의견을 버립니다. 창을 닫으면 재검토 초안으로 남습니다."
+
+msgid "Discard current draft"
+msgstr "현재 초안 폐기"
+
+msgid "Discard unsaved input"
+msgstr "미저장 입력 폐기"
+
+msgid "Display"
+msgstr "표시"
+
+msgid "Display and speech"
+msgstr "표시·발화"
+
+msgid "Display duration"
+msgstr "표시 시간"
+
+msgid "Display name (optional)"
+msgstr "표시 이름 (선택)"
+
+msgid "Display only"
+msgstr "표시만"
+
+msgid "Display order also changes. "
+msgstr "표시 순서도 바뀝니다. "
+
+msgid "Display time"
+msgstr "표시 시각"
+
+msgid "Don't save"
+msgstr "저장 안 함"
+
+msgid "Done"
+msgstr "처리 완료"
+
+msgid "Draft and local recovery record differ."
+msgstr "초안과 로컬 복구 기록이 일치하지 않습니다."
+
+msgid "Draft autosaved"
+msgstr "초안 자동 저장됨"
+
+msgid "Draft base differs from current saved version."
+msgstr "초안의 기준판과 현 저장판이 다릅니다."
+
+msgid "Draft changed in another window · Copy "
+msgstr "다른 창에서 초안 변경 · 사본 "
+
+#, python-brace-format
+msgid "Draft reply · {key} · {value}"
+msgstr "작성 중인 답변 · {key} · {value}"
+
+msgid "Draft restored"
+msgstr "초안 복원"
+
+msgid "Draft save failed"
+msgstr "초안 저장 실패"
+
+msgid "Draft save failed · Project save stopped"
+msgstr "초안 저장 실패 · 프로젝트 저장을 중단했습니다."
+
+msgid "Drafting"
+msgstr "작성 중"
+
+msgid "Drag horizontally to pan."
+msgstr "좌우로 끌어 표시 구간을 옮깁니다."
+
+msgid "Drag on the spectrum or mark start and end."
+msgstr "스펙트럼을 끌거나 시작과 종료 시각을 찍으세요."
+
+msgid "Drag selected cue to reposition"
+msgstr "선택한 자막을 끌어 위치 조정"
+
+msgid "Drop a video with SRT or ASS subtitles, or a saved work file."
+msgstr "영상과 SRT·ASS를 함께 놓거나 저장한 작업 파일을 끌어다 놓으세요."
+
+msgid "Drop one video with SRT or ASS files, or a single work file"
+msgstr "영상 한 개와 SRT·ASS 파일을 함께 놓거나 작업 파일 하나를 놓으세요"
+
+msgid "Duplicate ID"
+msgstr "중복 ID"
+
+msgid "Duplicate SRT annotation · "
+msgstr "SRT 대사에 주석을 중복 지정했습니다 · "
+
+msgid "Duplicate body text"
+msgstr "중복 본문"
+
+msgid "Duplicate screen text"
+msgstr "화면 문자 중복"
+
+msgid "Duplicate track"
+msgstr "트랙 복제"
+
+#, python-brace-format
+msgid "Earlier work · {value}"
+msgstr "이전 작업 {value}개"
+
+msgid "Edit"
+msgstr "수정"
+
+msgid "Edit an unsaved comment in the input field."
+msgstr "저장 전 코멘트를 입력란에서 수정합니다."
+
+msgid "Edit at playhead"
+msgstr "재생 위치 편집"
+
+msgid "Edit cue text"
+msgstr "자막 본문 수정"
+
+msgid "Edit shared format"
+msgstr "공유 서식 편집"
+
+msgid "Edit text"
+msgstr "본문 수정"
+
+msgid "Edit text or display time."
+msgstr "본문이나 표시 시간을 수정하세요."
+
+msgid "Edit the old two-speaker format and save again."
+msgstr "이전 두 화자 서식을 편집해 다시 저장하세요."
+
+msgid "Edit this text manually. Keep the original line count and speakers."
+msgstr "직접 교정할 본문입니다. 원래 줄 수와 화자를 유지하세요."
+
+msgid "Edited manually"
+msgstr "사람이 직접 편집함"
+
+msgid "Editing"
+msgstr "내 편집 중"
+
+msgid "Editing language"
+msgstr "편집 중인 언어"
+
+msgid "Editing lock changed. Check the latest version and lock."
+msgstr "작업권이 변경됐습니다. 최신판과 작업권을 확인하세요."
+
+msgid "Edition ID"
+msgstr "판본 ID"
+
+msgid "Edition mismatch"
+msgstr "판본 불일치"
+
+msgid "Editor"
+msgstr "편집 화면"
+
+msgid "Edits changed. Cancel and reopen."
+msgstr "편집 내용이 달라졌습니다. 취소 후 다시 열어 주세요."
+
+msgid "Empty Spanish track added. Both original outputs and fingerprints match."
+msgstr "빈 스페인어 트랙 추가 · 양쪽 기존 결과와 지문 일치"
+
+msgid "Empty range · Enter text and add"
+msgstr "빈 구간 · 본문 입력 후 추가"
+
+msgid "Empty screen text track required"
+msgstr "빈 화면 문자 트랙 필요"
+
+msgid "Empty work file"
+msgstr "빈 작업 파일"
+
+msgid "End"
+msgstr "끝"
+
+msgid "End (s)"
+msgstr "끝 (초)"
+
+msgid "End must be later than start."
+msgstr "종료 시각은 시작 시각보다 늦어야 합니다."
+
+msgid "English"
+msgstr "영어"
+
+msgid "English SRT registered, reviewed and finalized"
+msgstr "영어 SRT 등록 · 검수 · 확정"
+
+msgid "Enlarge video"
+msgstr "영상 확대"
+
+msgid "Ensure the entire cue fits within the annotation interval"
+msgstr "SRT 주석의 화면 표시 구간 안에 대사 전체가 들어가는지 다시 확인하세요"
+
+msgid "Enter a comment and check the target.\n"
+msgstr "코멘트를 입력하고 대상을 확인하세요.\n"
+
+msgid "Enter a comment below the video and press Ctrl+Enter."
+msgstr "영상 아래에 코멘트를 입력하고 Ctrl+Enter를 누르세요."
+
+msgid "Enter a note"
+msgstr "메모를 입력하세요"
+
+msgid "Enter a review reason"
+msgstr "심사 이유를 입력하세요"
+
+msgid "Enter a review reason first."
+msgstr "심사 이유를 먼저 입력하세요."
+
+msgid "Enter a shift, e.g. −0.300 to move 0.3 seconds earlier"
+msgstr "이동할 시간을 입력하세요. 예) 0.3초 앞당기려면 −0.300"
+
+msgid "Enter a time within the video · Example 00:02.320"
+msgstr "영상 범위 안의 시각을 입력하세요 · 예 00:02.320"
+
+msgid "Enter a title and languages"
+msgstr "제목과 언어를 입력하세요"
+
+msgid "Enter seconds with up to three decimal places, e.g. 0.300"
+msgstr "초 단위로 소수점 아래 세 자리까지 입력하세요. 예) 0.300"
+
+msgid "Enter text without blank lines."
+msgstr "빈 줄 없이 본문을 입력하세요."
+
+msgid "Enter track ID, language code and reason."
+msgstr "트랙 ID, 언어 코드, 사유를 입력하세요."
+
+msgid "Enter two lines for two speakers."
+msgstr "두 사람 대화는 두 줄을 입력하세요."
+
+msgid "Enter two lines to prefix each with a dash."
+msgstr "두 사람 대화는 두 줄을 입력하면 각 줄 앞에 - 기호를 붙입니다."
+
+msgid "Enter verbatim from dialogue"
+msgstr "대사에서 그대로 입력"
+
+msgid "Enter what you heard or suggest"
+msgstr "들린 부분 또는 제안 내용을 입력하세요"
+
+msgid "Enter your suggestion in the notes."
+msgstr "직접 제안할 내용을 추가 의견에 적어 주세요."
+
+msgid "Entire episode"
+msgstr "편 전체"
+
+msgid "Entire language track"
+msgstr "언어 트랙 전체"
+
+msgid "Entire project"
+msgstr "작품 전체"
+
+msgid "Entire track"
+msgstr "전체"
+
+msgid "Episode ID"
+msgstr "편 ID"
+
+msgid "Episode details"
+msgstr "이 편 상세"
+
+msgid "Episode not found"
+msgstr "해당 회차가 없습니다"
+
+msgid "Episode or work file required"
+msgstr "편 또는 작업 파일 필요"
+
+msgid "Example · Note"
+msgstr "예 · 주석"
+
+msgid "Exclude the speaker mark from the quote"
+msgstr "SRT 주석의 화자 표시를 제외하고 인용하세요"
+
+msgid "Excluded"
+msgstr "제외"
+
+msgid "Existing cue mapping JSON (line → ID)"
+msgstr "기존 자막 대응 JSON (행 번호 → ID)"
+
+msgid "Existing response conflict"
+msgstr "기존 응답과 충돌"
+
+msgid "Export all tracks…"
+msgstr "모든 트랙 내보내기…"
+
+msgid "Export outside the episode or to its runs or exports folder."
+msgstr "편 밖 또는 해당 편의 runs·exports에 내보내세요."
+
+msgid "Export review copy"
+msgstr "검토용 작업본 내보내기"
+
+msgid "Export subtitles…"
+msgstr "자막 내보내기…"
+
+#, python-brace-format
+msgid "Export {format} using output settings…"
+msgstr "출력 구성 · {format} 내보내기…"
+
+msgid "External change detected. Use Save as."
+msgstr "외부 변경 감지 · 다른 이름으로 저장하세요"
+
+msgid "External change or check failed · Stop saving and check the copy. "
+msgstr "외부 변경 또는 확인 실패 · 저장을 중단하고 사본을 확인하세요. "
+
+msgid "External change. Check the latest version."
+msgstr "외부 판본 변경 · 최신판을 확인하세요."
+
+msgid "External change. Keep the draft and reopen."
+msgstr "외부 판본 변경 · 초안을 보존하고 다시 여세요."
+
+msgid "External changes detected. Keep the draft and reopen to check what was saved."
+msgstr "외부 변경을 감지했습니다. 초안을 보관한 뒤 다시 열어 저장 범위를 확인하세요."
+
+msgid "External changes detected. Keep the draft and reopen."
+msgstr "외부 변경 감지 · 초안을 보관하고 다시 여세요."
+
+#, python-brace-format
+msgid "Extracted audio fingerprint mismatch · {file}"
+msgstr "추출 음성 지문 불일치 · {file}"
+
+msgid "File"
+msgstr "파일"
+
+msgid "File changed during media check. Retry."
+msgstr "미디어 검사 중 파일이 변경됐습니다. 다시 확인하세요."
+
+msgid "File check canceled."
+msgstr "파일 확인을 취소했습니다."
+
+#, python-brace-format
+msgid "File not found · {details}"
+msgstr "파일을 찾을 수 없습니다 · {details}"
+
+msgid "Filter active work, completed records and archives."
+msgstr "진행 중인 작업과 처리한 기록, 보관함을 구분합니다."
+
+msgid "Find comments"
+msgstr "코멘트 검색"
+
+msgid "Find comments by cue, range, position, track or project."
+msgstr "선택 자막·구간·시점·트랙·작품으로 코멘트를 찾습니다."
+
+msgid "Find cues in the editing language and edit text and timing."
+msgstr "편집 언어의 자막을 검색하고 본문과 시각을 수정합니다."
+
+msgid "Find differences"
+msgstr "차이 찾기"
+
+msgid "Find requests and notices"
+msgstr "검수 요청·전달사항 검색"
+
+msgid "Find requests and notices by status."
+msgstr "검수 요청과 전달사항을 처리 상태로 찾습니다."
+
+msgid "Find text"
+msgstr "본문 찾기"
+
+msgid "Finish blind listening before adding cues."
+msgstr "가림 청취를 마친 뒤 자막을 추가하세요."
+
+msgid "Finish composing text before closing"
+msgstr "입력 조합을 마친 뒤 닫아 주세요"
+
+msgid "Finish input and save first."
+msgstr "입력과 저장을 먼저 마치세요."
+
+msgid "Finish input and saving, then try again."
+msgstr "입력과 저장이 끝난 뒤 다시 시도하세요."
+
+msgid "Finish the first listen and reveal subtitles and possible answers."
+msgstr "첫 청취를 마치고 자막과 답변 후보를 표시합니다."
+
+msgid "First listen · Subtitles and candidates are hidden. Listen before revealing them."
+msgstr "첫 청취 · 자막과 후보를 가렸습니다. 원음을 듣고 후보를 공개하세요."
+
+msgid "Fixed position x,y · Blank for auto"
+msgstr "고정 위치 x,y · 빈칸은 자동"
+
+msgid "Follow cues"
+msgstr "목록 따라가기"
+
+msgid "Follow-up draft"
+msgstr "재검토 초안"
+
+msgid "Follow-up draft · "
+msgstr "재검토 초안 · "
+
+msgid "Follow-up registered · Not yet saved. Press Ctrl+S."
+msgstr "재검토 요청 등록 · 아직 저장 전입니다. Ctrl+S로 저장하세요."
+
+#, python-brace-format
+msgid "Follow-up · {text}"
+msgstr "재검토 요청 · {text}"
+
+msgid "Font"
+msgstr "글꼴"
+
+msgid "Font size per line"
+msgstr "줄별 글자 크기"
+
+#, python-brace-format
+msgid "Font {font} → {actual}"
+msgstr "글꼴 {font} → {actual}"
+
+msgid "For many-to-many structures specify each parent and mapping in adopt."
+msgstr "다대다 구조는 adopt에서 각 부모와 대응을 직접 지정하세요."
+
+msgid "Format"
+msgstr "서식"
+
+msgid "Format and combined text"
+msgstr "서식·병기"
+
+msgid "Format and properties (same display)"
+msgstr "서식·속성 (표시 동일)"
+
+msgid "Format · "
+msgstr "서식 · "
+
+#, python-brace-format
+msgid "Found {value} matches. Choose where to insert."
+msgstr "{value}곳에서 찾았습니다. 삽입할 위치를 선택하세요."
+
+msgid "Full screen"
+msgstr "전체 화면"
+
+msgid "Further edits affect this location. Review it again."
+msgstr "반영 위치에 후속 변경이 있습니다. 추가 확인을 권합니다."
+
+msgid "Gap"
+msgstr "빈 구간"
+
+msgid "Gap (ms)  "
+msgstr "빈 구간 (ms)  "
+
+msgid "Get started"
+msgstr "시작하기"
+
+msgid "Go to comparison track"
+msgstr "비교 트랙으로 이동"
+
+#, python-brace-format
+msgid "Handoff base · {checkpoint} ({value})"
+msgstr "인계 기준 · {checkpoint} ({value})"
+
+msgid "Help"
+msgstr "도움말"
+
+msgid "Hidden"
+msgstr "숨김"
+
+msgid "Hide editing controls to enlarge video or return to editing."
+msgstr "편집 영역을 숨겨 영상을 확대하거나 다시 편집 화면으로 돌아갑니다."
+
+msgid "Hold recorded · Unsaved"
+msgstr "보류 기록됨 · 저장 전"
+
+msgid "Hold resolved"
+msgstr "보류 해소"
+
+msgid "Hold resolved · "
+msgstr "보류 해소 · "
+
+msgid "Import"
+msgstr "가져오기"
+
+msgid "Import SRT"
+msgstr "SRT 가져오기"
+
+msgid "Import SRT into track…"
+msgstr "트랙 SRT 가져오기…"
+
+msgid "Import linked work as a new track"
+msgstr "연결된 작업은 새 트랙으로 가져오세요"
+
+msgid "Import subtitles…"
+msgstr "자막 가져오기…"
+
+msgid "Import tracks with notes as new tracks"
+msgstr "노트가 있는 트랙은 새 트랙으로 가져오세요"
+
+msgid "In standalone mode, leave comments below the video and save them in the work file."
+msgstr "독립 작업에서는 영상 아래에 코멘트를 남기고 작업 파일에 저장할 수 있습니다."
+
+msgid "Include parentheses, e.g. (lighthouse)"
+msgstr "괄호 포함 · 예 (등대)"
+
+msgid "Independent change"
+msgstr "독립 변경"
+
+msgid "Individual sizes · Unlink"
+msgstr "개별 크기 · 연결 해제"
+
+msgid "Initial snapshot registered. Check the tracks and review targets next."
+msgstr "초기 스냅샷 등록 완료. 다음 작업은 트랙과 검수 대상 확인."
+
+msgid "Initial version"
+msgstr "최초 등록판"
+
+msgid "Inline SRT annotations allow up to two lines"
+msgstr "SRT 대사 안 주석은 두 줄까지 가능합니다"
+
+msgid "Input video"
+msgstr "입력 영상"
+
+msgid "Insert in dialogue"
+msgstr "대사 안에 삽입"
+
+msgid "Inspect and import ASS…"
+msgstr "ASS 검사·가져오기…"
+
+msgid "Integer 1–999 · Blank for style default"
+msgstr "1–999 정수 · 빈칸은 스타일 기본값"
+
+msgid "Interface language"
+msgstr "인터페이스 언어"
+
+msgid "Interface language changes take effect the next time you start Kerkizo."
+msgstr "인터페이스 언어는 Kerkizo를 다시 열면 적용됩니다."
+
+msgid "Interface language for this session"
+msgstr "이번 실행의 인터페이스 언어"
+
+msgid "Interrupted edit recovered. Check remaining input."
+msgstr "중단된 편집을 복구했습니다. 남은 입력을 확인하세요."
+
+msgid "Invalid FFmpeg settings"
+msgstr "FFmpeg 설정 오류"
+
+msgid "Invalid bookmark time"
+msgstr "북마크 시각 오류"
+
+msgid "Invalid comparison view"
+msgstr "대조 화면 정보 오류"
+
+msgid "Invalid note format"
+msgstr "메모 형식 오류"
+
+msgid "Invalid note interval"
+msgstr "메모 구간 오류"
+
+msgid "Invalid note or bookmark"
+msgstr "메모 또는 북마크 오류"
+
+msgid "Invalid note quote"
+msgstr "메모 인용 오류"
+
+msgid "Invalid note range"
+msgstr "메모 범위 오류"
+
+msgid "Invalid note target"
+msgstr "메모 대상 오류"
+
+msgid "Invalid restore manifest version"
+msgstr "복원 목록 버전 오류"
+
+msgid "Invalid review interval"
+msgstr "검수 구간 오류"
+
+msgid "Invalid selection or note"
+msgstr "선택 또는 메모 오류"
+
+msgid "Invalid split position"
+msgstr "분할 위치 오류"
+
+msgid "Invalid text draft"
+msgstr "본문 초안 오류"
+
+msgid "Invalid time range"
+msgstr "시간 범위 오류"
+
+msgid "Invalid track or zoom"
+msgstr "트랙 또는 확대율 오류"
+
+msgid "Invalid video details"
+msgstr "영상 정보 오류"
+
+msgid "Invalid video list"
+msgstr "잘못된 영상 목록"
+
+msgid "Invalid view data"
+msgstr "화면 정보 오류"
+
+msgid "Invalid view settings"
+msgstr "화면 설정 오류"
+
+msgid "Italic (-1 or 0)"
+msgstr "기울임 (-1 또는 0)"
+
+msgid "Items were handled together. Only related changes are shown. Individual reasons cannot be separated."
+msgstr "여러 항목을 함께 처리해 대상과 연결된 변경만 추렸습니다. 개별 수정 사유는 구분할 수 없습니다."
+
+msgid "Japanese"
+msgstr "일본어"
+
+msgid "Japanese source overlay · Review only"
+msgstr "영상 위 일본어 원문 · 검수용"
+
+msgid "Japanese transcript registered, corrected and finalized"
+msgstr "일본어만 등록 · 교정 · 확정"
+
+msgid "KERKIZO_TURN and SUBWORK_TURN differ."
+msgstr "KERKIZO_TURN과 SUBWORK_TURN이 다릅니다."
+
+msgid "Keep"
+msgstr "유지"
+
+msgid "Keep a copy and close"
+msgstr "사본 보존 후 닫기"
+
+msgid "Keep a copy and open latest"
+msgstr "사본 보존 후 최신판 열기"
+
+msgid "Keep a copy and use saved version"
+msgstr "사본 보존 후 현 저장판 채택"
+
+msgid "Keep comment target and time while navigating."
+msgstr "다른 구간으로 이동해도 코멘트의 대상과 시각을 유지합니다."
+
+msgid "Keep draft and close"
+msgstr "초안 보관 후 닫기"
+
+msgid "Keep existing cues and review source alignment separately."
+msgstr "기존 자막은 유지합니다. 원문과의 대응은 별도로 검토합니다."
+
+#, python-brace-format
+msgid "Keep links to {count} other cues."
+msgstr "상대 자막 {count}개와의 연결을 유지합니다."
+
+msgid "Keep personal settings out of the diagnostics folder"
+msgstr "개인 설정은 진단 폴더에 넣을 수 없습니다"
+
+msgid "Keep showing this item in the list and timeline after processing."
+msgstr "처리한 뒤에도 목록과 시간축에 계속 표시합니다."
+
+msgid "Keep this target and time when navigating."
+msgstr "다른 구간으로 이동해도 현재 대상과 시각을 유지합니다."
+
+msgid "Keep your draft reply and return to the review list."
+msgstr "작성 중인 답변을 유지하고 검수 목록으로 돌아갑니다."
+
+msgid "Kerkizo subtitle editor"
+msgstr "Kerkizo 자막 편집기"
+
+msgid "Keyboard shortcuts"
+msgstr "키보드 단축키"
+
+msgid "Korean"
+msgstr "한국어"
+
+msgid "Language code"
+msgstr "언어 코드"
+
+msgid "Language codes include ko, ja and en"
+msgstr "언어 코드 예시 · ko, ja, en"
+
+msgid "Language to edit"
+msgstr "편집할 언어"
+
+msgid "Last 2 s"
+msgstr "직전 2초"
+
+msgid "Last check undone."
+msgstr "직전 결과 확인을 취소했습니다."
+
+msgid "Later    "
+msgstr "이후    "
+
+msgid "Latest results"
+msgstr "최근 결과순"
+
+msgid "Layer"
+msgstr "레이어"
+
+msgid "Layout"
+msgstr "배치"
+
+msgid "Layout and SRT display"
+msgstr "배치와 SRT 표시"
+
+msgid "Layout locked "
+msgstr "잠긴 자막 배치 "
+
+msgid "Left margin"
+msgstr "왼쪽 여백"
+
+msgid "Line breaks"
+msgstr "줄바꿈"
+
+msgid "Line counts differ. Select line breaks too."
+msgstr "줄 수가 다릅니다. 줄바꿈도 함께 선택하세요."
+
+#, python-brace-format
+msgid "Line {i} size must be blank or an integer from 1 to 999"
+msgstr "{i}행 크기에는 1–999 정수를 입력하거나 비워 두세요"
+
+#, python-brace-format
+msgid "Line {i} · {text}"
+msgstr "{i}행    {text}"
+
+#, python-brace-format
+msgid "Line {line} · "
+msgstr "{line}행 · "
+
+#, python-brace-format
+msgid "Line {line} · {style} · {text}"
+msgstr "{line}행   {style}   {text}"
+
+#, python-brace-format
+msgid "Line {value}, character {value2} · {context}"
+msgstr "{value}행 {value2}자 · {context}"
+
+msgid "Link"
+msgstr "연결"
+
+msgid "Link SRT and ASS to a two-track copy…"
+msgstr "두 트랙 사본에 SRT·ASS 연결…"
+
+msgid "Link edges"
+msgstr "경계 연결"
+
+msgid "Link working copy"
+msgstr "작업본 연결"
+
+#, python-brace-format
+msgid "Linked comments {count} · {summary}"
+msgstr "연결된 의견 {count}건   {summary}"
+
+msgid "Linked deletion target. Check links first."
+msgstr "연결된 삭제 대상 · 연결 먼저 확인"
+
+#, python-brace-format
+msgid "Linked now {n} · After applying {count}. Choose individual sizes to change this cue only."
+msgstr "현재 연결 {n}개 · 적용 후 {count}개. 이 자막만 수정하려면 개별 크기를 선택하세요."
+
+msgid "Linked source"
+msgstr "연결 원문 原文"
+
+#, python-brace-format
+msgid "Links removed {count} · Unresolved after changes {count2} · Warnings {count3}"
+msgstr "연결 해제 {count}건  ·  변경 후 전체 미결 {count2}건  ·  경고 {count3}건"
+
+#, python-brace-format
+msgid "Links to {count} other cues will be removed. Other tracks keep their cues."
+msgstr "상대 자막 {count}개와의 연결이 해제됩니다. 다른 트랙의 자막은 유지됩니다."
+
+msgid "List or timeline · Ctrl to add, Shift for range"
+msgstr "목록·시간축에서 Ctrl로 추가 선택 · Shift로 범위 선택"
+
+msgid "Listen"
+msgstr "듣기"
+
+msgid "Listen on loop"
+msgstr "반복 듣기"
+
+msgid "Listen to the selection or use it for a cue or comment."
+msgstr "선택 구간을 듣거나 자막·코멘트에 사용합니다."
+
+msgid "Listening check"
+msgstr "청취 확인"
+
+msgid "Load sizes"
+msgstr "크기 불러오기"
+
+msgid "Location differs from the original draft."
+msgstr "원래 초안과 위치가 다릅니다."
+
+msgid "Lock acquisition, write protection, reads, notices and release verified"
+msgstr "한 편의 작업권 인수, 쓰기 차단, 조회, 전달사항과 반납 확인"
+
+#, python-brace-format
+msgid "Lock change · {key} · {fields}"
+msgstr "잠금 변경 · {key} · {fields}"
+
+msgid "Lock layout"
+msgstr "배치 잠금"
+
+msgid "Lock target"
+msgstr "대상 고정"
+
+msgid "Lock text"
+msgstr "본문 잠금"
+
+msgid "Lock text, timing and layout separately. Save to the project with Ctrl+S."
+msgstr "본문·표시 시각·배치를 각각 잠급니다. Ctrl+S로 프로젝트에 저장합니다."
+
+msgid "Lock timing"
+msgstr "시간 잠금"
+
+msgid "Locked cue. Unlock it under Cue protection first. "
+msgstr "잠긴 자막입니다. 자막 보호에서 먼저 잠금을 해제하세요. "
+
+msgid "Locked target · "
+msgstr "고정 대상 · "
+
+msgid "Loop"
+msgstr "반복"
+
+msgid "Loop / Stop"
+msgstr "반복 / 중지"
+
+msgid "Loop / Stop · F9"
+msgstr "반복 / 중지 · F9"
+
+msgid "Loop only the selection. Stop with F9."
+msgstr "선택한 구간만 반복합니다. · F9로 중지"
+
+msgid "Loop or stop the selected range. · F9"
+msgstr "선택한 구간을 반복하거나 중지합니다. · F9"
+
+msgid "Loop padding (ms)"
+msgstr "반복 여백 (ms)"
+
+msgid "Loop range"
+msgstr "구간 반복"
+
+msgid "Loop the requested range. · F9"
+msgstr "요청에 지정된 구간을 반복합니다. · F9"
+
+msgid "Lyrics"
+msgstr "가사"
+
+msgid "Manage tracks"
+msgstr "트랙 관리"
+
+msgid "Manually locked"
+msgstr "직접 고정"
+
+msgid "Margins · left,right,vertical"
+msgstr "개별 여백 좌,우,수직"
+
+msgid "Mark checked on this device without changing the decision."
+msgstr "이 기기에서 확인한 결과로 표시합니다. 판정은 변경되지 않습니다."
+
+msgid "Mark end"
+msgstr "종료 찍기"
+
+msgid "Mark read"
+msgstr "읽음으로 표시"
+
+msgid "Mark start"
+msgstr "시작 찍기"
+
+msgid "Mark the last result as unchecked again."
+msgstr "마지막으로 확인한 결과를 미확인 상태로 되돌립니다."
+
+msgid "Mark this notice as read on this computer."
+msgstr "이 컴퓨터에서 확인한 안내로 표시합니다."
+
+msgid "Mark unread"
+msgstr "읽지 않음으로 표시"
+
+msgid "Media changed during analysis"
+msgstr "분석 도중 미디어 변경"
+
+msgid "Media changed · Save and reopen"
+msgstr "미디어 변경 감지 · 저장 후 작업을 다시 열어 주세요"
+
+msgid "Media changed. Relink it."
+msgstr "미디어 변경 감지 · 다시 연결하세요"
+
+msgid "Media changed. Reopen the file."
+msgstr "미디어 변경 감지 · 다시 열어 주세요"
+
+msgid "Merge"
+msgstr "합치기"
+
+msgid "Merge checked cues.\nCheck text and start and end times in the preview."
+msgstr "체크한 자막을 한 개로 합칩니다.\n미리보기에서 본문과 시작·종료 시각을 확인하세요."
+
+msgid "Merge event"
+msgstr "병합"
+
+#, python-brace-format
+msgid "Merge {n}"
+msgstr "{n}개 합치기"
+
+#, python-brace-format
+msgid "Merge {n} cues into one?"
+msgstr "{n}개를 한 자막으로 합칠까요?"
+
+msgid "Missing body text"
+msgstr "본문 누락"
+
+#, python-brace-format
+msgid "Missing fonts · {missing}  "
+msgstr "글꼴 누락 {missing}개  "
+
+#, python-brace-format
+msgid "Missing from restore manifest · {file}"
+msgstr "복원 목록에 없습니다 · {file}"
+
+msgid "Move both edges, preserving durations and gaps between selected cues."
+msgstr "시작과 끝을 함께 옮깁니다. 표시 길이와 선택한 자막 사이의 간격은 유지됩니다."
+
+msgid "Move range"
+msgstr "이동 범위"
+
+msgid "Move standalone work to an empty registered episode"
+msgstr "독립 작업본을 빈 등록 편으로 전환"
+
+msgid "Move the slider between cue start and end."
+msgstr "자막의 시작과 끝 사이로 슬라이더를 옮기세요."
+
+msgid "Move to an empty episode in a project…"
+msgstr "기존 프로젝트의 빈 편으로 전환…"
+
+msgid "Move to empty episode · "
+msgstr "빈 편으로 전환 · "
+
+msgid "Move, merge or delete selected cues together."
+msgstr "선택한 자막을 함께 이동하거나 합치고 삭제할 수 있습니다."
+
+msgid "Multiple candidates"
+msgstr "후보 여럿"
+
+msgid "My comment"
+msgstr "내 코멘트"
+
+msgid "Name a saved version ·  "
+msgstr "저장된 판본에 이름 붙이기  ·  "
+
+#, python-brace-format
+msgid "Name and size changes apply to the {count} cues below."
+msgstr "이름과 크기를 바꾸면 아래 {count}개 자막에 함께 적용됩니다."
+
+msgid "Name for duplicated style"
+msgstr "새 스타일로 복제할 이름"
+
+msgid "Name these sizes to share within this copy."
+msgstr "입력한 크기에 이름을 붙여 이 작업본에서 공유합니다."
+
+msgid "Needs review"
+msgstr "검수 필요"
+
+msgid "New"
+msgstr "새 소식"
+
+msgid "New commit or tag name"
+msgstr "새 커밋 또는 태그 이름"
+
+msgid "New decisions"
+msgstr "새 처리 결과"
+
+msgid "New file"
+msgstr "새 파일"
+
+msgid "New file saved · "
+msgstr "새 파일 저장 · "
+
+msgid "New notices"
+msgstr "새 전달사항"
+
+msgid "New project from video…"
+msgstr "새 프로젝트 · 영상 선택…"
+
+msgid "New project · transcript / translation:t0 / other"
+msgstr "새 프로젝트 · transcript / translation:t0 / other"
+
+msgid "New proposal"
+msgstr "신규"
+
+msgid "New result · "
+msgstr "새 결과 · "
+
+msgid "New review copy"
+msgstr "새 검토 사본"
+
+msgid "New shared format"
+msgstr "새 공유 서식"
+
+msgid "New subtitle track…"
+msgstr "새 자막 트랙…"
+
+msgid "New track ID"
+msgstr "새 트랙 ID"
+
+msgid "New work"
+msgstr "새 작업"
+
+msgid "New work file"
+msgstr "새 작업 파일"
+
+msgid "New workspace directory"
+msgstr "새 작업 공간 폴더"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "Next bookmark"
+msgstr "다음 북마크"
+
+msgid "Next ›"
+msgstr "다음 ›"
+
+msgid "Next →"
+msgstr "다음 →"
+
+msgid "No adjacent cue to swap."
+msgstr "교환할 이웃 자막이 없습니다."
+
+msgid "No agent saves recorded yet."
+msgstr "아직 에이전트로 기록된 저장이 없습니다."
+
+msgid "No archived items."
+msgstr "보관한 항목이 없습니다."
+
+msgid "No base transcript. Add a transcript first."
+msgstr "기준 전사가 없습니다. 전사를 먼저 추가하세요."
+
+msgid "No changed ranges to play"
+msgstr "재생할 변경 구간이 없습니다"
+
+msgid "No comments match the filters."
+msgstr "선택한 조건에 맞는 코멘트가 없습니다."
+
+msgid "No cue"
+msgstr "자막 없음"
+
+msgid "No cues were edited by this decision."
+msgstr "이 판정으로 수정된 자막은 없습니다."
+
+msgid "No current cue"
+msgstr "현재 큐 없음"
+
+msgid "No differences to display."
+msgstr "표시할 차이가 없습니다."
+
+msgid "No edges to link"
+msgstr "경계 연결 대상 없음"
+
+msgid "No episodes to compare"
+msgstr "비교할 편 없음"
+
+msgid "No line format link to remove"
+msgstr "해제할 줄별 서식 연결이 없습니다"
+
+msgid "No line format to delete"
+msgstr "삭제할 줄별 서식이 없습니다"
+
+msgid "No linked comments now · See Review and decisions for earlier records"
+msgstr "현재 연결된 코멘트 없음 · 검수·판정에서 당시 기록을 보세요"
+
+msgid "No matches.  "
+msgstr "일치하는 문구가 없습니다.  "
+
+msgid "No matching cue"
+msgstr "해당 자막 없음"
+
+msgid "No matching notices."
+msgstr "이 조건에 맞는 전달사항이 없습니다."
+
+msgid "No matching requests."
+msgstr "이 조건에 맞는 요청이 없습니다."
+
+msgid "No messages"
+msgstr "받은 메시지가 없습니다"
+
+msgid "No neighboring cue in this direction."
+msgstr "해당 방향에 이웃 자막이 없습니다."
+
+msgid "No neighboring cue to swap with."
+msgstr "순서를 바꿀 이웃 자막이 없습니다."
+
+msgid "No new changes"
+msgstr "새로 반영할 내용 없음"
+
+msgid "No notes"
+msgstr "노트 없음"
+
+msgid "No overlap"
+msgstr "시간 미교차"
+
+msgid "No proposals. Import one using the CLI offer command."
+msgstr "받은 제안이 없습니다. CLI의 offer 명령으로 제안을 가져오세요."
+
+msgid "No related review records"
+msgstr "관련 검수 기록 없음"
+
+msgid "No results to check. See All records for earlier comments."
+msgstr "확인할 결과가 없습니다. 이전 의견은 전체 기록에서 확인하세요."
+
+msgid "No saved copies"
+msgstr "보관한 사본 없음"
+
+msgid "No saved differences"
+msgstr "저장된 차이가 없습니다"
+
+msgid "No standalone copy stored for this episode"
+msgstr "이 편에 보존된 독립 작업본이 없습니다"
+
+msgid "No subtitles"
+msgstr "무자막"
+
+msgid "No tracks"
+msgstr "트랙이 없습니다"
+
+msgid "No video · Visual check skipped"
+msgstr "영상 없음 · 화면 검증 미실시"
+
+msgid "None"
+msgstr "없음"
+
+msgid "None of these"
+msgstr "후보에 없음"
+
+#, python-brace-format
+msgid "Not a regular file · {file}"
+msgstr "일반 파일이 아닙니다 · {file}"
+
+msgid "Not selected"
+msgstr "미선택"
+
+msgid "Note · "
+msgstr "노트 · "
+
+msgid "Notes · Heard text or suggestion"
+msgstr "추가 의견 · 들린 부분 또는 제안"
+
+msgid "Notes · What you heard or propose"
+msgstr "추가 의견 · 들린 부분 또는 제안 내용"
+
+msgid "Notices"
+msgstr "전달사항"
+
+msgid "Omit"
+msgstr "생략"
+
+msgid "On hold"
+msgstr "보류"
+
+msgid "On-screen text"
+msgstr "화면 문자"
+
+msgid "One side only"
+msgstr "한쪽만"
+
+msgid "Only this cue changes. Create a shared format or choose one with the same line count."
+msgstr "이 자막만 바뀝니다. 공유 서식을 만들거나 같은 줄 수의 서식을 선택할 수 있습니다."
+
+msgid "Open"
+msgstr "열기"
+
+msgid "Open a project to see agent requests and notices."
+msgstr "프로젝트를 열면 에이전트의 검수 요청과 전달사항이 여기에 표시됩니다."
+
+msgid "Open a saved .subwork file or a registered episode first"
+msgstr "먼저 저장한 .subwork 파일이나 등록 편을 여세요"
+
+msgid "Open a standalone .subwork file, video or SRT."
+msgstr "독립 작업 파일(.subwork), 영상 또는 SRT를 엽니다."
+
+msgid "Open a standalone copy with separate body and screen tracks"
+msgstr "분리한 본문과 화면 트랙 두 개가 있는 독립 사본을 여세요"
+
+msgid "Open a work file, video, SRT or ASS"
+msgstr "작업 파일, 영상 또는 SRT·ASS 열기"
+
+msgid "Open and read the notice."
+msgstr "전달사항을 열어 내용을 확인합니다."
+
+msgid "Open cue list and return to selection"
+msgstr "자막 목록 열기 · 선택한 자막으로 돌아가기"
+
+msgid "Open one ASS file at a time"
+msgstr "ASS 파일은 하나씩 여세요"
+
+msgid "Open or replace video…"
+msgstr "영상 열기 / 교체…"
+
+msgid "Open project…"
+msgstr "프로젝트 열기…"
+
+msgid "Open request and jump to its range."
+msgstr "검수 요청을 열고 해당 구간으로 이동합니다."
+
+#, python-brace-format
+msgid "Open subtitles and review history for {name}."
+msgstr "{name} 편의 자막과 검수 이력을 엽니다."
+
+msgid "Open the next item matching the current filter."
+msgstr "현재 조회 조건에서 다음 항목을 엽니다."
+
+msgid "Open work, video or subtitles…"
+msgstr "작업 파일 · 영상 · 자막 열기…"
+
+msgid "Open, save, export subtitles and set preferences"
+msgstr "작업 열기·저장·자막 내보내기와 환경 설정"
+
+msgid "Open…"
+msgstr "열기…"
+
+#, python-brace-format
+msgid "Operation failed · {details}"
+msgstr "작업 실패 · {details}"
+
+msgid "Order"
+msgstr "순서"
+
+msgid "Original comment target"
+msgstr "원래 의견 대상"
+
+msgid "Original copy"
+msgstr "원본 사본"
+
+msgid "Original cue changed. Requesting a time range instead."
+msgstr "원래 자막이 변경되어 시간 구간으로 요청합니다."
+
+msgid "Original cue removed. Select a range manually."
+msgstr "원래 자막이 없어졌습니다. 구간을 직접 선택해 주세요."
+
+#, python-brace-format
+msgid "Original item {parent} · Decision record {patch}"
+msgstr "원항목 {parent} · 판정 기록 {patch}"
+
+msgid "Original target · "
+msgstr "원래 대상 · "
+
+msgid "Original video and an applied standalone copy required"
+msgstr "원본 영상과 적용 완료된 독립 작업본 필요"
+
+msgid "Other"
+msgstr "기타"
+
+msgid "Other draft"
+msgstr "기타 작업본"
+
+msgid "Outline"
+msgstr "윤곽"
+
+msgid "Output"
+msgstr "출력"
+
+msgid "Output path mismatch"
+msgstr "출력 경로 불일치"
+
+msgid "Output settings changed"
+msgstr "출력 구성 변경"
+
+msgid "Output settings · "
+msgstr "출력 구성 · "
+
+#, python-brace-format
+msgid "Overlap reduced from {value} ms · Remaining {value2}"
+msgstr "겹침 {value}ms에서 축소 · 남은 {value2}"
+
+#, python-brace-format
+msgid "Overlap {value} ms · From {start} ms"
+msgstr "겹침 {value}ms · {start}ms부터"
+
+msgid "Overlap · After change "
+msgstr "시간 겹침 · 변경 후 "
+
+msgid "Overlapping speech"
+msgstr "동시 발화"
+
+msgid "Overview · Click to seek, drag to pan"
+msgstr "전체 구간 · 클릭 이동 · 드래그로 둘러보기"
+
+msgid "Overwrite original SRT · "
+msgstr "원본 SRT 덮어쓰기 · "
+
+msgid "Padding and gaps must be 0–60000 ms"
+msgstr "여백과 간격은 0~60000ms입니다"
+
+msgid "Padding ms"
+msgstr "여백 ms"
+
+msgid "Padding must be at least 0 ms"
+msgstr "여백은 0ms 이상이어야 합니다"
+
+msgid "Partial quote would change. Check links first."
+msgstr "부분 인용이 바뀝니다. 연결을 먼저 확인하세요."
+
+#, python-brace-format
+msgid "Partial quotes carried over · {moved}"
+msgstr "부분 인용 승계 {moved}건"
+
+#, python-brace-format
+msgid "Partial quotes restored · {value}"
+msgstr "부분 인용 복구 {value}건"
+
+#, python-brace-format
+msgid "Partial quotes unlinked {value} “{value2}” · Check pending translations"
+msgstr "부분 인용 해제 {value}건 ‘{value2}’ · 연결된 번역의 미결을 확인하세요"
+
+msgid "Partially heard"
+msgstr "일부만 들림"
+
+msgid "Partly applied"
+msgstr "일부 반영"
+
+msgid "Pause and apply the text"
+msgstr "일시 정지하고 본문을 적용하세요"
+
+msgid "Pause and edit the cue at the playhead"
+msgstr "일시 정지하고 현재 재생 위치의 자막 편집"
+
+msgid "Pending"
+msgstr "처리 대기"
+
+msgid "Per-line sizes set. Check line breaks and layout together in the editor."
+msgstr "줄별 크기가 지정된 자막입니다. 편집기에서 줄바꿈과 배치를 함께 확인하세요."
+
+#, python-brace-format
+msgid "Permission denied · {details}"
+msgstr "권한이 없습니다 · {details}"
+
+msgid "Pin"
+msgstr "고정"
+
+msgid "Pinned"
+msgstr "고정됨"
+
+msgid "Pinned items are always shown."
+msgstr "고정한 항목은 항상 표시합니다."
+
+msgid "Plain cue"
+msgstr "일반 자막"
+
+msgid "Play / Pause · Space or F7"
+msgstr "재생 / 일시 정지 · Space 또는 F7"
+
+msgid "Play all ranges"
+msgstr "연속 재생"
+
+msgid "Play changed ranges in the current editor. See the comparison for older subtitles."
+msgstr "현재 편집 화면에서 변경 구간을 재생합니다. 과거 자막은 비교 목록에서 확인하세요."
+
+msgid "Play changes"
+msgstr "변경 구간 재생"
+
+msgid "Play comment range"
+msgstr "코멘트 구간 듣기"
+
+msgid "Play first cue"
+msgstr "첫 자막 구간 재생"
+
+msgid "Play just this range once."
+msgstr "지정한 범위만 한 번 재생합니다."
+
+msgid "Play once"
+msgstr "한 번 듣기"
+
+msgid "Play one"
+msgstr "한 곳 재생"
+
+msgid "Play previous two seconds · F6"
+msgstr "직전 2초만 재생 · F6"
+
+msgid "Play range"
+msgstr "구간 듣기"
+
+msgid "Play selection once · F8"
+msgstr "선택 구간 한 번 듣기 · F8"
+
+msgid "Play the open video and subtitles."
+msgstr "현재 열린 영상과 자막으로 재생합니다."
+
+msgid "Play the requested range. · F8"
+msgstr "요청에 지정된 구간을 듣습니다. · F8"
+
+msgid "Play the selection once. · F8"
+msgstr "선택한 구간을 한 번 재생합니다. · F8"
+
+msgid "Play this range once in the current video."
+msgstr "현재 영상의 해당 구간을 한 번 재생합니다."
+
+msgid "Playback failed. Check the file and audio output, then retry."
+msgstr "재생 실패 · 파일과 오디오 출력 확인 후 다시 시도"
+
+msgid "Playback requires the same video"
+msgstr "같은 영상에서만 재생할 수 있습니다"
+
+#, python-brace-format
+msgid "Playing changes · {count} left · F7 to stop"
+msgstr "변경 구간 재생 · 남은 구간 {count}개 · F7 중지"
+
+msgid "Practice save verified. Answers and comments remain pending until reviewed."
+msgstr "연습의 저장 결과를 확인했습니다. 답변과 의견은 에이전트가 검토할 때까지 남아 있습니다."
+
+msgid "Preferences"
+msgstr "환경 설정"
+
+msgid "Preferences…"
+msgstr "환경 설정…"
+
+msgid "Preparing video"
+msgstr "영상 준비 중"
+
+msgid "Press Ctrl+S to resume this save."
+msgstr "Ctrl+S로 같은 저장을 이어가세요."
+
+msgid "Press Ctrl+S to save and retry"
+msgstr "Ctrl+S로 저장한 뒤 다시 시도하세요"
+
+msgid "Prev    "
+msgstr "이전    "
+
+msgid "Preview"
+msgstr "미리보기"
+
+msgid "Preview adoption"
+msgstr "채택 미리보기"
+
+#, python-brace-format
+msgid "Preview changes / {name}"
+msgstr "변경 미리보기   /   {name}"
+
+msgid "Preview cue changes"
+msgstr "자막 변경 미리보기"
+
+msgid "Previous"
+msgstr "이전"
+
+msgid "Previous comment · "
+msgstr "직전 의견 · "
+
+#, python-brace-format
+msgid "Previous comment · {text}\nDecision · {decision} · {reason}"
+msgstr "이전 의견 · {text}\n판정 · {decision} · {reason}"
+
+msgid "Previous draft preserved as a separate copy."
+msgstr "이전 작업의 초안을 별도 사본으로 보존했습니다."
+
+#, python-brace-format
+msgid "Previous user saves · {human_before}"
+msgstr "직전 사용자 저장 {human_before}회"
+
+msgid "Previous value"
+msgstr "선택 항목 이전값"
+
+msgid "Project"
+msgstr "작품"
+
+msgid "Project ID"
+msgstr "작품 ID"
+
+msgid "Project and work file commits…"
+msgstr "작품·작업 파일 커밋…"
+
+msgid "Project commit"
+msgstr "작품 커밋"
+
+msgid "Project commit plan changed. Review it again."
+msgstr "작품 커밋 계획 변경 · 다시 검토하세요"
+
+#, python-brace-format
+msgid "Project limit {limit} cps"
+msgstr "작품 기준 {limit}자/초"
+
+msgid "Project or path already registered"
+msgstr "이미 등록된 작품 또는 경로"
+
+msgid "Project path changed"
+msgstr "작품 경로가 변경되었습니다"
+
+msgid "Project saved"
+msgstr "프로젝트 저장 완료"
+
+msgid "Properties"
+msgstr "속성"
+
+msgid "Proposal"
+msgstr "제안"
+
+msgid "Proposal base"
+msgstr "제안 기준"
+
+#, python-brace-format
+msgid "Proposed {count} · Reviews {count2} ·  "
+msgstr "제안 {count}항목  ·  심사 이력 {count2}건  ·  "
+
+msgid "Provide evidence for manual layout changes"
+msgstr "사용자 직접 배치 수정 근거 필요"
+
+msgid "Purpose"
+msgstr "용도"
+
+msgid "Put this on hold. No need to guess when unsure."
+msgstr "판단을 미룬다고 기록합니다. 확정할 수 없는 답은 추측하지 않아도 됩니다."
+
+msgid "Question withdrawn"
+msgstr "철회된 질문입니다"
+
+msgid "Quit"
+msgstr "종료"
+
+msgid "Read"
+msgstr "읽음"
+
+msgid "Read canceled"
+msgstr "조회 취소"
+
+msgid "Read notices"
+msgstr "읽은 전달사항"
+
+msgid "Reading speed"
+msgstr "읽기 속도"
+
+msgid "Ready"
+msgstr "준비"
+
+msgid "Reason for SRT omission"
+msgstr "SRT 생략 사유"
+
+msgid "Reason for display choice"
+msgstr "표시 결정 근거"
+
+msgid "Reassign speakers"
+msgstr "화자 재구성 필요"
+
+msgid "Recent files will appear here."
+msgstr "최근 작업이 여기에 표시됩니다."
+
+#, python-brace-format
+msgid "Recent user saves · {manual}"
+msgstr "최근 사용자 저장 {manual}회"
+
+msgid "Recent work"
+msgstr "최근 작업"
+
+msgid "Recent work and handoff · Count includes pending, unsaved, held and unread items"
+msgstr "최근 작업과 인계 · 숫자는 검수 필요, 저장 전, 보류와 읽지 않은 전달사항"
+
+#, python-brace-format
+msgid "Recent work · Unresolved {pending} · On hold {deferred}"
+msgstr "최근 작업   ·   현재 미결 {pending}건   ·   보류 {deferred}건"
+
+msgid "Recheck"
+msgstr "재검토"
+
+msgid "Recheck annotation line, offset and quote"
+msgstr "SRT 대사 안 주석의 줄·시작 위치와 인용문을 다시 확인하세요"
+
+msgid "Recheck targets"
+msgstr "대상을 다시 확인하세요"
+
+msgid "Record"
+msgstr "기록"
+
+msgid "Record confirmation of the current content."
+msgstr "현재 내용을 확인했다고 기록합니다."
+
+msgid "Record reply"
+msgstr "답변 기록"
+
+msgid "Record the speaker relationship to adjacent lines."
+msgstr "앞뒤 대사의 화자 관계를 기록합니다."
+
+msgid "Record your choice and comments. Save with Ctrl+S to share with the agent."
+msgstr "선택과 의견을 기록합니다. Ctrl+S로 저장하면 에이전트가 읽을 수 있습니다."
+
+msgid "Recorded changes"
+msgstr "기록된 반영"
+
+msgid "Recorded location · Review scope "
+msgstr "기록된 반영 위치 · 검토 범위 "
+
+#, python-brace-format
+msgid "Recorded reply · {key} · {value}"
+msgstr "기록한 답변 · {key} · {value}"
+
+msgid "Recorded · Unsaved"
+msgstr "기록됨 · 저장 전"
+
+msgid "Recover draft"
+msgstr "초안 복구"
+
+msgid "Recover the pending save first."
+msgstr "진행 중인 저장을 먼저 복구하세요."
+
+msgid "Recover · "
+msgstr "복구 · "
+
+msgid "Recovery data is missing or damaged."
+msgstr "해당 작업의 복구 자료가 없거나 손상됐습니다."
+
+#, python-brace-format
+msgid "Recovery pending · {reason}\n{name} · Task {id}\nSaved version {revision_id} · Replies {count} · Comments {count6}\nParts of the interrupted save or later input may be missing. Using the saved version preserves readable drafts as copies without applying unsaved edits."
+msgstr "복구 대기 · {reason}\n{name} · 작업 {id}\n현 저장판 {revision_id} · 기록된 답변 총 {count}건 · 코멘트 총 {count6}건\n중단된 저장의 일부나 후속 입력이 누락됐을 수 있습니다. 현 저장판 채택 시 읽을 수 있는 초안은 사본으로 남기며 미저장 내용은 반영하지 않습니다."
+
+msgid "Recovery pending. Cancel to keep the editing lock and original files."
+msgstr "복구 대기 · 취소하면 작업권과 원본을 유지합니다."
+
+msgid "Recovery pending. Reopen this episode in the editor to check the draft."
+msgstr "복구 대기 중입니다. 편집기에서 같은 편을 열어 복구 내용을 확인하세요."
+
+msgid "Recreated review video fingerprint mismatch"
+msgstr "검수 영상 복원 지문 불일치"
+
+msgid "Redefine the selected comment range."
+msgstr "선택한 코멘트 구간을 다시 지정합니다."
+
+msgid "Redo subtitle edit · Ctrl+Y"
+msgstr "자막 재실행 · Ctrl+Y"
+
+msgid "Ref."
+msgstr "참고"
+
+msgid "Reference"
+msgstr "참고 자료"
+
+msgid "Reference height"
+msgstr "기준 높이"
+
+msgid "Reference transcript   "
+msgstr "기준 전사   "
+
+msgid "Reference width"
+msgstr "기준 폭"
+
+msgid "Register"
+msgstr "등록"
+
+msgid "Register and open"
+msgstr "등록하고 열기"
+
+msgid "Register and save"
+msgstr "등록하고 저장"
+
+msgid "Register follow-up"
+msgstr "재검토 요청 등록"
+
+msgid "Register one comment and save the project."
+msgstr "코멘트를 한 건 등록하고 프로젝트를 저장하세요."
+
+msgid "Register the comment · Ctrl+Enter\nSave with Ctrl+S."
+msgstr "코멘트를 목록에 등록합니다. · Ctrl+Enter\nCtrl+S로 저장합니다."
+
+msgid "Register the comment. · Ctrl+Enter\nPress Ctrl+S to save."
+msgstr "코멘트를 목록에 등록합니다. · Ctrl+Enter\n저장하려면 Ctrl+S를 누르세요."
+
+msgid "Register track"
+msgstr "트랙 등록"
+
+msgid "Registered"
+msgstr "등록판"
+
+msgid "Registered items saved · Unfinished input remains in drafts"
+msgstr "등록한 내용 저장 완료 · 작성 중인 입력은 초안에 남아 있습니다"
+
+msgid "Registering translation track…"
+msgstr "번역 트랙을 등록하는 중…"
+
+msgid "Registration base or draft changed"
+msgstr "등록 기준 또는 초안 변경"
+
+msgid "Registration reason"
+msgstr "등록 사유"
+
+msgid "Reject"
+msgstr "기각"
+
+msgid "Reject remaining"
+msgstr "남은 항목 기각"
+
+#, python-brace-format
+msgid "Related changes · {count}"
+msgstr "관련 변경  {count}"
+
+msgid "Related comment · "
+msgstr "관련 의견 · "
+
+msgid "Related comments"
+msgstr "관련 코멘트"
+
+msgid "Related cues changed later. The following is the record at decision time."
+msgstr "판정 뒤 관련 자막이 바뀌었습니다. 아래 내용은 판정 당시의 기록입니다."
+
+msgid "Remove existing speech timing and use the comparison cue timing."
+msgstr "기존 발화 시각을 삭제하고 비교 자막의 시간 정보를 사용합니다."
+
+msgid "Remove the unsaved comment from the list."
+msgstr "저장 전 코멘트를 목록에서 삭제합니다."
+
+msgid "Reopen history"
+msgstr "이력을 다시 여세요"
+
+msgid "Reopen the episode"
+msgstr "편을 다시 열어 주세요"
+
+msgid "Reopen the episode with the original cache."
+msgstr "원래 캐시에서 편을 다시 여세요."
+
+msgid "Reopen the latest project."
+msgstr "최신 프로젝트를 다시 열어 주세요."
+
+msgid "Reopen the project and check the current cues first."
+msgstr "프로젝트를 다시 열어 현재 자막을 먼저 확인하세요."
+
+msgid "Reopen this file, keeping edits and playback position."
+msgstr "편집 내용과 재생 위치를 유지하고 같은 파일을 다시 엽니다."
+
+msgid "Reorder"
+msgstr "순서 바꾸기"
+
+msgid "Reorder lines here without changing display times."
+msgstr "표시 시간은 그대로 두고 이 구간의 대사 순서를 바꿉니다."
+
+msgid "Replace"
+msgstr "교체"
+
+msgid "Replace ASS settings · "
+msgstr "ASS 구성 교체 · "
+
+msgid "Replace selected track…"
+msgstr "선택 트랙 교체…"
+
+msgid "Replace track"
+msgstr "트랙 교체"
+
+msgid "Reply base changed · Check the existing draft."
+msgstr "답변 기준 변경 · 기존 초안을 확인하세요."
+
+msgid "Reply recorded · Unsaved"
+msgstr "답변 기록됨 · 저장 전"
+
+msgid "Request another review"
+msgstr "다시 검토 요청"
+
+msgid "Required limits"
+msgstr "필수 기준"
+
+msgid "Reselect the locked target."
+msgstr "고정한 대상을 다시 선택합니다."
+
+msgid "Reset"
+msgstr "초기화"
+
+msgid "Reset all"
+msgstr "모두 기본값"
+
+#, python-brace-format
+msgid "Resolved {resolutions} · Holds cleared {closed}"
+msgstr "미결 해소 {resolutions} · 보류 해소 {closed}"
+
+msgid "Response fingerprint conflict"
+msgstr "응답 지문 충돌"
+
+msgid "Restore"
+msgstr "복원"
+
+msgid "Restore archived tracks before editing."
+msgstr "보관한 트랙은 복원한 뒤 편집하세요."
+
+msgid "Restore entire result"
+msgstr "결과판 전체 복원"
+
+msgid "Restore from archive with its original status."
+msgstr "보관함에서 꺼내 원래 상태로 표시합니다."
+
+msgid "Restore plan changed. Review it again."
+msgstr "복원 계획 변경 · 다시 검토하세요"
+
+#, python-brace-format
+msgid "Restore plan {digest}"
+msgstr "복원 계획 {digest}"
+
+#, python-brace-format
+msgid "Restore selection · {field}"
+msgstr "선택 복원 · {field}"
+
+msgid "Restore specification or base changed"
+msgstr "복원 명세 또는 기준 변경"
+
+msgid "Restore version"
+msgstr "판본 복원"
+
+#, python-brace-format
+msgid "Restored file fingerprint mismatch · {file}"
+msgstr "복원 지문 불일치 · {file}"
+
+msgid "Resubmit after mapping changes"
+msgstr "대응 변경 후 재제안 필요"
+
+msgid "Resubmit after structural changes"
+msgstr "구조 변경 후 재제안 필요"
+
+msgid "Result"
+msgstr "결과"
+
+msgid "Results to review"
+msgstr "확인할 결과"
+
+msgid "Resume saving"
+msgstr "이어 저장"
+
+msgid "Resume work"
+msgstr "이어서 작업하기"
+
+msgid "Retry structural edits after saving"
+msgstr "자막 구성 변경은 저장 후 다시 시도하세요"
+
+msgid "Retry when saving finishes."
+msgstr "저장 완료 후 다시 시도하세요."
+
+msgid "Return to normal visibility rules."
+msgstr "일반 표시 조건으로 되돌립니다."
+
+msgid "Reveal before returning"
+msgstr "가림 해제 후 목록"
+
+msgid "Reveal candidates"
+msgstr "후보 공개"
+
+msgid "Reveal candidates and apply text first"
+msgstr "가림 해제와 본문 적용이 필요합니다"
+
+msgid "Reveal candidates and check the comment target."
+msgstr "후보 공개 후 코멘트 대상을 확인하세요."
+
+msgid "Reveal candidates and finish saving first"
+msgstr "후보 공개와 저장 완료 후 확인하세요"
+
+msgid "Reveal candidates first"
+msgstr "후보 공개 후 사용하세요"
+
+msgid "Reveal candidates first."
+msgstr "먼저 후보를 공개하세요."
+
+msgid "Reveal candidates to check unfinished text."
+msgstr "후보 공개 후 작성 중인 본문을 확인하세요."
+
+msgid "Reverse order"
+msgstr "영상 역순"
+
+msgid "Reversed order"
+msgstr "순서 역전"
+
+msgid "Revert"
+msgstr "되돌리기"
+
+msgid "Revert commit"
+msgstr "커밋 되돌리기"
+
+msgid "Review agent proposals"
+msgstr "에이전트 제안 심사"
+
+msgid "Review agent proposals…"
+msgstr "에이전트 제안 심사…"
+
+msgid "Review and decisions"
+msgstr "검수·판정"
+
+msgid "Review base or response changed"
+msgstr "검토 사본의 기준판 또는 검수 응답 변경"
+
+msgid "Review branch"
+msgstr "검토 분기"
+
+msgid "Review changes"
+msgstr "변경 검토"
+
+msgid "Review changes or press Ctrl+Enter to apply · Undo to revert"
+msgstr "변경 검토 또는 Ctrl+Enter로 적용 · 실행 취소로 원래대로"
+
+msgid "Review copy"
+msgstr "검토 사본"
+
+msgid "Review copy or plan changed"
+msgstr "검토 사본 또는 계획이 바뀌었습니다"
+
+msgid "Review copy path"
+msgstr "검토 사본 경로"
+
+msgid "Review copy saved · "
+msgstr "검토 사본 저장 · "
+
+msgid "Review copy video changed"
+msgstr "검토 사본 영상 변경"
+
+#, python-brace-format
+msgid "Review data fingerprint mismatch · {digest}"
+msgstr "검수 자료 지문 불일치 · {digest}"
+
+msgid "Review decision not found."
+msgstr "해당 검수 판정을 찾을 수 없습니다."
+
+msgid "Review edits"
+msgstr "변경 내용 확인"
+
+msgid "Review interrupted edit"
+msgstr "중단된 편집 확인"
+
+msgid "Review limits"
+msgstr "검토 기준"
+
+msgid "Review registration"
+msgstr "등록 내용 확인"
+
+msgid "Review registration and removal per track first"
+msgstr "트랙 등록·제거는 트랙별로 먼저 검토하세요"
+
+msgid "Review request"
+msgstr "검토 요청"
+
+msgid "Review requests"
+msgstr "검수 요청"
+
+msgid "Review response "
+msgstr "검수 응답 "
+
+msgid "Review results"
+msgstr "처리 결과 검수"
+
+msgid "Review selected text and timing.\nPress Ctrl+Enter while typing to apply immediately."
+msgstr "선택한 자막의 본문과 시간을 검토합니다.\n입력 중 Ctrl+Enter를 누르면 바로 적용합니다."
+
+msgid "Review structure and all mappings"
+msgstr "구조와 대응 전체 심사"
+
+msgid "Review the previous decision and target and add a comment. Register and save with Ctrl+S."
+msgstr "이전 판정과 대상을 확인하고 추가 의견을 작성합니다. 등록 후 Ctrl+S로 저장합니다."
+
+msgid "Review the whole commit for structural changes"
+msgstr "구조 변경은 커밋 전체를 검토하세요"
+
+msgid "Review video input mismatch"
+msgstr "검수 영상 입력 불일치"
+
+msgid "Right margin"
+msgstr "오른쪽 여백"
+
+msgid "Role is translation. Keep existing cues and review source alignment separately."
+msgstr "역할은 번역입니다. 기존 자막은 유지하며 원문과의 대응은 별도로 검토합니다."
+
+msgid "SRT and ASS output settings…"
+msgstr "SRT·ASS 출력 구성…"
+
+msgid "SRT annotation already present in dialogue"
+msgstr "SRT 주석이 이미 대사에 있습니다"
+
+#, python-brace-format
+msgid "SRT annotation {cue} · Recheck dialogue, screen text and insertion point"
+msgstr "SRT 주석 {cue} · 대사와 화면 문구, 삽입 위치를 다시 확인하세요"
+
+msgid "SRT changed."
+msgstr "SRT가 변경됐습니다."
+
+msgid "SRT changed. Edit and check again."
+msgstr "SRT가 변경됐습니다. 수정 후 다시 확인하세요."
+
+msgid "SRT display"
+msgstr "SRT 표시"
+
+msgid "SRT omission reason required · omit/"
+msgstr "SRT 생략 사유 필요 · omit/"
+
+msgid "SRT only"
+msgstr "SRT만"
+
+msgid "SRT reproduction mismatch"
+msgstr "SRT 재현 불일치"
+
+#, python-brace-format
+msgid "SRT {value} · Lines {lines} · {cps} cps"
+msgstr "SRT  {value}   ·   {lines}줄 · {cps}자/초"
+
+msgid "SRT · Compare source"
+msgstr "SRT · 원문 대조"
+
+msgid "Same"
+msgstr "같음"
+
+msgid "Same as both"
+msgstr "앞뒤 모두 같음"
+
+msgid "Same as next speaker"
+msgstr "뒤 대사와 같음"
+
+msgid "Same as previous speaker"
+msgstr "앞 대사와 같음"
+
+msgid "Same as previous · "
+msgstr "직전과 같음 · "
+
+msgid "Same property edited differently"
+msgstr "같은 속성을 다르게 편집함"
+
+msgid "Same start time. Only list order changes, end times stay unchanged."
+msgstr "시작이 같아 목록 순서만 바뀝니다. 각 자막의 종료 시각은 유지됩니다."
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Save and keep input"
+msgstr "저장 후 입력 보관"
+
+msgid "Save and release lock"
+msgstr "저장 후 반납"
+
+msgid "Save as…"
+msgstr "다른 이름으로 저장…"
+
+msgid "Save before changing protection"
+msgstr "저장 후 보호 설정을 변경하세요"
+
+msgid "Save before playing"
+msgstr "저장 후 재생하세요"
+
+msgid "Save changes?"
+msgstr "변경 사항을 저장하시겠습니까?"
+
+msgid "Save complete"
+msgstr "저장 완료"
+
+msgid "Save complete · "
+msgstr "저장 완료 · "
+
+msgid "Save current work to a file · Ctrl+S"
+msgstr "현재 작업을 파일로 저장합니다. · Ctrl+S"
+
+msgid "Save failed "
+msgstr "저장 실패 "
+
+msgid "Save failed · "
+msgstr "저장 실패 · "
+
+msgid "Save failed · Try again"
+msgstr "저장 실패 · 다시 저장하세요"
+
+msgid "Save first with Ctrl+S"
+msgstr "Ctrl+S로 먼저 저장하세요"
+
+msgid "Save interrupted"
+msgstr "저장 중단"
+
+msgid "Save interrupted · Ctrl+S to resume"
+msgstr "저장 중단 · Ctrl+S로 이어 저장"
+
+msgid "Save interrupted · Try again"
+msgstr "저장 중단 · 다시 저장하세요"
+
+msgid "Save interrupted."
+msgstr "저장이 중단됐습니다."
+
+msgid "Save lock changes with Ctrl+S."
+msgstr "잠금 변경은 Ctrl+S로 저장합니다."
+
+msgid "Save manual edits first"
+msgstr "직접 편집을 먼저 저장하세요"
+
+msgid "Save on hold · Use Edit → Change target on highlighted comments to reselect cues."
+msgstr "저장 보류 · 강조된 코멘트의 수정 → 대상 변경에서 자막을 다시 지정하세요."
+
+msgid "Save project · Ctrl+S\nSave subtitles, locks, registered comments and recorded answers. Unfinished input stays in drafts."
+msgstr "프로젝트 저장 · Ctrl+S\n자막·잠금, 등록한 코멘트와 기록한 답변을 저장합니다. 작성 중인 의견은 초안으로 유지합니다."
+
+msgid "Save registered requests with Ctrl+S before handoff."
+msgstr "등록한 요청은 Ctrl+S로 저장한 뒤 인계됩니다."
+
+msgid "Save resumed. Check replies, comments and pending input."
+msgstr "중단된 저장을 재개했습니다. 답변·코멘트와 남은 입력을 확인하세요."
+
+msgid "Save to original"
+msgstr "원본에 저장"
+
+msgid "Save to the work file"
+msgstr "작업 파일에 저장하세요"
+
+msgid "Save work (.subwork or one .srt)"
+msgstr "작업 저장 (.subwork 또는 단일 .srt)"
+
+#, python-brace-format
+msgid "Save {value} · {value2}"
+msgstr "저장 {value} · {value2}"
+
+msgid "Save, then check targets and name."
+msgstr "저장한 뒤 대상과 이름을 확인하세요."
+
+msgid "Saved"
+msgstr "저장됨"
+
+msgid "Saved  ·  "
+msgstr "저장됨  ·  "
+
+msgid "Saved state changed during the check. Try again."
+msgstr "확인 중 저장 상태가 바뀌었습니다. 다시 조회하세요."
+
+msgid "Saved version and project review criteria checked."
+msgstr "저장판과 작품 검토 기준을 확인했습니다."
+
+msgid "Saved version changed"
+msgstr "저장판 변경"
+
+msgid "Saved version changed. Reopen to check."
+msgstr "저장판이 변경되었습니다. 다시 열어 확인하세요."
+
+#, python-brace-format
+msgid "Saved version · {revision} · Cue changes {count}"
+msgstr "저장판 · {revision} · 자막 변경 {count}건"
+
+msgid "Saved work · Tags do not affect approval"
+msgstr "저장된 작업  ·  태그는 검수 승인을 변경하지 않습니다"
+
+msgid "Saved · "
+msgstr "저장됨 · "
+
+msgid "Saved · Ctrl+W closes the episode and releases the lock"
+msgstr "저장 완료 · Ctrl+W로 편을 닫으면 작업권을 넘깁니다"
+
+msgid "Saved · More changes pending"
+msgstr "저장 완료 · 추가 변경 있음"
+
+msgid "Saved · Still editing"
+msgstr "저장됨 · 내 편집 중"
+
+msgid "Saving"
+msgstr "저장 중"
+
+msgid "Saving draft"
+msgstr "초안 저장 중"
+
+msgid "Screen "
+msgstr "화면 "
+
+msgid "Screen evidence ID or observed/description"
+msgstr "화면 근거 ID 또는 observed/관찰 내용"
+
+msgid "Screen styles (comma-separated)"
+msgstr "화면 스타일 (쉼표 구분)"
+
+msgid "Screen track ID"
+msgstr "화면 트랙 ID"
+
+msgid "Screen track IDs (comma-separated)"
+msgstr "화면 트랙 ID (쉼표 구분)"
+
+msgid "Scroll the timeline to keep the playhead visible."
+msgstr "재생 위치가 보이도록 시간축을 자동으로 이동합니다."
+
+msgid "Scroll to the current cue during playback, keeping selection and input."
+msgstr "재생 중 자막 목록을 현재 대사로 이동합니다. 선택과 입력은 유지합니다."
+
+msgid "Search current track"
+msgstr "현재 트랙 검색"
+
+msgid "Seek step · ← →"
+msgstr "앞뒤 이동 간격 · ← →"
+
+msgid "Select"
+msgstr "선택"
+
+msgid "Select ASS"
+msgstr "ASS 선택"
+
+msgid "Select ASS from the same edition"
+msgstr "같은 판본의 ASS 선택"
+
+msgid "Select SRT"
+msgstr "SRT 선택"
+
+msgid "Select a base track different from the result track"
+msgstr "결과 트랙과 서로 다른 기준 트랙을 선택하세요"
+
+msgid "Select a body or screen track"
+msgstr "본문 또는 화면 트랙을 선택하세요"
+
+msgid "Select a changed item"
+msgstr "변경 항목을 선택하세요"
+
+msgid "Select a cue at the current time"
+msgstr "현재 시각의 자막을 선택하세요"
+
+msgid "Select a cue first."
+msgstr "자막을 먼저 선택하세요."
+
+msgid "Select a cue in the list first."
+msgstr "목록에서 자막을 먼저 선택하세요."
+
+msgid "Select a local file"
+msgstr "로컬 파일을 선택하세요"
+
+msgid "Select a property and a comparison cue."
+msgstr "선택한 속성이나 비교 자막이 없습니다."
+
+msgid "Select an insertion point"
+msgstr "삽입 위치를 선택하세요"
+
+msgid "Select at least two"
+msgstr "둘 이상 선택하세요"
+
+msgid "Select changed ranges between two saved versions"
+msgstr "저장된 두 판본의 변경 구간이 필요합니다"
+
+msgid "Select combined SRT"
+msgstr "통합 SRT 선택"
+
+#, python-brace-format
+msgid "Select cue {number}"
+msgstr "{number}번 자막 선택"
+
+#, python-brace-format
+msgid "Select cue {n}"
+msgstr "{n}번 자막 선택"
+
+msgid "Select dialogue"
+msgstr "대사 선택"
+
+msgid "Select dialogue within the screen interval"
+msgstr "화면 표시 구간 안의 대사를 선택하세요"
+
+msgid "Select episode · "
+msgstr "회차 선택 · "
+
+msgid "Select exactly one cue."
+msgstr "자막을 한 개만 선택하세요."
+
+msgid "Select one cue"
+msgstr "자막 한 개를 선택하세요"
+
+msgid "Select one cue to edit"
+msgstr "편집할 자막 하나를 선택하세요"
+
+msgid "Select one or more cues in the list"
+msgstr "자막 목록에서 하나 이상 선택하세요"
+
+msgid "Select only one cue."
+msgstr "자막을 하나만 선택하세요."
+
+msgid "Select project.toml"
+msgstr "project.toml 선택"
+
+msgid "Select reference video"
+msgstr "기준 영상 선택"
+
+msgid "Select target for another review"
+msgstr "재검토할 대상 선택"
+
+msgid "Select the rain/main/demo practice project."
+msgstr "연습용 프로젝트 rain/main/demo를 지정하세요."
+
+msgid "Select track SRT"
+msgstr "트랙 SRT 선택"
+
+msgid "Select video"
+msgstr "영상 선택"
+
+msgid "Selected changes saved."
+msgstr "선택한 변경을 저장했습니다."
+
+msgid "Selected cue layout and SRT text…"
+msgstr "선택 자막 배치·SRT 병기…"
+
+msgid "Selected cues"
+msgstr "선택 자막"
+
+msgid "Selected range"
+msgstr "선택 구간"
+
+#, python-brace-format
+msgid "Selected {count} · Both lines must start with “- ”."
+msgstr "선택 {count}건 · 두 줄 모두 ‘- ’로 시작해야 합니다."
+
+msgid "Selecting"
+msgstr "선택 중"
+
+msgid "Selection changed"
+msgstr "선택 변경"
+
+msgid "Selection is empty"
+msgstr "선택 범위가 비어 있습니다"
+
+#, python-brace-format
+msgid "Selection {name} · {value} · Drag to adjust"
+msgstr "선택 구간 {name} · {value} · 끌어서 범위 조정"
+
+#, python-brace-format
+msgid "Selection · {detail} characters per line (limit {value})"
+msgstr "선택 자막 · 한 줄 {detail}자 (기준 {value}자)"
+
+#, python-brace-format
+msgid "Selection · {detail} cps (limit {value} cps)"
+msgstr "선택 자막 · {detail}자/초 (기준 {value}자/초)"
+
+msgid "Separate"
+msgstr "단독"
+
+msgid "Set allow_cross_language=true to import another language."
+msgstr "다른 언어의 본문을 가져오려면 allow_cross_language=true를 지정하세요."
+
+msgid "Set language, timeline and playback padding defaults."
+msgstr "언어·시간축·앞뒤 재생 여백의 기본값을 설정합니다."
+
+msgid "Set range"
+msgstr "구간 설정"
+
+msgid "Shadow"
+msgstr "그림자"
+
+msgid "Shared format name"
+msgstr "공유 서식 이름"
+
+#, python-brace-format
+msgid "Shared style · Used by {count} cues"
+msgstr "공유 스타일 · 현재 {count}개 자막에 적용 중"
+
+msgid "Shift"
+msgstr "시간 이동"
+
+msgid "Shift (seconds) · Negative for earlier, positive for later"
+msgstr "이동할 시간 (초)   ·   음수는 앞당기기, 양수는 늦추기"
+
+msgid "Shift selected cues equally, preserving their durations."
+msgstr "선택한 자막을 같은 간격만큼 앞뒤로 옮깁니다. 표시 길이는 유지합니다."
+
+msgid "Short duration"
+msgstr "짧은 표시"
+
+msgid "Short text · Blank for full text"
+msgstr "축약문 · 빈칸은 전체"
+
+msgid "Show 12 s"
+msgstr "12초 보기"
+
+msgid "Show 2 s"
+msgstr "2초 보기"
+
+msgid "Show 24 s"
+msgstr "24초 보기"
+
+msgid "Show 4 s"
+msgstr "4초 보기"
+
+msgid "Show 60 s"
+msgstr "60초 보기"
+
+msgid "Show 8 s"
+msgstr "8초 보기"
+
+msgid "Show all"
+msgstr "전체 보기"
+
+msgid "Show as a new notice again."
+msgstr "새 전달사항으로 다시 표시합니다."
+
+msgid "Show candidates first"
+msgstr "먼저 후보를 공개하세요"
+
+msgid "Show keyboard shortcuts · F1"
+msgstr "키보드 단축키 보기 · F1"
+
+msgid "Show on timeline"
+msgstr "시간축에 표시"
+
+msgid "Show one cue from first start to last end. You can edit the merged text."
+msgstr "첫 시작부터 마지막 종료까지 한 자막으로 표시합니다. 합친 본문을 수정할 수 있습니다."
+
+msgid "Show playback and editing shortcuts. · F1"
+msgstr "재생과 자막 편집 단축키를 엽니다. · F1"
+
+msgid "Show previous comment and decision"
+msgstr "이전 의견 및 판정 보기"
+
+msgid "Show separately"
+msgstr "단독 표시"
+
+msgid "Show with dialogue"
+msgstr "대사와 병기"
+
+#, python-brace-format
+msgid "Showing {count}"
+msgstr "표시 {count}건"
+
+msgid "Simplified Chinese"
+msgstr "중국어 간체"
+
+#, python-brace-format
+msgid "Size for line {i} · Blank for style default"
+msgstr "{i}행 글자 크기 · 비우면 스타일 기본값"
+
+msgid "Snap"
+msgstr "자동 맞춤"
+
+msgid "Snap to playhead and nearby cue edges.\nHold Alt while dragging to disable temporarily."
+msgstr "재생선과 가까운 자막 경계에 시간을 맞춥니다.\nAlt를 누른 채 끌면 잠시 해제됩니다."
+
+msgid "Snap to playhead or adjacent cues. Hold Alt to bypass."
+msgstr "재생선이나 이웃 시각에 맞춤 · Alt로 일시 해제"
+
+msgid "Some changes may have been saved. "
+msgstr "일부만 저장됐을 수 있습니다. "
+
+msgid "Some changes may have been saved. Resume saving or keep the draft. Later edits are kept separately."
+msgstr "일부만 반영됐을 수 있습니다. 같은 저장을 이어가거나 초안을 보관하세요. 추가 입력은 따로 남습니다."
+
+#, python-brace-format
+msgid "Some cues are shorter than {kind} {value}."
+msgstr "표시 시간이 {kind} {value}보다 짧은 자막이 있습니다."
+
+#, python-brace-format
+msgid "Some cues exceed {speed_cps} characters per second."
+msgstr "초당 {speed_cps}자를 넘는 자막이 있습니다."
+
+msgid "Sort regardless of save state. Track and project comments appear last."
+msgstr "저장 여부에 관계없이 정렬합니다. 트랙·작품 전체 의견은 마지막에 모읍니다."
+
+msgid "Source language"
+msgstr "원어"
+
+msgid "Source link"
+msgstr "원문 연결"
+
+msgid "Source links"
+msgstr "연결 원문"
+
+#, python-brace-format
+msgid "Source links · Added {added} · Removed {removed}"
+msgstr "원문·번역 연결   추가 {added}건   해제 {removed}건"
+
+msgid "Speaker"
+msgstr "화자"
+
+msgid "Speaker identification"
+msgstr "화자 판정"
+
+msgid "Speaker · "
+msgstr "화자 · "
+
+msgid "Specify a new .subwork file"
+msgstr "새 .subwork 파일을 지정하세요"
+
+msgid "Specify at least one line size for shared formats"
+msgstr "공유 서식에는 한 줄 이상 크기를 입력하세요"
+
+msgid "Specify both screen track and style"
+msgstr "화면 트랙과 스타일을 함께 지정하세요"
+
+msgid "Specify each track's role"
+msgstr "각 트랙 역할 지정 필요"
+
+msgid "Specify mapping or choose structural changes."
+msgstr "대응을 지정하거나 구조 변경을 선택하세요."
+
+msgid "Specify only a title for standalone files"
+msgstr "독립 파일은 제목만 지정하세요"
+
+msgid "Specify start and end times"
+msgstr "시작과 종료 시각을 지정하세요"
+
+msgid "Spectrum audio · mono mixes channels, c0 and c1 select the first and second."
+msgstr "스펙트럼에 표시할 소리를 선택합니다. mono는 혼합, c0·c1은 첫째·둘째 채널입니다."
+
+msgid "Spectrum height"
+msgstr "스펙트럼 높이"
+
+msgid "Spectrum unavailable · "
+msgstr "스펙트럼 분석 불가 · "
+
+msgid "Speech time"
+msgstr "발화 시각"
+
+#, python-brace-format
+msgid "Speech {value} – {value2}\n"
+msgstr "발화 {value} – {value2}\n"
+
+msgid "Speed"
+msgstr "재생 속도"
+
+msgid "Split"
+msgstr "나누기"
+
+#, python-brace-format
+msgid "Split at {value} · Before {value2} / After {value3}"
+msgstr "분할 시각   {value}     ·     앞 {value2}   /   뒤 {value3}"
+
+msgid "Split event"
+msgstr "분할"
+
+msgid "Split into two cues"
+msgstr "두 자막으로 나누기"
+
+msgid "Split one cue into two.\nIn the preview, set the text break and the second cue's start time."
+msgstr "자막 하나를 두 개로 나눕니다.\n미리보기에서 문자를 나눌 위치와 두 번째 자막의 시작 시각을 정합니다."
+
+msgid "Standalone"
+msgstr "독립본"
+
+msgid "Standalone copy from selected result"
+msgstr "선택한 결과 커밋의 독립 작업본"
+
+msgid "Standalone video or audio differs from registered edition"
+msgstr "독립 영상과 등록 판본 또는 오디오 불일치"
+
+msgid "Standalone work in episode"
+msgstr "해당 편 안의 독립 작업본"
+
+msgid "Standard workspace required"
+msgstr "표준 작업 공간이 필요합니다"
+
+msgid "Start"
+msgstr "시작"
+
+msgid "Start (s)"
+msgstr "시작 (초)"
+
+msgid "Start and end are in seconds. Check duration and text below."
+msgstr "시작과 끝은 초 단위입니다. 아래에서 표시 시간과 본문을 확인하세요."
+
+msgid "Start before end, within the video."
+msgstr "0초부터 영상 끝까지 시작이 끝보다 앞서도록 입력하세요."
+
+msgid "Start of selected commit"
+msgstr "선택한 커밋의 시작판"
+
+msgid "Start with blank subtitles. Add video and tracks later. · Ctrl+N"
+msgstr "빈 자막 작업을 엽니다. 영상과 트랙을 나중에 추가할 수 있습니다. · Ctrl+N"
+
+msgid "Start,end (ms) · Blank for default timing"
+msgstr "시작,끝 (ms) · 빈칸은 기본 시각"
+
+msgid "Stop"
+msgstr "정지"
+
+msgid "Stop checking and keep the current work. You cannot cancel once draft recovery begins."
+msgstr "검사를 중단하고 기존 작업을 유지합니다. 초안 복구를 시작하면 취소할 수 없습니다."
+
+msgid "Stop loop"
+msgstr "반복 중지"
+
+msgid "Structural changes remove speech timing and require allow_drop_speech=true."
+msgstr "구조 변경 시 기존 발화 시각이 사라집니다. allow_drop_speech=true가 필요합니다."
+
+msgid "Structure"
+msgstr "구조"
+
+msgid "Style alignment"
+msgstr "스타일 정렬"
+
+msgid "Subtitle edit"
+msgstr "자막 편집"
+
+msgid "Subtitle fingerprint mismatch"
+msgstr "자막 지문 불일치"
+
+msgid "Subtitles are hidden during the first listen"
+msgstr "첫 청취 중에는 자막을 가립니다"
+
+msgid "Suggest wording"
+msgstr "직접 제안"
+
+msgid "Supply --media and --role for each track"
+msgstr "--media 및 트랙별 --role 필요"
+
+msgid "Swap the display times of both lines."
+msgstr "두 대사가 표시되는 시간을 서로 맞바꿉니다."
+
+msgid "Swap the two cues?"
+msgstr "두 자막의 순서를 바꿀까요?"
+
+msgid "Swap with a neighboring cue. Preview affected lines and times first."
+msgstr "이웃한 자막과 순서를 바꿉니다. 먼저 변경될 대사와 시각을 보여 줍니다."
+
+msgid "Switched editing language. Drag again to adjust timing."
+msgstr "편집 언어를 전환했습니다. 다시 끌면 시각을 조정합니다."
+
+#, python-brace-format
+msgid "Symbolic link in diagnostics · {file}"
+msgstr "진단 자료에 심볼릭 링크가 있습니다 · {file}"
+
+msgid "Sync check"
+msgstr "싱크 확인"
+
+msgid "System default"
+msgstr "시스템 설정 따르기"
+
+msgid "Tag  "
+msgstr "태그  "
+
+msgid "Tag already exists"
+msgstr "이미 있는 태그입니다"
+
+msgid "Tag result"
+msgstr "결과에 태그"
+
+msgid "Target"
+msgstr "대상"
+
+msgid "Target changed · Reselect cues and change the comment target"
+msgstr "대상 변경 · 자막을 다시 선택하고 코멘트 대상을 변경하세요"
+
+msgid "Target changed. Cancel and save again."
+msgstr "대상이 달라졌습니다. 취소 후 다시 저장하세요."
+
+msgid "Target language"
+msgstr "번역어"
+
+msgid "Target track missing. Choose again."
+msgstr "대상 트랙이 없습니다. 다시 지정하세요"
+
+msgid "Text"
+msgstr "본문"
+
+msgid "Text collision"
+msgstr "글자 충돌"
+
+msgid "Text differs"
+msgstr "문구 차이"
+
+msgid "Text must match to import only line breaks."
+msgstr "줄바꿈만 가져오려면 본문이 같아야 합니다."
+
+msgid "Text to find"
+msgstr "찾을 문구"
+
+msgid "Text to insert"
+msgstr "삽입할 문구"
+
+msgid "The diagnostics folder changed"
+msgstr "진단 폴더가 변경됐습니다"
+
+msgid "The shift goes before zero or past the end of the video."
+msgstr "이동 후 자막이 0초 이전에 시작하거나 영상 끝을 넘습니다."
+
+msgid "The working copy will include another language. Confirm before previewing."
+msgstr "다른 언어의 본문이 작업본에 들어갑니다. 동의한 뒤 미리 보세요."
+
+msgid "These changes directly relate to this comment."
+msgstr "이 의견에 직접 연결한 변경입니다."
+
+msgid "This comment is being saved"
+msgstr "저장 중인 코멘트입니다"
+
+msgid "This item only"
+msgstr "이 항목만"
+
+msgid "This notice was written for an earlier base."
+msgstr "이전 기준본에서 작성된 전달사항입니다."
+
+msgid "This request refers to an earlier subtitle version. Check the original range."
+msgstr "이전 자막 버전에 대한 요청입니다. 원래 질문의 구간을 확인하세요."
+
+msgid "Time"
+msgstr "시간"
+
+msgid "Time interval"
+msgstr "시간 구간"
+
+msgid "Time range"
+msgstr "시간 범위"
+
+msgid "Timeline pixels per second"
+msgstr "시간축 픽셀/초"
+
+msgid "Timing"
+msgstr "시각"
+
+msgid "Title"
+msgstr "제목"
+
+msgid "Toggle bookmark here"
+msgstr "현재 위치 북마크 전환"
+
+msgid "Track ID already registered."
+msgstr "이미 등록한 트랙 ID입니다."
+
+msgid "Track and project comments"
+msgstr "트랙·작품 전체 의견"
+
+msgid "Track registered · "
+msgstr "트랙 등록 완료 · "
+
+msgid "Track roles in order, e.g. transcript, translation:t0, other"
+msgstr "트랙 순서대로 transcript, translation:t0, other 등"
+
+#, python-brace-format
+msgid "Track {visibility} · {verb}. Keep history and locks."
+msgstr "{visibility} 트랙을 {verb}합니다. 이력과 잠금은 유지됩니다."
+
+msgid "Traditional Chinese"
+msgstr "중국어 번체"
+
+msgid "Transcript draft"
+msgstr "전사 작업본"
+
+msgid "Translation draft"
+msgstr "번역 작업본"
+
+msgid "Translation review"
+msgstr "번역 검토"
+
+msgid "Try again after saving finishes"
+msgstr "저장 완료 후 다시 시도하세요"
+
+msgid "Two speakers"
+msgstr "두 사람 대화"
+
+msgid "Unapplied text · "
+msgstr "미적용 본문 · "
+
+msgid "Uncertain match"
+msgstr "대응 불확실"
+
+msgid "Undo addition"
+msgstr "추가 취소"
+
+msgid "Undo check"
+msgstr "확인 취소"
+
+msgid "Undo subtitle edit · Ctrl+Z"
+msgstr "자막 실행 취소 · Ctrl+Z"
+
+msgid "Unfinished comment · "
+msgstr "작성 중인 코멘트 · "
+
+msgid "Unlink"
+msgstr "해제"
+
+msgid "Unlink shared format first"
+msgstr "먼저 공유 서식 연결을 해제하세요"
+
+#, python-brace-format
+msgid "Unlink {n} cues and delete format. Each cue retains its sizes."
+msgstr "{n}개 자막의 연결을 해제하고 서식을 삭제합니다. 각 자막의 크기는 유지됩니다."
+
+msgid "Unlock required"
+msgstr "잠금 해제 필요"
+
+msgid "Unmatched"
+msgstr "대응 없음"
+
+msgid "Unpin"
+msgstr "고정 해제"
+
+msgid "Unregistered comments, review drafts and unfinished replies are not shared. Keeping them reserves the episode for recovery until reopened."
+msgstr "미등록 코멘트, 재검토 초안, 작성 중인 답변은 전달되지 않습니다. 보관하면 편을 다시 열 때까지 복구 대기로 남습니다."
+
+msgid "Unsaved"
+msgstr "저장 전"
+
+#, python-brace-format
+msgid "Unsupported ASS · {issues}"
+msgstr "지원하지 않는 ASS · {issues}"
+
+msgid "Unsupported filter"
+msgstr "지원하지 않는 필터"
+
+msgid "Unsupported restore manifest"
+msgstr "지원하지 않는 복원 목록"
+
+msgid "Unsupported work file"
+msgstr "지원하지 않는 작업 파일"
+
+msgid "Unused selection"
+msgstr "사용하지 않은 선택"
+
+#, python-brace-format
+msgid "Update times for {count} comment and save?\n"
+msgid_plural "Update times for {count} comments and save?\n"
+msgstr[0] "시각이 바뀐 코멘트 {count}건을 새 시각으로 갱신하고 저장할까요?\n"
+
+msgid "Use .subwork for video, notes or multiple tracks"
+msgstr "영상·메모·여러 트랙은 .subwork로 저장하세요"
+
+msgid "Use a path relative to the episode"
+msgstr "작업 파일은 해당 편의 상대경로로 지정하세요"
+
+msgid "Use a standalone work file."
+msgstr "독립 작업 파일을 사용하세요."
+
+msgid "Use a unique ID with letters, numbers, hyphens and underscores."
+msgstr "기존 ID와 겹치지 않는 영문·숫자·하이픈·밑줄을 사용하세요."
+
+msgid "Use backup JSON export for standalone notes"
+msgstr "독립 메모는 예비 JSON 내보내기 사용"
+
+msgid "Use lowercase Latin letters, digits and hyphens in IDs"
+msgstr "ID는 소문자 영문, 숫자와 하이픈으로 지정하세요"
+
+msgid "Use one line without tags for inline SRT annotations"
+msgstr "SRT 대사 안 주석은 태그와 줄바꿈 없는 한 줄로 입력하세요"
+
+#, python-brace-format
+msgid "Use playhead as {caption} time"
+msgstr "현재 재생 위치를 {caption} 시각으로 설정"
+
+msgid "Use project save"
+msgstr "프로젝트 저장을 사용하세요"
+
+msgid "Use the playhead as the end of the comment range."
+msgstr "현재 재생 위치를 코멘트 구간의 끝으로 지정합니다."
+
+msgid "Use the playhead as the start of the comment range."
+msgstr "현재 재생 위치를 코멘트 구간의 시작으로 지정합니다."
+
+msgid "Use the selection as the comment target."
+msgstr "선택한 범위를 코멘트 대상으로 사용합니다."
+
+msgid "Use the selection as the start and end of a new cue."
+msgstr "선택한 구간을 새 자막의 시작·종료 시각으로 사용합니다."
+
+msgid "Use this order?"
+msgstr "이 순서로 바꿀까요?"
+
+msgid "Use time format 00:02.320"
+msgstr "시각은 00:02.320 형식으로 입력하세요"
+
+msgid "Use unique format names of 1–64 characters"
+msgstr "줄별 서식 이름은 중복 없이 1–64자로 지정하세요"
+
+msgid "User edits"
+msgstr "사용자 편집"
+
+msgid "User edits and review"
+msgstr "사용자 편집과 검수"
+
+msgid "User review"
+msgstr "사용자 검수"
+
+msgid "Using saved version · Remaining data kept as a copy."
+msgstr "현 저장판 채택 · 남은 자료는 사본으로 보존했습니다."
+
+#, python-brace-format
+msgid "Verifying history · {current}/{total}"
+msgstr "기존 이력 확인 중 · {current}/{total}"
+
+msgid "Version  "
+msgstr "저장판  "
+
+msgid "Version changed during save. Keep the draft and reopen."
+msgstr "저장 중 판본 변경 · 초안을 보존하고 다시 여세요."
+
+msgid "Version changed externally."
+msgstr "외부에서 판본이 변경됐습니다."
+
+msgid "Version changed. Inspect the interrupted save."
+msgstr "판본 변경 · 중단된 저장을 확인하세요."
+
+msgid "Version changed. Reopen it."
+msgstr "판본이 달라졌습니다. 다시 열어 주세요."
+
+msgid "Version or review changed during lock check. Retry."
+msgstr "작업권 검사 중 판본 또는 검수 자료 변경 · 다시 확인하세요"
+
+msgid "Version or reviews changed while reading. Refresh."
+msgstr "조회 중 판본 또는 검수 자료 변경 · 다시 조회하세요"
+
+msgid "Vertical margin"
+msgstr "수직 여백"
+
+msgid "Video missing or fingerprint mismatch. Relink from File."
+msgstr "영상 없음 또는 지문 불일치 · 파일 메뉴에서 다시 연결하세요"
+
+#, python-brace-format
+msgid "Video or audio fingerprint mismatch · {file}"
+msgstr "영상 또는 음성 지문 불일치 · {file}"
+
+msgid "Video order"
+msgstr "영상 시간순"
+
+msgid "Video subtitles"
+msgstr "영상 자막 표시"
+
+msgid "Video with notes can only be relinked to the same edition"
+msgstr "노트가 연결된 영상은 같은 판본으로만 재연결할 수 있습니다"
+
+msgid "View changes"
+msgstr "변경 내역 보기"
+
+msgid "View comments and results."
+msgstr "코멘트와 처리 결과를 확인합니다."
+
+msgid "View comments for a project or language as a whole."
+msgstr "작품 또는 언어 전체에 남긴 코멘트를 확인합니다."
+
+msgid "View copy"
+msgstr "사본 읽기"
+
+msgid "View copy · Copy what you need"
+msgstr "사본 읽기 · 필요한 내용을 복사하세요"
+
+msgid "View shortcuts and timeline controls."
+msgstr "키보드 단축키와 시간축 조작 방법을 확인합니다."
+
+msgid "View the next spectrum range without seeking."
+msgstr "스펙트럼에서 뒤 구간을 봅니다. 재생 위치는 유지됩니다."
+
+msgid "View the preceding spectrum range without seeking."
+msgstr "스펙트럼에서 앞 구간을 봅니다. 재생 위치는 유지됩니다."
+
+msgid "Wait for saving to finish before adding, deleting, splitting or merging cues"
+msgstr "저장 완료 후 자막을 추가·삭제·분할·병합할 수 있습니다"
+
+msgid "Wait for saving to finish before using Save as"
+msgstr "저장 완료 후 다른 이름으로 저장하세요"
+
+msgid "Waiting for another task"
+msgstr "다른 작업이 끝나기를 기다리는 중"
+
+msgid "When should the cues appear?"
+msgstr "자막을 언제 표시할까요?"
+
+msgid "Where should the cue split?"
+msgstr "어디에서 나눌까요?"
+
+msgid "Withdrawn"
+msgstr "철회"
+
+msgid "Withdrawn · "
+msgstr "철회 · "
+
+msgid "Work already open"
+msgstr "이미 열려 있는 작업입니다"
+
+msgid "Work file changed"
+msgstr "작업 파일 변경"
+
+msgid "Work file commit"
+msgstr "작업 파일 커밋"
+
+msgid "Work file fingerprint mismatch"
+msgstr "작업 파일 지문 불일치"
+
+msgid "Work file for another video"
+msgstr "다른 영상의 작업 파일"
+
+msgid "Work fingerprint mismatch"
+msgstr "작업 지문 불일치"
+
+msgid "Work name"
+msgstr "작업 이름"
+
+msgid "Work.subwork"
+msgstr "작업.subwork"
+
+msgid "Working copy   "
+msgstr "작업본   "
+
+msgid "Working copy changed"
+msgstr "작업본 변경"
+
+msgid "Working copy changed externally. Reopen it."
+msgstr "외부에서 작업본이 변경되었습니다. 다시 여세요."
+
+#, python-brace-format
+msgid "Working copy {name} · Cues {count} · Warnings {count3}"
+msgstr "작업본 {name} · {count}개 · 경고 {count3}건"
+
+msgid "Write only what you heard in the notes."
+msgstr "들린 부분만 추가 의견에 적어 주세요."
+
+msgid "You can manually edit the selected text."
+msgstr "선택한 항목의 본문을 직접 교정할 수 있습니다."
+
+msgid "You can undo after applying"
+msgstr "적용 후 실행 취소 가능"
+
+msgid "ZIP verification failed"
+msgstr "ZIP 검증 실패"
+
+msgid "Zoom 1–4000, loop padding 0–60000 ms"
+msgstr "확대율 1–4000, 반복 여백 0–60000 ms"
+
+msgid "Zoom in for finer timing."
+msgstr "시간축을 확대해 경계를 자세히 봅니다."
+
+msgid "Zoom out to show twice the duration."
+msgstr "시간축을 축소해 두 배 긴 구간을 봅니다."
+
+msgid "[Previous decision]"
+msgstr "[이전 판정 기록]"
+
+#, python-brace-format
+msgid "rain/main · Notices {notices} · Answers {answers} · Unanswered {pending} · Comments {comments} · Manual patches {patches}"
+msgstr "rain/main · 안내 {notices}건 · 응답 {answers}건 · 미응답 {pending}건 · 코멘트 {comments}건 · 수동 변경 묶음 {patches}건"
+
+msgid "s"
+msgstr "초"
+
+#, python-brace-format
+msgid "{action} and save"
+msgstr "{action}하고 저장"
+
+#, python-brace-format
+msgid "{k} · Registered {revision_id}"
+msgstr "{k}   등록판 {revision_id}"
+
+#, python-brace-format
+msgid "{k} · {v}"
+msgstr "{k} {v}건"
+
+#, python-brace-format
+msgid "{lang} · Cue {number} · {value} cps"
+msgstr "{lang} {number}번 선택   ·   {value}자/초"
+
+#, python-brace-format
+msgid "{lang} · Selected {count}"
+msgstr "{lang} {count}개 선택"
+
+#, python-brace-format
+msgid "{name} {value} → {value3} {delta} ms · Duration {value5} s"
+msgstr "{name}  {value} → {value3}   {delta}ms   ·   표시 {value5}초"
+
+#, python-brace-format
+msgid "{name} · All {count} tracks ({langs})"
+msgstr "{name} · 전체 {count}개 트랙 ({langs})"
+
+#, python-brace-format
+msgid "{observation} · {start}–{end} ms · {speed} chars/s"
+msgstr "{observation} · {start}–{end} ms · {speed}자/초"
+
+#, python-brace-format
+msgid "{reason}\nBase {revision}\nResponse {response_id}"
+msgstr "{reason}\n기준본 {revision}\n응답 {response_id}"
+
+#, python-brace-format
+msgid "{time} earlier"
+msgstr "{time} 앞당기기"
+
+#, python-brace-format
+msgid "{time} later"
+msgstr "{time} 늦추기"
+
+#, python-brace-format
+msgid "{title} · All {value} cues"
+msgstr "{title} · 자막 {value}개 전체"
+
+#, python-brace-format
+msgid "{title} · Approvals {count}"
+msgstr "{title} {count}건 승인 기록"
+
+#, python-brace-format
+msgid "{title} · Cues {count}"
+msgstr "{title} · 자막 {count}개"
+
+#, python-brace-format
+msgid "{title} · Episodes {count} · Standalone files {count3} · {value}"
+msgstr "{title}   ·   등록판 {count}편   ·   독립본 {count3}개   ·   {value}"
+
+#, python-brace-format
+msgid "{track_id} · {language} role"
+msgstr "{track_id} · {language} 역할"
+
+#, python-brace-format
+msgid "{track} · {cue_id} · Version {value}\n{reason} · Evidence {evidence}"
+msgstr "{track} · {cue_id} · 판본 {value}\n{reason} · 근거 {evidence}"
+
+#, python-brace-format
+msgid "{value} / {count} · Ranges {count3}"
+msgstr "{value} / {count}건  ·  {count3}구간"
+
+#, python-brace-format
+msgid "{value} and {value2} · {value3}"
+msgstr "{value}번과 {value2}번 · {value3}"
+
+#, python-brace-format
+msgid "{value} cps · "
+msgstr "{value}자/초 · "
+
+#, python-brace-format
+msgid "{value} s"
+msgstr "{value}초"
+
+#, python-brace-format
+msgid "{value} {value2}\n{value3} → {value4} · Saves {count} · Responses {count6} · Track details {count7}"
+msgstr "{value}  {value2}\n{value3} → {value4}    저장 {count}회 · 응답 {count6}건 · 트랙 정보 {count7}건"
+
+#, python-brace-format
+msgid "{value} · Base {value2} · Reason  "
+msgstr "{value}  ·  기준 {value2}  ·  제안 이유  "
+
+#, python-brace-format
+msgid "{value} · {count} · Total warnings {count3}"
+msgstr "{value}  {count}개 · 전체 경고 {count3}건"
+
+#, python-brace-format
+msgid "{value} · {language} ({track_id}) / Base · {value4}\nCues {count} · New pending items {count6} · No automatic alignment\nReason · {reason}\nRegistration saves a new project version."
+msgstr "{value} · {language} ({track_id})  /  기준 · {value4}\n자막 {count}개 · 새 미결 {count6}건 · 자동 대응 없음\n사유 · {reason}\n등록하면 프로젝트에 새 판본이 저장됩니다."
+
+#, python-brace-format
+msgid "{value} – {value2} s · 0–8 kHz"
+msgstr "{value} – {value2}초  ·  0–8 kHz"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s"
+msgstr "{value} – {value2} · {value3}초"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s · {title}"
+msgstr "{value} – {value2}  ·  {value3}초  ·  {title}"
+
+msgid "· 1 track, 1 cue, 2 lines · ASS 48/36 · SRT text matches"
+msgstr "· 1트랙 1큐 2줄 · ASS 48/36 · SRT 원문 일치"
+
+msgid "· 2 linked notes · 4 ASS cues · 2 SRT dialogue cues"
+msgstr "· 낱말 풀이 2개 연결 · ASS 4큐 · SRT 대사 2큐"
+
+#, python-brace-format
+msgid "“{value}” shortens from {value2} to {value3}."
+msgstr "“{value}”의 표시 시간이 {value2}에서 {value3}로 줄어듭니다."
+
+msgid "← List"
+msgstr "← 목록"
+
+msgid "← Previous"
+msgstr "← 이전"
+
+msgid "← → Seek by step · Shift 0.1 s · Ctrl 5 s\n, . Step one frame · Space / F7 Play or pause\nF6 Previous 2 s · F8 Play once · F9 Loop or stop\n\n↑ ↓ Previous / next cue · C Comment\nCtrl+Enter Apply text / add comment\nUse F6–F9 when editing text.\nShortcuts pause during IME composition.\n\nTime ↑ ↓ 10 ms · Shift 100 ms · Ctrl 1 ms · Alt 1 frame\nDrag to select · Space+drag to pan · Esc to clear\nF5 Check saved version · Ctrl+W Close · Ctrl+S Save\nCtrl+E Export subtitles · Ctrl+Z / Y Undo / redo"
+msgstr "← →   선택한 간격 이동     Shift  0.1초  ·  Ctrl  5초\n,  .   한 프레임 이동      Space / F7   재생 · 정지\nF6   직전 2초      F8   한 번 듣기      F9   반복 · 중지\n\n↑ ↓   이전 / 다음 자막      C   코멘트 작성\nCtrl+Enter   본문 적용 / 코멘트 추가\n본문 입력 중에는 F6~F9를 사용하세요.\n한글 조합 중에는 단축키가 동작하지 않습니다.\n\n시간 입력 ↑ ↓  10ms · Shift 100ms · Ctrl 1ms · Alt 1프레임\n구간 선택 드래그 · 화면 이동 Space+드래그 · 해제 Esc\nF5 저장판 확인 · Ctrl+W 편 닫기 · Ctrl+S 저장 · Ctrl+E 자막 내보내기 · Ctrl+Z / Y 실행 취소 / 재실행"
+
+msgid "↑ Swap with previous"
+msgstr "↑ 위 자막과 교환"
+
+msgid "↓ Swap with next"
+msgstr "↓ 아래 자막과 교환"
+
+msgid "↳ Go to playhead"
+msgstr "↳ 재생 위치로"
+
+msgid "− Auto"
+msgstr "− 자동"
+
+msgid "▶ At decision time"
+msgstr "▶ 판정 당시 시각"
+
+msgid "▶ Play range"
+msgstr "▶ 구간 듣기"
+
+msgid "✓ Follow playback"
+msgstr "✓ 재생 따라가기"
+
+msgid "＋ Cue"
+msgstr "＋ 자막"
+
+msgid "＋ New cue"
+msgstr "＋ 새 자막"
+
+msgid "＋ New cue or Ctrl+Enter to add"
+msgstr "＋ 새 자막 또는 Ctrl+Enter로 추가"

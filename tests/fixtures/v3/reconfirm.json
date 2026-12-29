@@ -1,0 +1,125 @@
+{
+  "schema": "subwork.patch.v3",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "base": {
+    "revision_id": "r30",
+    "snapshot_sha256": "75d2d41fd9decf11e82e052f3763d2e8669c0763557245879cef937935f6919f"
+  },
+  "patch_id": "p31",
+  "next_revision_id": "r31",
+  "issues": [
+    {
+      "issue_id": "case",
+      "decision": "keep",
+      "reason": "Synthetic review. Verified the three revised phrases and translations and the removal of both extra lines.",
+      "certainty": "confirmed",
+      "evidence": [
+        {
+          "kind": "agent",
+          "locator": "test-31"
+        }
+      ]
+    }
+  ],
+  "edits": [],
+  "link_changes": {
+    "remove": [],
+    "add": [],
+    "issue_ids": []
+  },
+  "resolutions": [
+    {
+      "track_id": "ko",
+      "cue_id": "ja3",
+      "flags": [
+        "coverage_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jf1",
+      "flags": [
+        "coverage_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jf2",
+      "flags": [
+        "coverage_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jx",
+      "flags": [
+        "coverage_changed",
+        "retired"
+      ],
+      "issue_id": "case",
+      "action": "retire"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kf1",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kf2",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "ko3",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ],
+      "issue_id": "case",
+      "action": "reviewed"
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kx",
+      "flags": [
+        "mapping_changed",
+        "retired",
+        "review_required",
+        "source_changed",
+        "unmapped"
+      ],
+      "issue_id": "case",
+      "action": "retire"
+    }
+  ],
+  "close": []
+}

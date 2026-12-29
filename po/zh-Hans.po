@@ -1,0 +1,4490 @@
+msgid ""
+msgstr "Project-Id-Version: Kerkizo\nLanguage: zh-Hans\nPO-Revision-Date: 2026-12-29 00:00+0000\nLast-Translator: Kerkizo\nLanguage-Team: zh-Hans\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+#, python-brace-format
+msgid "\nMappings {count}\n"
+msgstr "\n映射 {count} 项\n"
+
+msgid "   Below minimum duration"
+msgstr "   低于最短时长"
+
+#, python-brace-format
+msgid "   Cues {value} · Responses {value2}"
+msgstr "   字幕 {value} 条 回复 {value2} 条"
+
+msgid "   Short"
+msgstr "   过短"
+
+msgid "   Too fast"
+msgstr "   过快"
+
+msgid "   · Linked cues"
+msgstr "   · 关联字幕"
+
+msgid "  No current linked cues"
+msgstr "  当前无关联字幕"
+
+msgid "  · Registered"
+msgstr "  · 登记版"
+
+#, python-brace-format
+msgid " and {value} more"
+msgstr " 另有 {value} 个"
+
+msgid " back · ←"
+msgstr " 后退 · ←"
+
+msgid " comparison · No automatic changes"
+msgstr " 对照 · 不自动应用"
+
+msgid " forward · →"
+msgstr " 前进 · →"
+
+msgid " locked"
+msgstr " 已锁定"
+
+msgid " time · 00:02.320"
+msgstr " 时间 · 00:02.320"
+
+#, python-brace-format
+msgid " · Comments {notes}"
+msgstr " · 批注 {notes} 条"
+
+#, python-brace-format
+msgid " · New results {unseen}"
+msgstr " · 新结果 {unseen}"
+
+msgid " · New subtitle version"
+msgstr " · 字幕新版本"
+
+msgid " · Notes changed"
+msgstr " · 备注已更改"
+
+msgid " · Output settings changed"
+msgstr " · 输出设置已更改"
+
+msgid " · Record again after editing."
+msgstr " · 更改后请重新记录。"
+
+msgid " · Shortened "
+msgstr " · 缩写 "
+
+msgid " · Unfinished input kept in drafts"
+msgstr " · 未完成输入保留在草稿中"
+
+#, python-brace-format
+msgid " · Unsaved {count}"
+msgstr " · 未保存 {count} 条"
+
+msgid "--episode requires --project"
+msgstr "--episode 需要 --project"
+
+msgid "0.1 s"
+msgstr "0.1 秒"
+
+msgid "0.5 s"
+msgstr "0.5 秒"
+
+msgid "0–8 kHz · Drag edges or move cues"
+msgstr "0–8 kHz · 拖动调整边界或位置"
+
+msgid "1 frame"
+msgstr "1 帧"
+
+msgid "1 s"
+msgstr "1 秒"
+
+msgid "10 s"
+msgstr "10 秒"
+
+msgid "2 s"
+msgstr "2 秒"
+
+msgid "5 s"
+msgstr "5 秒"
+
+msgid "A command is required"
+msgstr "需要指定命令"
+
+msgid "ASS 5+1 · SRT 5 · 1 introduction · Original fingerprint matches"
+msgstr "ASS 5+1 · SRT 5 · 介绍 1 次 · 原文件指纹一致"
+
+msgid "ASS bounds check failed · "
+msgstr "ASS 区域检查失败 · "
+
+msgid "ASS exceeds the 4 MiB limit"
+msgstr "ASS 超出 4 MiB 限制"
+
+msgid "ASS font size  "
+msgstr "ASS 字号  "
+
+msgid "ASS layout and style"
+msgstr "ASS 布局和样式"
+
+msgid "ASS only"
+msgstr "仅 ASS"
+
+msgid "ASS position · "
+msgstr "ASS 位置 · "
+
+msgid "ASS positioning · Show collisions"
+msgstr "ASS 位置调整 · 显示冲突"
+
+msgid "ASS sizes and line count differ · "
+msgstr "ASS 逐行字号与行数不符 · "
+
+msgid "ASS · Compare source"
+msgstr "ASS · 对照原文"
+
+msgid "Accept"
+msgstr "采纳"
+
+msgid "Accept remaining"
+msgstr "采纳剩余项"
+
+msgid "Accept structure"
+msgstr "采纳结构"
+
+msgid "Accepting another language requires consent."
+msgstr "采纳其他语言正文需要明确同意。"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Active"
+msgstr "进行中"
+
+msgid "Active comments"
+msgstr "进行中的批注"
+
+msgid "Add"
+msgstr "添加"
+
+msgid "Add and manage tracks"
+msgstr "添加和管理轨道"
+
+msgid "Add another track to compare first."
+msgstr "请先添加另一条轨道用于比较。"
+
+msgid "Add cue"
+msgstr "添加字幕"
+
+msgid "Add empty track"
+msgstr "添加空轨道"
+
+msgid "Add or cancel the unfinished comment first"
+msgstr "请先添加或取消未完成的批注"
+
+msgid "Add the new cue or undo"
+msgstr "请添加新字幕或撤销"
+
+msgid "Add track"
+msgstr "添加轨道"
+
+#, python-brace-format
+msgid "Add {step} ms to the shift."
+msgstr "偏移量增加 {step} 毫秒。"
+
+msgid "Add, duplicate or archive tracks…"
+msgstr "添加、复制或归档轨道…"
+
+msgid "Additional comment"
+msgstr "补充意见"
+
+msgid "Adjust playback padding and spectrum height."
+msgstr "调整播放前后留白和频谱高度。"
+
+msgid "Adjust touching cue edges together.\nMoving one end moves the next start too."
+msgstr "同步调整相接字幕边界。\n移动结束点时也移动下一条起点。"
+
+msgid "Adjust touching edges of adjacent cues together"
+msgstr "同步调整相接字幕的起止时间"
+
+#, python-brace-format
+msgid "Adjust {name} · Current {value}\nDrag to adjust · Shift for new range · Alt disables snapping"
+msgstr "调整{name}时间 · 当前 {value}\n拖动调整 · Shift 新区间 · Alt 禁用吸附"
+
+msgid "Adopt copy"
+msgstr "采纳副本"
+
+msgid "Adopt review copy"
+msgstr "采纳审核副本"
+
+msgid "Adopt selected properties from the comparison"
+msgstr "采用在对比视图中选定的属性"
+
+msgid "Advanced · Export registered drafts (JSON)…"
+msgstr "高级 · 导出已登记草稿 (JSON)…"
+
+msgid "After"
+msgstr "更改后"
+
+msgid "After a manual edit, apply and save it, then check with --edited."
+msgstr "手动编辑后，请应用并保存修改，再用 --edited 检查。"
+
+msgid "After adding"
+msgstr "添加后"
+
+msgid "After change"
+msgstr "更改后"
+
+msgid "After editing"
+msgstr "修改后"
+
+msgid "After merge"
+msgstr "合并后"
+
+msgid "After merging"
+msgstr "合并后"
+
+msgid "After saving"
+msgstr "保存后"
+
+msgid "After shifting"
+msgstr "平移后"
+
+msgid "After split"
+msgstr "拆分后"
+
+msgid "After splitting"
+msgstr "拆分后"
+
+msgid "Afterwards"
+msgstr "后"
+
+msgid "Agent"
+msgstr "代理"
+
+msgid "Agent decision ·   "
+msgstr "代理判定 ·   "
+
+#, python-brace-format
+msgid "Agent saves {count} · Latest {value}"
+msgstr "代理保存 {count} 次 · 最新 {value}"
+
+msgid "Agent ·  "
+msgstr "代理 ·  "
+
+#, python-brace-format
+msgid "Agent · Pending {pending}"
+msgstr "代理 · 待处理 {pending}"
+
+msgid "Alignment 1–9 · Blank for style"
+msgstr "对齐 1–9 · 留空使用样式"
+
+msgid "All changes"
+msgstr "全部更改"
+
+#, python-brace-format
+msgid "All changes saved together · {count}"
+msgstr "同次保存的全部更改 {count}"
+
+msgid "All choices take effect only with Apply and save in the confirmation window."
+msgstr "所有选择须在确认窗口点击“应用并保存”后生效。"
+
+msgid "All records"
+msgstr "全部记录"
+
+msgid "All subtitle changes in that save."
+msgstr "该次保存的全部字幕更改。"
+
+msgid "All targets"
+msgstr "所有对象"
+
+msgid "All tracks"
+msgstr "全部轨道"
+
+msgid "Allow changes to a manually edited cue?"
+msgstr "允许更改手动编辑过的字幕吗？"
+
+msgid "Allow speech time removal or choose Display only."
+msgstr "请同意删除发声时间或选择“仅显示”。"
+
+#, python-brace-format
+msgid "Allow text from another language · {b} → {a} (not needed for timing only)"
+msgstr "同意导入其他语言的正文 · {b} → {a}（仅采纳时间时无需）"
+
+msgid "Already applied"
+msgstr "已应用"
+
+msgid "An ASS replay record is required"
+msgstr "需要 ASS 还原记录"
+
+msgid "Annotation position or cue timing changed"
+msgstr "注释位置或台词时间已更改"
+
+msgid "Another editor holds the lock. Save and close the episode or run finish."
+msgstr "其他人持有编辑权。请保存并关闭本集或用 finish 交还。"
+
+msgid "Another item has a draft. Register or cancel it in Follow-up draft."
+msgstr "其他项有未完成的意见。请在复审草稿中登记或取消。"
+
+msgid "Another operation is running. Try again shortly."
+msgstr "其他操作正在进行，请稍后重试"
+
+msgid "Another response arrived. Check the review first."
+msgstr "收到其他回复，请先查看审核内容。"
+
+msgid "Answer only the first question and save the project."
+msgstr "请只回答第一个问题，然后保存项目。"
+
+msgid "Answered"
+msgstr "已回复"
+
+#, python-brace-format
+msgid "Applied at · {tid} · Count {count} · {value}"
+msgstr "应用位置 · {tid} · {count} 项 · {value}"
+
+msgid "Applied · "
+msgstr "应用 · "
+
+msgid "Apply"
+msgstr "应用"
+
+msgid "Apply and save"
+msgstr "应用并保存"
+
+msgid "Apply edits"
+msgstr "应用修改"
+
+msgid "Apply or undo pending changes first."
+msgstr "请先应用或撤销当前更改。"
+
+msgid "Apply or undo text and timing edits"
+msgstr "请应用或撤销正文和时间更改"
+
+msgid "Apply or undo the cue changes first."
+msgstr "请先应用或撤销字幕更改。"
+
+msgid "Apply or undo the cue in progress."
+msgstr "请先应用或撤销正在编辑的字幕。"
+
+msgid "Apply or undo the text draft"
+msgstr "请应用或撤销正文草稿"
+
+msgid "Apply or undo the text draft first"
+msgstr "请先应用或撤销正文草稿"
+
+msgid "Apply settings"
+msgstr "应用设置"
+
+msgid "Apply text and choose an empty folder"
+msgstr "请应用正文并选择空文件夹"
+
+msgid "Apply text or save, then retry"
+msgstr "请应用正文或保存后重试"
+
+msgid "Apply the changes shown."
+msgstr "应用所示更改。"
+
+msgid "Apply the text and specify a language in standalone mode"
+msgstr "请在独立工作中应用正文并指定语言"
+
+msgid "Apply the text draft"
+msgstr "请应用正文草稿"
+
+msgid "Apply the text in standalone mode first"
+msgstr "请先在独立工作中应用正文"
+
+msgid "Apply this preview. Undo with Ctrl+Z."
+msgstr "应用预览内容。可按 Ctrl+Z 撤销。"
+
+msgid "Apply verified mapping"
+msgstr "应用已确认的映射"
+
+msgid "Archive"
+msgstr "归档"
+
+msgid "Archive folder"
+msgstr "归档箱"
+
+msgid "Archive on this computer. Pending decisions are kept."
+msgstr "在本机归档，保留待判定状态。"
+
+msgid "Archived track"
+msgstr "已归档轨道"
+
+msgid "Archived · "
+msgstr "已归档 · "
+
+msgid "Archiving keeps review history and locks."
+msgstr "归档后仍保留审核历史和锁定。"
+
+msgid "At screen edge, outside screen or invisible"
+msgstr "屏幕边缘、超出屏幕或不可见"
+
+msgid "Attach a video first"
+msgstr "请先关联视频"
+
+msgid "Attach the reference video from the File menu first"
+msgstr "请先在文件菜单中关联基准视频"
+
+msgid "Attach video"
+msgstr "关联视频"
+
+msgid "Audio index (from 0)"
+msgstr "音频编号（从 0 开始）"
+
+#, python-brace-format
+msgid "Audio {index}"
+msgstr "音频 {index}"
+
+msgid "Auto-format selected two-line dialogue"
+msgstr "将选中两行的短横线转换为自动格式"
+
+msgid "Auto-locked"
+msgstr "自动固定"
+
+msgid "Automatic base starts at opening this episode or the last manual commit."
+msgstr "自动基准从本次打开本集或上次手动提交开始。"
+
+msgid "Awaiting review"
+msgstr "等待审核"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Back to list"
+msgstr "返回列表"
+
+msgid "Base"
+msgstr "基准"
+
+msgid "Base changed"
+msgstr "基准已更改"
+
+msgid "Base changed · Previous draft kept "
+msgstr "基准已更改 · 已保留旧草稿 "
+
+msgid "Base changed. Compare the draft."
+msgstr "基准已变更，请对照草稿"
+
+msgid "Base changed. Draft kept. Open the latest version to check the copy."
+msgstr "基准已变更。草稿已保留。请在最新版中查看副本。"
+
+msgid "Base mismatch"
+msgstr "基准不符"
+
+msgid "Base transcript"
+msgstr "基准转录"
+
+msgid "Base version "
+msgstr "基准 "
+
+msgid "Base version changed"
+msgstr "基准版本已更改"
+
+#, python-brace-format
+msgid "Batch {count} / {count2} recorded · Ctrl+S saves recorded replies only."
+msgstr "本批已记录 {count} / {count2} 条 · Ctrl+S 仅保存已记录的回复。"
+
+msgid "Before"
+msgstr "前"
+
+msgid "Before change"
+msgstr "更改前"
+
+msgid "Before correction"
+msgstr "更正前"
+
+msgid "Before correction · "
+msgstr "更正前 · "
+
+msgid "Before merge"
+msgstr "合并前"
+
+msgid "Before split"
+msgstr "拆分前"
+
+msgid "Blank lines can only be saved in drafts"
+msgstr "空行只能保存到草稿"
+
+msgid "Blind listening"
+msgstr "盲听"
+
+msgid "Blind listening active. Reveal candidates before adjusting cues."
+msgstr "正在盲听。显示候选后可调整字幕。"
+
+msgid "Blind listening · Listen to the original audio first"
+msgstr "盲听 · 请先听原声"
+
+msgid "Blind listening · Reveal candidates to edit or compare."
+msgstr "正在盲听 · 显示候选后可编辑和对照。"
+
+msgid "Body track ID"
+msgstr "正文轨道 ID"
+
+#, python-brace-format
+msgid "Body {body} · Screen {screen} · SRT matches {merged}"
+msgstr "正文 {body} · 画面 {screen} · SRT 匹配 {merged}"
+
+msgid "Bold (-1 or 0)"
+msgstr "粗体（-1 或 0）"
+
+#, python-brace-format
+msgid "Bookmarks · {count}"
+msgstr "书签 {count} 个"
+
+msgid "Both"
+msgstr "通用"
+
+msgid "Both languages"
+msgstr "双语"
+
+msgid "Busy. Keep the draft and save again."
+msgstr "正在忙碌。请保留草稿并重新保存"
+
+msgid "Cancel"
+msgstr "取消"
+
+msgid "Cancel input"
+msgstr "取消输入"
+
+msgid "Cancel target changes and restore the previous target."
+msgstr "取消对象更改，恢复先前对象。"
+
+msgid "Cancel the comment in progress. · Esc"
+msgstr "取消正在输入的批注。· Esc"
+
+msgid "Cancel without applying changes."
+msgstr "取消且不应用更改。"
+
+msgid "Canceled draft input for this item only."
+msgstr "仅取消了此项的临时输入。"
+
+msgid "Canceling check…"
+msgstr "正在取消检查…"
+
+msgid "Candidate"
+msgstr "候选"
+
+#, python-brace-format
+msgid "Candidate {value}"
+msgstr "候选 {value}"
+
+msgid "Cannot combine --unit with standalone input"
+msgstr "--unit 与独立输入不能同时使用"
+
+msgid "Cannot combine a path with input options"
+msgstr "不能同时指定文件路径和输入选项"
+
+msgid "Cannot combine project and standalone input"
+msgstr "项目和独立输入不能同时使用"
+
+msgid "Cannot determine frame rate."
+msgstr "无法确定帧率。"
+
+msgid "Cannot isolate changes for this target. Check all changes."
+msgstr "无法确定此对象的更改，请查看全部更改。"
+
+msgid "Cannot load ASS bounds checker · "
+msgstr "无法加载 ASS 区域检查工具 · "
+
+msgid "Cannot read copy · "
+msgstr "无法读取副本 · "
+
+msgid "Cannot read notices · "
+msgstr "无法读取通知 · "
+
+msgid "Cannot read the unit. Check the path printed at the start of the exercise."
+msgstr "无法读取该集。请检查练习开始时显示的路径。"
+
+msgid "Cannot save to a symbolic link"
+msgstr "无法保存到符号链接"
+
+msgid "Cannot verify unfinished input from the older version."
+msgstr "无法检查旧版的未完成输入。"
+
+msgid "Change"
+msgstr "更改"
+
+msgid "Change target"
+msgstr "更改对象"
+
+msgid "Change the comment target or register the comment first."
+msgstr "请先更改当前批注对象或登记批注。"
+
+msgid "Changed"
+msgstr "已更改"
+
+msgid "Changed during project commit"
+msgstr "项目提交期间发生更改"
+
+msgid "Changes by save"
+msgstr "每次保存的更改"
+
+#, python-brace-format
+msgid "Changes {count} · Ranges {count2}"
+msgstr "更改 {count} 项 · {count2} 段"
+
+msgid "Changing"
+msgstr "更改中"
+
+msgid "Check"
+msgstr "检查"
+
+msgid "Check again"
+msgstr "重新检查"
+
+msgid "Check and next"
+msgstr "确认并继续"
+
+msgid "Check audio index"
+msgstr "请检查音频编号"
+
+msgid "Check changes to line formats or inline text"
+msgstr "请检查逐行格式或行内插入更改"
+
+msgid "Check comment time"
+msgstr "请检查批注时间"
+
+msgid "Check commit revert scope"
+msgstr "检查还原提交的范围"
+
+msgid "Check comparison base order"
+msgstr "请检查比较基准顺序"
+
+msgid "Check comparison order"
+msgstr "检查比较顺序"
+
+msgid "Check complete"
+msgstr "检查完成"
+
+msgid "Check complete · Finishing up"
+msgstr "检查完成 · 正在收尾"
+
+msgid "Check conversion choice "
+msgstr "检查转换选择 "
+
+#, python-brace-format
+msgid "Check conversion mapping · {field} · {options}"
+msgstr "检查转换映射 · {field} · {options}"
+
+msgid "Check conversion tracks"
+msgstr "检查转换轨道"
+
+msgid "Check current edits and comments and press Ctrl+S. Unfinished notes are kept."
+msgstr "请检查当前编辑和已登记批注，再按 Ctrl+S 保存。未完成的备注将保留。"
+
+msgid "Check differences for each line"
+msgstr "请检查每行的差异"
+
+msgid "Check display and reading speed. Convert two-line dashes only if output stays identical."
+msgstr "检查显示效果和阅读速度。仅当输出不变时转换两行短横线。"
+
+msgid "Check editable ASS range"
+msgstr "检查 ASS 可编辑范围"
+
+msgid "Check format links and individual sizes"
+msgstr "请检查格式关联和单独字号"
+
+msgid "Check how deletion affects selected cues and links before deleting."
+msgstr "删除前检查对所选字幕及关联的影响。"
+
+msgid "Check inline SRT annotation target and evidence"
+msgstr "请检查 SRT 行内注释对象和依据"
+
+msgid "Check later order changes"
+msgstr "检查后续顺序更改"
+
+msgid "Check line format"
+msgstr "请检查逐行格式"
+
+msgid "Check line format changes"
+msgstr "请检查逐行格式更改"
+
+msgid "Check line format name"
+msgstr "请检查逐行格式名称"
+
+msgid "Check lock target"
+msgstr "请检查锁定对象"
+
+msgid "Check mapping"
+msgstr "检查映射"
+
+msgid "Check new files from the interrupted older save. Inspect history before recovery."
+msgstr "请检查旧版中断保存时的新文件。查看保存历史后再选择恢复。"
+
+msgid "Check or Ctrl+click at least two cues."
+msgstr "请勾选或按 Ctrl 点击选择至少两条字幕。"
+
+msgid "Check or change line, language and range"
+msgstr "查看和更改台词、语言及范围"
+
+msgid "Check order and timing after the swap."
+msgstr "请检查交换后的顺序和时间。"
+
+msgid "Check output removal with reverse on the last edit"
+msgstr "请用上次编辑的 reverse 检查输出设置移除"
+
+msgid "Check output settings again"
+msgstr "请重新检查输出设置"
+
+msgid "Check playback state"
+msgstr "请检查播放状态"
+
+msgid "Check project and episode"
+msgstr "检查项目和分集"
+
+msgid "Check range"
+msgstr "检查区间"
+
+msgid "Check restore target or property"
+msgstr "检查恢复对象或属性"
+
+msgid "Check result"
+msgstr "确认结果"
+
+msgid "Check save status and blind listening, then retry."
+msgstr "请检查保存状态和盲听后重试。"
+
+msgid "Check saved version and review base"
+msgstr "检查保存版本与审核基准"
+
+msgid "Check screen track"
+msgstr "检查画面轨道"
+
+msgid "Check settings or two-track copy"
+msgstr "检查现有设置或双轨副本"
+
+msgid "Check speaker layout first."
+msgstr "请先检查说话人布局。"
+
+msgid "Check standalone file"
+msgstr "检查独立文件"
+
+msgid "Check start < end ≤ video length"
+msgstr "请检查开始 < 结束 ≤ 视频时长"
+
+msgid "Check targets"
+msgstr "检查对象"
+
+#, python-brace-format
+msgid "Check targets of {notes} linked comments. Their contents are kept."
+msgstr "请检查 {notes} 条关联批注的对象。批注内容将保留。"
+
+msgid "Check template links"
+msgstr "请检查模板链接"
+
+msgid "Check text cursor and split time"
+msgstr "请检查正文光标和拆分时间"
+
+msgid "Check that only the second cue on the en track was edited as instructed."
+msgstr "请检查是否只按要求修改了 en 轨道的第二条字幕。"
+
+msgid "Check the comparison track ID"
+msgstr "请检查对照轨道 ID"
+
+msgid "Check the dialogue or range referenced by this comment."
+msgstr "查看此批注指向的台词或区间。"
+
+msgid "Check the interrupted save first."
+msgstr "请先检查中断的保存。"
+
+msgid "Check the list before committing. Current episode versions are kept."
+msgstr "请确认列表后提交。各集当前版本保持不变。"
+
+msgid "Check the new format name"
+msgstr "请检查新格式名称"
+
+msgid "Check the path printed at the start of the exercise."
+msgstr "请检查练习开始时显示的路径。"
+
+msgid "Check the review request again."
+msgstr "请重新检查审核请求。"
+
+msgid "Check the selection and compare again. To revert, select a commit as the result."
+msgstr "请检查条件并重新比较。要还原提交，请在结果中选择该提交。"
+
+msgid "Check the text"
+msgstr "请检查正文"
+
+msgid "Check the working copy"
+msgstr "请检查工作副本"
+
+msgid "Check this result and move to the next unchecked comment. Find it again in All records."
+msgstr "确认此结果并转到下一条未确认批注。可在全部记录中再次查看。"
+
+msgid "Check time · Example 00:02.320"
+msgstr "请检查时间 · 示例 00:02.320"
+
+msgid "Check timing"
+msgstr "检查时间"
+
+msgid "Check track restoration in the CLI first"
+msgstr "请先在 CLI 中检查轨道结构恢复"
+
+msgid "Check work name"
+msgstr "请检查工作名称"
+
+msgid "Check your selection"
+msgstr "请检查选择"
+
+msgid "Checked decisions"
+msgstr "已确认的处理结果"
+
+msgid "Checked · "
+msgstr "已确认 · "
+
+msgid "Checked · View again in All records."
+msgstr "已确认 · 可在全部记录中再次查看。"
+
+msgid "Checking current version and cues"
+msgstr "正在检查当前版本和字幕"
+
+msgid "Checking files"
+msgstr "正在检查文件"
+
+#, python-brace-format
+msgid "Checking fingerprint · {percent}%"
+msgstr "正在检查指纹 · {percent}%"
+
+msgid "Checking for version and review changes"
+msgstr "正在检查版本和审核更改"
+
+#, python-brace-format
+msgid "Checking history · Checked {count}"
+msgstr "正在检查历史 · 已检查 {count} 项"
+
+msgid "Checking input files"
+msgstr "正在检查输入文件"
+
+msgid "Checking media duration and audio tracks"
+msgstr "正在检查媒体时长和音轨"
+
+msgid "Checking project and input"
+msgstr "正在检查项目和输入"
+
+msgid "Checking received proposals."
+msgstr "正在检查收到的提案。"
+
+msgid "Checking recent work…"
+msgstr "正在检查最近的工作…"
+
+msgid "Checking requests and replies"
+msgstr "正在检查请求和回复"
+
+#, python-brace-format
+msgid "Checking reviews · Checked {count}"
+msgstr "正在检查审核数据 · 已检查 {count} 项"
+
+msgid "Checking versions and fingerprints…"
+msgstr "正在检查版本和指纹…"
+
+msgid "Chinese"
+msgstr "中文"
+
+msgid "Choose SRT and ASS output settings in File first"
+msgstr "请先在文件菜单选择 SRT 和 ASS 输出设置"
+
+msgid "Choose a .subwork file inside this episode"
+msgstr "请选择本集内的 .subwork 文件"
+
+msgid "Choose a candidate"
+msgstr "请选择候选"
+
+msgid "Choose a candidate and select Find differences."
+msgstr "请选择候选并点击“查找差异”。"
+
+msgid "Choose a comment target"
+msgstr "请选择批注对象"
+
+msgid "Choose a comparison track and select Find differences."
+msgstr "请选择比较轨道并点击“查找差异”。"
+
+msgid "Choose a cue"
+msgstr "请选择字幕"
+
+msgid "Choose a file outside the episode. Use exports for renders inside it."
+msgstr "请选择本集目录外的文件。集内合成结果请使用 exports。"
+
+msgid "Choose a language track"
+msgstr "请选择语言轨道"
+
+msgid "Choose a new .subwork path"
+msgstr "请指定新的 .subwork 路径"
+
+msgid "Choose a new path for standalone v2"
+msgstr "请为独立 v2 选择新路径"
+
+msgid "Choose a project.toml file"
+msgstr "请选择 project.toml 文件"
+
+msgid "Choose a reference video to register a new project."
+msgstr "选择基准视频以登记新项目。"
+
+msgid "Choose a split with text on both sides."
+msgstr "请选择两边都有文字的位置。"
+
+msgid "Choose an SRT or ASS file"
+msgstr "请选择 SRT 或 ASS 文件"
+
+msgid "Choose an answer or put it on hold"
+msgstr "请选择答案或搁置"
+
+msgid "Choose an empty folder"
+msgstr "选择空文件夹"
+
+#, python-brace-format
+msgid "Choose an interface language · {options}"
+msgstr "请选择界面语言 · {options}"
+
+msgid "Choose dialogue contained in the on-screen interval."
+msgstr "请选择完全位于画面显示区间内的台词。"
+
+msgid "Choose display to retain speech timing. Removal requires allow_drop_speech=true."
+msgstr "保留发声时间请仅选择 display。删除需要 allow_drop_speech=true。"
+
+msgid "Choose from the revealed candidates."
+msgstr "从已显示的候选中选择。"
+
+msgid "Choose if no candidate fits."
+msgstr "候选均不合适时选择此项。"
+
+msgid "Choose insertion point"
+msgstr "选择插入位置"
+
+msgid "Choose language"
+msgstr "选择语言"
+
+msgid "Choose plain cues with both lines starting with “- ”."
+msgstr "请只选择两行均以“- ”开头的普通字幕。"
+
+msgid "Choose the duration shown in the spectrum."
+msgstr "选择频谱显示时长。"
+
+msgid "Choose the project's project.toml, then an episode."
+msgstr "选择项目的 project.toml，再选择分集。"
+
+msgid "Choose the version manually after structural changes"
+msgstr "结构更改后请手动选择恢复版本"
+
+msgid "Choose two tracks to compare"
+msgstr "请选择两条要比较的轨道"
+
+msgid "Choose workspace.toml"
+msgstr "请选择 workspace.toml"
+
+msgid "Choose workspace.toml for registration"
+msgstr "选择用于登记的 workspace.toml"
+
+msgid "Circular reference"
+msgstr "循环引用"
+
+msgid "Clear only this item's draft selection and notes and return to its last record."
+msgstr "仅清除此项的临时选择和备注，返回上次记录。"
+
+msgid "Clear range · Esc"
+msgstr "清除区间 · Esc"
+
+msgid "Clear scope · Show all rounds"
+msgstr "清除范围 · 查看所有轮次"
+
+msgid "Click list or timeline · Ctrl to add, Shift for range"
+msgstr "点击列表或时间轴 · Ctrl 多选，Shift 范围选择"
+
+msgid "Click or drag to seek."
+msgstr "点击或拖动以跳转。"
+
+msgid "Click or use arrow keys to split the text. Adjust the time with the slider."
+msgstr "点击或用方向键选择拆分位置，拖动滑块调整时间。"
+
+msgid "Click to seek · Drag to select · Shift for new range · Middle button or Space to pan · Wheel to zoom"
+msgstr "点击跳转 · 拖动选择 · Shift 新区间 · 中键或空格平移 · 滚轮缩放"
+
+msgid "Click to switch editing language, then drag to adjust."
+msgstr "点击切换编辑语言，再拖动调整。"
+
+msgid "Close"
+msgstr "关闭"
+
+msgid "Close after saving finishes"
+msgstr "保存完成后再关闭"
+
+msgid "Close draft"
+msgstr "关闭草稿"
+
+msgid "Close episode and release lock"
+msgstr "关闭本集并交还编辑权"
+
+msgid "Close the change preview first"
+msgstr "请先关闭更改预览"
+
+msgid "Close this window."
+msgstr "关闭当前窗口。"
+
+msgid "Close work"
+msgstr "关闭工作"
+
+msgid "Color &HAABBGGRR"
+msgstr "颜色 &HAABBGGRR"
+
+msgid "Combined"
+msgstr "并列"
+
+msgid "Combined SRT and split text differ · "
+msgstr "合并 SRT 与分离文字不符 · "
+
+msgid "Comment and review markers on spectrum and timeline"
+msgstr "频谱和时间轴上的批注与审核标记"
+
+msgid "Comment target · Selected dialogue, range, position, language or entire project"
+msgstr "批注对象 · 所选台词、区间、当前位置、语言或整个项目"
+
+msgid "Comments"
+msgstr "批注"
+
+msgid "Comments outside filter"
+msgstr "筛选范围外的批注"
+
+#, python-brace-format
+msgid "Comments {count} · "
+msgstr "批注 {count} 条 · "
+
+#, python-brace-format
+msgid "Comments · {count}"
+msgstr "批注 {count}"
+
+msgid "Commit"
+msgstr "提交"
+
+#, python-brace-format
+msgid "Commit failed. Saved work is safe. Close again to skip the commit. {exc}"
+msgstr "提交失败。已保存版本仍保留。再次关闭可跳过提交。{exc}"
+
+msgid "Commit history and review"
+msgstr "提交历史和变更审核"
+
+msgid "Commit history and review…"
+msgstr "提交历史和变更审核…"
+
+msgid "Commit through current version"
+msgstr "提交至当前版本"
+
+msgid "Compare ASS lines"
+msgstr "检查 ASS 逐行差异"
+
+msgid "Compare a conflict copy with current cues, comments and replies."
+msgstr "对照冲突副本与当前字幕、批注和回复。"
+
+msgid "Compare again"
+msgstr "重新比较"
+
+msgid "Compare changes"
+msgstr "比较更改"
+
+msgid "Compare combined SRT and split copy"
+msgstr "对照合并 SRT 与分离副本"
+
+msgid "Compare same track"
+msgstr "比较同一轨道"
+
+msgid "Compare this target first. See other edits from the same save under All changes."
+msgstr "先比较此对象的更改。在全部更改中查看同次保存的其他修改。"
+
+msgid "Compare tracks"
+msgstr "比较轨道"
+
+msgid "Compare tracks…"
+msgstr "比较轨道…"
+
+#, python-brace-format
+msgid "Comparing edits · {current}/{total}"
+msgstr "正在比较编辑历史 · {current}/{total}"
+
+msgid "Comparing file metadata and fingerprint samples"
+msgstr "正在对照文件状态和指纹样本"
+
+msgid "Comparing registered version and specification"
+msgstr "正在核对登记版本和规范"
+
+msgid "Comparison candidate"
+msgstr "比较候选"
+
+msgid "Comparison cue"
+msgstr "比较字幕"
+
+msgid "Comparison track ID (linked source first)"
+msgstr "对照轨道 ID（优先关联原文）"
+
+msgid "Concurrent source"
+msgstr "同时原文"
+
+msgid "Confirm"
+msgstr "确认"
+
+msgid "Confirm as is"
+msgstr "确认当前内容"
+
+msgid "Confirm changes"
+msgstr "确认更改"
+
+msgid "Confirm target"
+msgstr "确认更改"
+
+msgid "Confirm the target change first"
+msgstr "请先确认对象更改"
+
+msgid "Conflict copy "
+msgstr "冲突副本 "
+
+msgid "Conflicts with a manual edit. Provide verified evidence and a reason. ask UNIT --conflicts PATCH"
+msgstr "与手动编辑冲突。请提供已核实的依据和原因。ask UNIT --conflicts PATCH"
+
+msgid "Conflicts with later changes"
+msgstr "与后续更改冲突"
+
+msgid "Consecutive saves by one editor. This may differ from the number of handoffs."
+msgstr "同一编辑者的连续保存次数，可能与实际交接次数不同。"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Conversion stopped because output changed"
+msgstr "输出变化，已停止转换"
+
+msgid "Convert to new project…"
+msgstr "转为新项目…"
+
+msgid "Copy comments kept separately"
+msgstr "副本意见单独保留"
+
+msgid "Copy only sizes from a cue with the same line count"
+msgstr "仅从相同行数的字幕复制字号"
+
+msgid "Copy original unchanged…"
+msgstr "原样复制原文件…"
+
+msgid "Copy to new file"
+msgstr "复制到新文件"
+
+msgid "Correct"
+msgstr "校正"
+
+msgid "Correct manually"
+msgstr "手动校正"
+
+msgid "Could not log additional input for recovery"
+msgstr "无法记录后续输入用于恢复"
+
+msgid "Could not refresh video subtitles · "
+msgstr "视频字幕更新失败 · "
+
+msgid "Could not release lock · "
+msgstr "无法交还编辑权 · "
+
+#, python-brace-format
+msgid "Could not save diagnostics. Temporary folder retained · {path}"
+msgstr "无法保存诊断数据。已保留临时文件夹 · {path}"
+
+msgid "Could not save position"
+msgstr "位置保存失败"
+
+msgid "Could not save recent work · "
+msgstr "无法记录最近工作 · "
+
+msgid "Create a cue"
+msgstr "创建新字幕"
+
+msgid "Create a cue at the playhead and review its timing and text."
+msgstr "在播放位置创建字幕并检查时间和正文。"
+
+msgid "Create a new workspace for subtitle projects."
+msgstr "为字幕项目创建工作区。"
+
+msgid "Criteria changed. Select Compare again."
+msgstr "条件已更改。请点击重新比较。"
+
+msgid "Ctrl+Enter Apply · Ctrl+S Save · mm:ss.mmm · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 frame"
+msgstr "Ctrl+Enter 应用 · Ctrl+S 保存 · 分:秒.毫秒 · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 帧"
+
+msgid "Ctrl+Enter applies the text. Select Review changes to preview."
+msgstr "Ctrl+Enter 应用正文。点击审核更改可预览。"
+
+msgid "Ctrl+Enter to register · Esc to cancel"
+msgstr "Ctrl+Enter 登记 · Esc 取消"
+
+msgid "Ctrl+S only saves. Check unfinished input and close with Ctrl+W to release the lock."
+msgstr "Ctrl+S 仅保存。检查未登记输入后按 Ctrl+W 关闭本集，交还编辑权。"
+
+msgid "Ctrl+click toggles · Shift+click selects range · Drag to move together"
+msgstr "Ctrl+点击切换 · Shift+点击范围选择 · 拖动一起移动"
+
+msgid "Cue changed · Draft saved · Undo available"
+msgstr "字幕已更改 · 草稿已保存 · 可撤销"
+
+msgid "Cue changed · Undo available"
+msgstr "字幕已更改 · 可撤销"
+
+msgid "Cue deleted later"
+msgstr "后续已删除的字幕"
+
+msgid "Cue lock changed"
+msgstr "字幕锁定状态已更改"
+
+msgid "Cue outside video"
+msgstr "字幕超出视频范围"
+
+msgid "Cue playback padding (ms)"
+msgstr "字幕前后留白 (ms)"
+
+msgid "Cue protection"
+msgstr "字幕保护"
+
+#, python-brace-format
+msgid "Cue {value} → {i}"
+msgstr "第 {value} 条 → 第 {i} 条"
+
+msgid "Cues"
+msgstr "字幕列表"
+
+msgid "Cues to delete"
+msgstr "将删除的字幕"
+
+#, python-brace-format
+msgid "Cues · {count}"
+msgstr "字幕列表 {count}"
+
+#, python-brace-format
+msgid "Cues · {cues} · Changes in plan · {changes}"
+msgstr "字幕 {cues} 条 · 计划中的更改 {changes} 处"
+
+msgid "Current"
+msgstr "当前"
+
+#, python-brace-format
+msgid "Current candidate {i}"
+msgstr "当前候选 {i}"
+
+msgid "Current cue"
+msgstr "当前字幕"
+
+msgid "Current line"
+msgstr "当前台词"
+
+msgid "Current location"
+msgstr "当前位置"
+
+msgid "Current order"
+msgstr "当前顺序"
+
+msgid "Current position"
+msgstr "当前位置"
+
+msgid "Current saved version"
+msgstr "当前保存版本"
+
+msgid "Current target · "
+msgstr "当前对象 · "
+
+msgid "Current work"
+msgstr "当前工作"
+
+#, python-brace-format
+msgid "Current {current}\nProposed {proposed}"
+msgstr "当前 {current}\n建议 {proposed}"
+
+msgid "Current · "
+msgstr "当前 · "
+
+msgid "Decision"
+msgstr "判定"
+
+msgid "Decision and changes"
+msgstr "判定及更改前后"
+
+msgid "Decision patch · "
+msgstr "判定补丁 · "
+
+msgid "Decision record missing. Reopen the episode."
+msgstr "找不到判定记录，请重新打开本集。"
+
+msgid "Decision · "
+msgstr "判定 · "
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Default style size"
+msgstr "样式默认字号"
+
+msgid "Default subtitle language"
+msgstr "默认字幕语言"
+
+msgid "Delete"
+msgstr "删除"
+
+msgid "Delete only the cues below in this track. Keep other tracks and video."
+msgstr "仅删除当前轨道下列字幕，保留其他轨道和视频。"
+
+msgid "Delete shared format"
+msgstr "删除共享格式"
+
+msgid "Delete this comment?\n"
+msgstr "删除此批注吗？\n"
+
+#, python-brace-format
+msgid "Delete {n}"
+msgstr "删除 {n} 条"
+
+#, python-brace-format
+msgid "Delete {n} cue?"
+msgid_plural "Delete {n} cues?"
+msgstr[0] "删除 {n} 条字幕吗？"
+
+msgid "Deleted or split"
+msgstr "已删除或拆分"
+
+msgid "Details"
+msgstr "详情"
+
+msgid "Detected version or review changes outside the interrupted save."
+msgstr "检测到中断保存之外的版本或审核更改。"
+
+msgid "Dialogue"
+msgstr "台词"
+
+msgid "Dialogue format (same display)"
+msgstr "台词格式（显示相同）"
+
+msgid "Dialogue or screen text changed. Check the dialogue and insertion point."
+msgstr "台词或画面文字已更改，请重新检查台词和插入位置。"
+
+msgid "Dialogue requires two lines"
+msgstr "对话需两行"
+
+msgid "Diff summary"
+msgstr "差异摘要"
+
+msgid "Different edition, links or combined SRT"
+msgstr "版本、关联或合并 SRT 不同"
+
+msgid "Different editions"
+msgstr "版本不同"
+
+msgid "Different segmentation. Choose Structure or specify individual mappings."
+msgstr "分段不同。请选择结构或逐一指定映射。"
+
+msgid "Different speaker"
+msgstr "不同说话人"
+
+msgid "Different video"
+msgstr "不同视频"
+
+msgid "Discard additional comments. Closing the window keeps a follow-up draft."
+msgstr "丢弃补充意见。关闭窗口则保留为复审草稿。"
+
+msgid "Discard current draft"
+msgstr "丢弃当前草稿"
+
+msgid "Discard unsaved input"
+msgstr "丢弃未保存的输入"
+
+msgid "Display"
+msgstr "显示"
+
+msgid "Display and speech"
+msgstr "显示与发声"
+
+msgid "Display duration"
+msgstr "显示时长"
+
+msgid "Display name (optional)"
+msgstr "显示名称（可选）"
+
+msgid "Display only"
+msgstr "仅显示"
+
+msgid "Display order also changes. "
+msgstr "显示顺序也会更改。 "
+
+msgid "Display time"
+msgstr "显示时间"
+
+msgid "Don't save"
+msgstr "不保存"
+
+msgid "Done"
+msgstr "已处理"
+
+msgid "Draft and local recovery record differ."
+msgstr "草稿与本地恢复记录不符。"
+
+msgid "Draft autosaved"
+msgstr "草稿已自动保存"
+
+msgid "Draft base differs from current saved version."
+msgstr "草稿基准与当前保存版本不符。"
+
+msgid "Draft changed in another window · Copy "
+msgstr "其他窗口已更改草稿 · 副本 "
+
+#, python-brace-format
+msgid "Draft reply · {key} · {value}"
+msgstr "回复草稿 · {key} · {value}"
+
+msgid "Draft restored"
+msgstr "草稿已恢复"
+
+msgid "Draft save failed"
+msgstr "草稿保存失败"
+
+msgid "Draft save failed · Project save stopped"
+msgstr "草稿保存失败 · 已停止项目保存"
+
+msgid "Drafting"
+msgstr "输入中"
+
+msgid "Drag horizontally to pan."
+msgstr "左右拖动平移显示区间。"
+
+msgid "Drag on the spectrum or mark start and end."
+msgstr "拖动频谱或标记起止时间。"
+
+msgid "Drag selected cue to reposition"
+msgstr "拖动所选字幕调整位置"
+
+msgid "Drop a video with SRT or ASS subtitles, or a saved work file."
+msgstr "拖入视频及 SRT 或 ASS 字幕，或已保存的工作文件。"
+
+msgid "Drop one video with SRT or ASS files, or a single work file"
+msgstr "请拖入一个视频及 SRT 或 ASS 字幕，或单个工作文件"
+
+msgid "Duplicate ID"
+msgstr "ID 重复"
+
+msgid "Duplicate SRT annotation · "
+msgstr "SRT 注释重复 · "
+
+msgid "Duplicate body text"
+msgstr "正文重复"
+
+msgid "Duplicate screen text"
+msgstr "画面文字重复"
+
+msgid "Duplicate track"
+msgstr "复制轨道"
+
+#, python-brace-format
+msgid "Earlier work · {value}"
+msgstr "更早的工作 {value} 项"
+
+msgid "Edit"
+msgstr "修改"
+
+msgid "Edit an unsaved comment in the input field."
+msgstr "在输入框修改未保存的批注。"
+
+msgid "Edit at playhead"
+msgstr "编辑当前位置"
+
+msgid "Edit cue text"
+msgstr "编辑字幕正文"
+
+msgid "Edit shared format"
+msgstr "编辑共享格式"
+
+msgid "Edit text"
+msgstr "编辑正文"
+
+msgid "Edit text or display time."
+msgstr "请修改正文或显示时间。"
+
+msgid "Edit the old two-speaker format and save again."
+msgstr "请编辑旧版双人对话格式并重新保存。"
+
+msgid "Edit this text manually. Keep the original line count and speakers."
+msgstr "请手动校正正文，保留原行数和说话人。"
+
+msgid "Edited manually"
+msgstr "已手动编辑"
+
+msgid "Editing"
+msgstr "编辑中"
+
+msgid "Editing language"
+msgstr "正在编辑的语言"
+
+msgid "Editing lock changed. Check the latest version and lock."
+msgstr "编辑权已更改。请检查最新版本和编辑权。"
+
+msgid "Edition ID"
+msgstr "版本 ID"
+
+msgid "Edition mismatch"
+msgstr "版本不匹配"
+
+msgid "Editor"
+msgstr "编辑界面"
+
+msgid "Edits changed. Cancel and reopen."
+msgstr "编辑内容已变化。请取消后重新打开。"
+
+msgid "Empty Spanish track added. Both original outputs and fingerprints match."
+msgstr "已添加空的西班牙语轨道。两个原始输出及指纹均一致。"
+
+msgid "Empty range · Enter text and add"
+msgstr "空白区间 · 输入正文后添加"
+
+msgid "Empty screen text track required"
+msgstr "需要空画面文字轨道"
+
+msgid "Empty work file"
+msgstr "空工作文件"
+
+msgid "End"
+msgstr "结束"
+
+msgid "End (s)"
+msgstr "结束（秒）"
+
+msgid "End must be later than start."
+msgstr "结束时间须晚于开始时间。"
+
+msgid "English"
+msgstr "英语"
+
+msgid "English SRT registered, reviewed and finalized"
+msgstr "英语 SRT 已注册、审核并定稿"
+
+msgid "Enlarge video"
+msgstr "放大视频"
+
+msgid "Ensure the entire cue fits within the annotation interval"
+msgstr "请确保整条台词位于注释显示区间内"
+
+msgid "Enter a comment and check the target.\n"
+msgstr "请输入批注并检查对象。\n"
+
+msgid "Enter a comment below the video and press Ctrl+Enter."
+msgstr "在视频下输入批注并按 Ctrl+Enter。"
+
+msgid "Enter a note"
+msgstr "请输入备注"
+
+msgid "Enter a review reason"
+msgstr "请输入审核原因"
+
+msgid "Enter a review reason first."
+msgstr "请先输入审核原因。"
+
+msgid "Enter a shift, e.g. −0.300 to move 0.3 seconds earlier"
+msgstr "输入偏移量，例如提前 0.3 秒请输入 −0.300"
+
+msgid "Enter a time within the video · Example 00:02.320"
+msgstr "请输入视频范围内的时间 · 示例 00:02.320"
+
+msgid "Enter a title and languages"
+msgstr "请输入标题和语言"
+
+msgid "Enter seconds with up to three decimal places, e.g. 0.300"
+msgstr "秒数最多保留三位小数，例如 0.300"
+
+msgid "Enter text without blank lines."
+msgstr "请输入正文，不要留空行。"
+
+msgid "Enter track ID, language code and reason."
+msgstr "请输入轨道 ID、语言代码和原因。"
+
+msgid "Enter two lines for two speakers."
+msgstr "双人对话请输入两行。"
+
+msgid "Enter two lines to prefix each with a dash."
+msgstr "输入两行对话，每行前将添加短横线。"
+
+msgid "Enter verbatim from dialogue"
+msgstr "按台词原文输入"
+
+msgid "Enter what you heard or suggest"
+msgstr "请输入听清的内容或建议"
+
+msgid "Enter your suggestion in the notes."
+msgstr "请在补充意见中填写建议。"
+
+msgid "Entire episode"
+msgstr "整集"
+
+msgid "Entire language track"
+msgstr "整个语言轨道"
+
+msgid "Entire project"
+msgstr "整个项目"
+
+msgid "Entire track"
+msgstr "整个轨道"
+
+msgid "Episode ID"
+msgstr "分集 ID"
+
+msgid "Episode details"
+msgstr "本集详情"
+
+msgid "Episode not found"
+msgstr "找不到该集"
+
+msgid "Episode or work file required"
+msgstr "需要分集或工作文件"
+
+msgid "Example · Note"
+msgstr "示例 · 注释"
+
+msgid "Exclude the speaker mark from the quote"
+msgstr "引用时请排除说话人标记"
+
+msgid "Excluded"
+msgstr "排除"
+
+msgid "Existing cue mapping JSON (line → ID)"
+msgstr "现有字幕映射 JSON（行号 → ID）"
+
+msgid "Existing response conflict"
+msgstr "与现有回复冲突"
+
+msgid "Export all tracks…"
+msgstr "导出所有轨道…"
+
+msgid "Export outside the episode or to its runs or exports folder."
+msgstr "请导出到本集目录外或其 runs、exports 文件夹。"
+
+msgid "Export review copy"
+msgstr "导出审核工作副本"
+
+msgid "Export subtitles…"
+msgstr "导出字幕…"
+
+#, python-brace-format
+msgid "Export {format} using output settings…"
+msgstr "按输出设置导出 {format}…"
+
+msgid "External change detected. Use Save as."
+msgstr "检测到外部更改，请另存为"
+
+msgid "External change or check failed · Stop saving and check the copy. "
+msgstr "外部更改或检查失败 · 请停止保存并检查副本。 "
+
+msgid "External change. Check the latest version."
+msgstr "外部更改。请检查最新版本。"
+
+msgid "External change. Keep the draft and reopen."
+msgstr "外部更改。请保留草稿并重新打开。"
+
+msgid "External changes detected. Keep the draft and reopen to check what was saved."
+msgstr "检测到外部更改。请保留草稿，重新打开并检查已保存的内容。"
+
+msgid "External changes detected. Keep the draft and reopen."
+msgstr "检测到外部更改。请保留草稿并重新打开。"
+
+#, python-brace-format
+msgid "Extracted audio fingerprint mismatch · {file}"
+msgstr "提取的音频指纹不匹配 · {file}"
+
+msgid "File"
+msgstr "文件"
+
+msgid "File changed during media check. Retry."
+msgstr "媒体检查时文件已更改，请重试。"
+
+msgid "File check canceled."
+msgstr "已取消文件检查。"
+
+#, python-brace-format
+msgid "File not found · {details}"
+msgstr "找不到文件 · {details}"
+
+msgid "Filter active work, completed records and archives."
+msgstr "筛选进行中、已处理和归档记录。"
+
+msgid "Find comments"
+msgstr "搜索批注"
+
+msgid "Find comments by cue, range, position, track or project."
+msgstr "按字幕、区间、位置、轨道或项目查找批注。"
+
+msgid "Find cues in the editing language and edit text and timing."
+msgstr "查找编辑语言的字幕并修改正文和时间。"
+
+msgid "Find differences"
+msgstr "查找差异"
+
+msgid "Find requests and notices"
+msgstr "搜索审核请求与通知"
+
+msgid "Find requests and notices by status."
+msgstr "按处理状态查找请求和通知。"
+
+msgid "Find text"
+msgstr "查找正文"
+
+msgid "Finish blind listening before adding cues."
+msgstr "请先完成盲听再添加字幕。"
+
+msgid "Finish composing text before closing"
+msgstr "请完成文字输入后关闭"
+
+msgid "Finish input and save first."
+msgstr "请先完成输入和保存。"
+
+msgid "Finish input and saving, then try again."
+msgstr "请完成输入和保存后重试。"
+
+msgid "Finish the first listen and reveal subtitles and possible answers."
+msgstr "结束首次试听，显示字幕和候选答案。"
+
+msgid "First listen · Subtitles and candidates are hidden. Listen before revealing them."
+msgstr "首次试听 · 字幕与候选已隐藏。请先听原声再显示候选。"
+
+msgid "Fixed position x,y · Blank for auto"
+msgstr "固定位置 x,y · 留空自动"
+
+msgid "Follow cues"
+msgstr "列表跟随"
+
+msgid "Follow-up draft"
+msgstr "复审草稿"
+
+msgid "Follow-up draft · "
+msgstr "复审草稿 · "
+
+msgid "Follow-up registered · Not yet saved. Press Ctrl+S."
+msgstr "已登记复审请求 · 尚未保存，请按 Ctrl+S。"
+
+#, python-brace-format
+msgid "Follow-up · {text}"
+msgstr "复审请求 · {text}"
+
+msgid "Font"
+msgstr "字体"
+
+msgid "Font size per line"
+msgstr "逐行字号"
+
+#, python-brace-format
+msgid "Font {font} → {actual}"
+msgstr "字体 {font} → {actual}"
+
+msgid "For many-to-many structures specify each parent and mapping in adopt."
+msgstr "多对多结构请在 adopt 中逐一指定父项和映射。"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "Format and combined text"
+msgstr "格式和并列"
+
+msgid "Format and properties (same display)"
+msgstr "格式和属性（显示相同）"
+
+msgid "Format · "
+msgstr "格式 · "
+
+#, python-brace-format
+msgid "Found {value} matches. Choose where to insert."
+msgstr "找到 {value} 处匹配。请选择插入位置。"
+
+msgid "Full screen"
+msgstr "全屏"
+
+msgid "Further edits affect this location. Review it again."
+msgstr "此位置有后续更改，建议再次检查。"
+
+msgid "Gap"
+msgstr "空白区间"
+
+msgid "Gap (ms)  "
+msgstr "空白区间 (ms)  "
+
+msgid "Get started"
+msgstr "开始"
+
+msgid "Go to comparison track"
+msgstr "转到比较轨道"
+
+#, python-brace-format
+msgid "Handoff base · {checkpoint} ({value})"
+msgstr "交接基准 · {checkpoint} ({value})"
+
+msgid "Help"
+msgstr "帮助"
+
+msgid "Hidden"
+msgstr "隐藏"
+
+msgid "Hide editing controls to enlarge video or return to editing."
+msgstr "隐藏编辑区以放大视频，或返回编辑界面。"
+
+msgid "Hold recorded · Unsaved"
+msgstr "已记录搁置 · 未保存"
+
+msgid "Hold resolved"
+msgstr "已解除搁置"
+
+msgid "Hold resolved · "
+msgstr "搁置已解除 · "
+
+msgid "Import"
+msgstr "导入"
+
+msgid "Import SRT"
+msgstr "导入 SRT"
+
+msgid "Import SRT into track…"
+msgstr "导入 SRT 到轨道…"
+
+msgid "Import linked work as a new track"
+msgstr "请将关联的工作导入新轨道"
+
+msgid "Import subtitles…"
+msgstr "导入字幕…"
+
+msgid "Import tracks with notes as new tracks"
+msgstr "请将带备注的轨道导入新轨道"
+
+msgid "In standalone mode, leave comments below the video and save them in the work file."
+msgstr "独立工作时可在视频下添加批注并保存到工作文件。"
+
+msgid "Include parentheses, e.g. (lighthouse)"
+msgstr "含括号，如（灯塔）"
+
+msgid "Independent change"
+msgstr "独立更改"
+
+msgid "Individual sizes · Unlink"
+msgstr "单独字号 · 解除关联"
+
+msgid "Initial snapshot registered. Check the tracks and review targets next."
+msgstr "已注册初始快照。请继续检查轨道和审核对象。"
+
+msgid "Initial version"
+msgstr "初始登记版本"
+
+msgid "Inline SRT annotations allow up to two lines"
+msgstr "SRT 行内注释最多两行"
+
+msgid "Input video"
+msgstr "输入视频"
+
+msgid "Insert in dialogue"
+msgstr "插入台词"
+
+msgid "Inspect and import ASS…"
+msgstr "检查并导入 ASS…"
+
+msgid "Integer 1–999 · Blank for style default"
+msgstr "整数 1–999 · 留空使用样式默认值"
+
+msgid "Interface language"
+msgstr "界面语言"
+
+msgid "Interface language changes take effect the next time you start Kerkizo."
+msgstr "界面语言将在下次启动 Kerkizo 时生效。"
+
+msgid "Interface language for this session"
+msgstr "本次启动的界面语言"
+
+msgid "Interrupted edit recovered. Check remaining input."
+msgstr "已恢复中断的编辑。请检查剩余输入。"
+
+msgid "Invalid FFmpeg settings"
+msgstr "FFmpeg 设置无效"
+
+msgid "Invalid bookmark time"
+msgstr "书签时间错误"
+
+msgid "Invalid comparison view"
+msgstr "比较视图错误"
+
+msgid "Invalid note format"
+msgstr "备注格式错误"
+
+msgid "Invalid note interval"
+msgstr "备注区间错误"
+
+msgid "Invalid note or bookmark"
+msgstr "备注或书签错误"
+
+msgid "Invalid note quote"
+msgstr "备注引用错误"
+
+msgid "Invalid note range"
+msgstr "备注范围错误"
+
+msgid "Invalid note target"
+msgstr "备注对象错误"
+
+msgid "Invalid restore manifest version"
+msgstr "还原清单版本无效"
+
+msgid "Invalid review interval"
+msgstr "审核区间无效"
+
+msgid "Invalid selection or note"
+msgstr "选择或备注错误"
+
+msgid "Invalid split position"
+msgstr "拆分位置错误"
+
+msgid "Invalid text draft"
+msgstr "正文草稿错误"
+
+msgid "Invalid time range"
+msgstr "时间范围错误"
+
+msgid "Invalid track or zoom"
+msgstr "轨道或缩放错误"
+
+msgid "Invalid video details"
+msgstr "视频信息错误"
+
+msgid "Invalid video list"
+msgstr "视频列表无效"
+
+msgid "Invalid view data"
+msgstr "视图信息错误"
+
+msgid "Invalid view settings"
+msgstr "视图设置错误"
+
+msgid "Italic (-1 or 0)"
+msgstr "斜体（-1 或 0）"
+
+msgid "Items were handled together. Only related changes are shown. Individual reasons cannot be separated."
+msgstr "多项合并处理，仅显示关联更改，无法区分各项修改原因。"
+
+msgid "Japanese"
+msgstr "日语"
+
+msgid "Japanese source overlay · Review only"
+msgstr "视频叠加日语原文 · 仅供审核"
+
+msgid "Japanese transcript registered, corrected and finalized"
+msgstr "日语转录已注册、校对并定稿"
+
+msgid "KERKIZO_TURN and SUBWORK_TURN differ."
+msgstr "KERKIZO_TURN 与 SUBWORK_TURN 不一致。"
+
+msgid "Keep"
+msgstr "保留"
+
+msgid "Keep a copy and close"
+msgstr "保留副本并关闭"
+
+msgid "Keep a copy and open latest"
+msgstr "保留副本并打开最新版"
+
+msgid "Keep a copy and use saved version"
+msgstr "保留副本并使用已保存版本"
+
+msgid "Keep comment target and time while navigating."
+msgstr "跳转时保留批注对象和时间。"
+
+msgid "Keep draft and close"
+msgstr "保留草稿并关闭"
+
+msgid "Keep existing cues and review source alignment separately."
+msgstr "保留现有字幕，另行审核原文对应关系。"
+
+#, python-brace-format
+msgid "Keep links to {count} other cues."
+msgstr "保留与 {count} 条字幕的关联。"
+
+msgid "Keep personal settings out of the diagnostics folder"
+msgstr "请勿将个人设置放入诊断文件夹"
+
+msgid "Keep showing this item in the list and timeline after processing."
+msgstr "处理后仍显示在列表和时间轴。"
+
+msgid "Keep this target and time when navigating."
+msgstr "跳转后保留当前对象和时间。"
+
+msgid "Keep your draft reply and return to the review list."
+msgstr "保留回复草稿并返回审核列表。"
+
+msgid "Kerkizo subtitle editor"
+msgstr "Kerkizo 字幕编辑器"
+
+msgid "Keyboard shortcuts"
+msgstr "键盘快捷键"
+
+msgid "Korean"
+msgstr "韩语"
+
+msgid "Language code"
+msgstr "语言代码"
+
+msgid "Language codes include ko, ja and en"
+msgstr "语言代码示例 · ko, ja, en"
+
+msgid "Language to edit"
+msgstr "编辑语言"
+
+msgid "Last 2 s"
+msgstr "前 2 秒"
+
+msgid "Last check undone."
+msgstr "已撤销上次确认。"
+
+msgid "Later    "
+msgstr "后续    "
+
+msgid "Latest results"
+msgstr "最新结果"
+
+msgid "Layer"
+msgstr "图层"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Layout and SRT display"
+msgstr "布局和 SRT 显示"
+
+msgid "Layout locked "
+msgstr "布局已锁定 "
+
+msgid "Left margin"
+msgstr "左边距"
+
+msgid "Line breaks"
+msgstr "换行"
+
+msgid "Line counts differ. Select line breaks too."
+msgstr "行数不同。请同时选择换行。"
+
+#, python-brace-format
+msgid "Line {i} size must be blank or an integer from 1 to 999"
+msgstr "第 {i} 行字号须为 1–999 的整数或留空"
+
+#, python-brace-format
+msgid "Line {i} · {text}"
+msgstr "第 {i} 行 {text}"
+
+#, python-brace-format
+msgid "Line {line} · "
+msgstr "第 {line} 行 · "
+
+#, python-brace-format
+msgid "Line {line} · {style} · {text}"
+msgstr "第 {line} 行 {style} {text}"
+
+#, python-brace-format
+msgid "Line {value}, character {value2} · {context}"
+msgstr "第 {value} 行第 {value2} 字 · {context}"
+
+msgid "Link"
+msgstr "关联"
+
+msgid "Link SRT and ASS to a two-track copy…"
+msgstr "将 SRT 和 ASS 关联到双轨副本…"
+
+msgid "Link edges"
+msgstr "关联边界"
+
+msgid "Link working copy"
+msgstr "关联工作副本"
+
+#, python-brace-format
+msgid "Linked comments {count} · {summary}"
+msgstr "关联批注 {count} 条 {summary}"
+
+msgid "Linked deletion target. Check links first."
+msgstr "删除对象有关联，请先检查"
+
+#, python-brace-format
+msgid "Linked now {n} · After applying {count}. Choose individual sizes to change this cue only."
+msgstr "当前关联 {n} 条 · 应用后 {count} 条。若只修改此字幕，请选择单独字号。"
+
+msgid "Linked source"
+msgstr "关联原文"
+
+#, python-brace-format
+msgid "Links removed {count} · Unresolved after changes {count2} · Warnings {count3}"
+msgstr "解除关联 {count} 条 · 更改后未解决 {count2} 项 · 警告 {count3} 条"
+
+#, python-brace-format
+msgid "Links to {count} other cues will be removed. Other tracks keep their cues."
+msgstr "将解除与 {count} 条字幕的关联。其他轨道字幕保留。"
+
+msgid "List or timeline · Ctrl to add, Shift for range"
+msgstr "列表或时间轴 · Ctrl 多选，Shift 范围选择"
+
+msgid "Listen"
+msgstr "试听"
+
+msgid "Listen on loop"
+msgstr "循环试听"
+
+msgid "Listen to the selection or use it for a cue or comment."
+msgstr "试听所选区间或用于字幕和批注。"
+
+msgid "Listening check"
+msgstr "听辨确认"
+
+msgid "Load sizes"
+msgstr "加载字号"
+
+msgid "Location differs from the original draft."
+msgstr "位置与原草稿不同。"
+
+msgid "Lock acquisition, write protection, reads, notices and release verified"
+msgstr "已验证锁的获取、写入保护、读取、通知和释放"
+
+#, python-brace-format
+msgid "Lock change · {key} · {fields}"
+msgstr "锁定更改 · {key} · {fields}"
+
+msgid "Lock layout"
+msgstr "锁定布局"
+
+msgid "Lock target"
+msgstr "固定对象"
+
+msgid "Lock text"
+msgstr "锁定正文"
+
+msgid "Lock text, timing and layout separately. Save to the project with Ctrl+S."
+msgstr "分别锁定正文、显示时间和布局。按 Ctrl+S 保存到项目。"
+
+msgid "Lock timing"
+msgstr "锁定时间"
+
+msgid "Locked cue. Unlock it under Cue protection first. "
+msgstr "字幕已锁定。请先在字幕保护中解锁。 "
+
+msgid "Locked target · "
+msgstr "固定对象 · "
+
+msgid "Loop"
+msgstr "循环"
+
+msgid "Loop / Stop"
+msgstr "循环 / 停止"
+
+msgid "Loop / Stop · F9"
+msgstr "循环 / 停止 · F9"
+
+msgid "Loop only the selection. Stop with F9."
+msgstr "仅循环所选区间。按 F9 停止。"
+
+msgid "Loop or stop the selected range. · F9"
+msgstr "循环或停止所选区间。· F9"
+
+msgid "Loop padding (ms)"
+msgstr "循环前后留白 (ms)"
+
+msgid "Loop range"
+msgstr "区间循环"
+
+msgid "Loop the requested range. · F9"
+msgstr "循环请求指定区间。· F9"
+
+msgid "Lyrics"
+msgstr "歌词"
+
+msgid "Manage tracks"
+msgstr "管理轨道"
+
+msgid "Manually locked"
+msgstr "手动固定"
+
+msgid "Margins · left,right,vertical"
+msgstr "独立边距 左,右,垂直"
+
+msgid "Mark checked on this device without changing the decision."
+msgstr "仅在本机标记为已确认，不更改判定。"
+
+msgid "Mark end"
+msgstr "标记终点"
+
+msgid "Mark read"
+msgstr "标为已读"
+
+msgid "Mark start"
+msgstr "标记起点"
+
+msgid "Mark the last result as unchecked again."
+msgstr "将上次确认的结果恢复为未确认。"
+
+msgid "Mark this notice as read on this computer."
+msgstr "在本机将此通知标为已读。"
+
+msgid "Mark unread"
+msgstr "标为未读"
+
+msgid "Media changed during analysis"
+msgstr "分析期间媒体已更改"
+
+msgid "Media changed · Save and reopen"
+msgstr "媒体已更改 · 请保存后重新打开"
+
+msgid "Media changed. Relink it."
+msgstr "媒体已更改，请重新关联"
+
+msgid "Media changed. Reopen the file."
+msgstr "媒体已更改，请重新打开。"
+
+msgid "Merge"
+msgstr "合并"
+
+msgid "Merge checked cues.\nCheck text and start and end times in the preview."
+msgstr "合并勾选的字幕。\n请在预览中检查正文和起止时间。"
+
+msgid "Merge event"
+msgstr "合并"
+
+#, python-brace-format
+msgid "Merge {n}"
+msgstr "合并 {n} 条"
+
+#, python-brace-format
+msgid "Merge {n} cues into one?"
+msgstr "将 {n} 条合并为一条字幕吗？"
+
+msgid "Missing body text"
+msgstr "缺少正文"
+
+#, python-brace-format
+msgid "Missing fonts · {missing}  "
+msgstr "缺少字体 {missing} 个  "
+
+#, python-brace-format
+msgid "Missing from restore manifest · {file}"
+msgstr "还原清单中缺少文件 · {file}"
+
+msgid "Move both edges, preserving durations and gaps between selected cues."
+msgstr "同时移动起止时间，保留时长及所选字幕间隔。"
+
+msgid "Move range"
+msgstr "移动范围"
+
+msgid "Move standalone work to an empty registered episode"
+msgstr "将独立工作转入已登记的空白集"
+
+msgid "Move the slider between cue start and end."
+msgstr "将滑块移到字幕起止时间之间。"
+
+msgid "Move to an empty episode in a project…"
+msgstr "转入现有项目的空白集…"
+
+msgid "Move to empty episode · "
+msgstr "转入空白集 · "
+
+msgid "Move, merge or delete selected cues together."
+msgstr "可一起移动、合并或删除选中的字幕。"
+
+msgid "Multiple candidates"
+msgstr "多个候选"
+
+msgid "My comment"
+msgstr "我的批注"
+
+msgid "Name a saved version ·  "
+msgstr "命名已保存版本 ·  "
+
+#, python-brace-format
+msgid "Name and size changes apply to the {count} cues below."
+msgstr "名称和字号更改将应用于以下 {count} 条字幕。"
+
+msgid "Name for duplicated style"
+msgstr "新样式副本名称"
+
+msgid "Name these sizes to share within this copy."
+msgstr "为输入的字号命名并在此工作副本中共享。"
+
+msgid "Needs review"
+msgstr "需审核"
+
+msgid "New"
+msgstr "新消息"
+
+msgid "New commit or tag name"
+msgstr "新提交或标签名称"
+
+msgid "New decisions"
+msgstr "新处理结果"
+
+msgid "New file"
+msgstr "新文件"
+
+msgid "New file saved · "
+msgstr "新文件已保存 · "
+
+msgid "New notices"
+msgstr "新通知"
+
+msgid "New project from video…"
+msgstr "从视频新建项目…"
+
+msgid "New project · transcript / translation:t0 / other"
+msgstr "新项目 · transcript / translation:t0 / other"
+
+msgid "New proposal"
+msgstr "新增"
+
+msgid "New result · "
+msgstr "新结果 · "
+
+msgid "New review copy"
+msgstr "新审核副本"
+
+msgid "New shared format"
+msgstr "新共享格式"
+
+msgid "New subtitle track…"
+msgstr "新建字幕轨道…"
+
+msgid "New track ID"
+msgstr "新轨道 ID"
+
+msgid "New work"
+msgstr "新建工作"
+
+msgid "New work file"
+msgstr "新工作文件"
+
+msgid "New workspace directory"
+msgstr "新工作区目录"
+
+msgid "Next"
+msgstr "下一项"
+
+msgid "Next bookmark"
+msgstr "下一个书签"
+
+msgid "Next ›"
+msgstr "下一项 ›"
+
+msgid "Next →"
+msgstr "下一项 →"
+
+msgid "No adjacent cue to swap."
+msgstr "没有可交换的相邻字幕。"
+
+msgid "No agent saves recorded yet."
+msgstr "尚无代理保存记录。"
+
+msgid "No archived items."
+msgstr "没有归档项。"
+
+msgid "No base transcript. Add a transcript first."
+msgstr "缺少基准转录。请先添加转录。"
+
+msgid "No changed ranges to play"
+msgstr "没有可播放的更改区间"
+
+msgid "No comments match the filters."
+msgstr "没有符合筛选条件的批注。"
+
+msgid "No cue"
+msgstr "无字幕"
+
+msgid "No cues were edited by this decision."
+msgstr "此判定未修改字幕。"
+
+msgid "No current cue"
+msgstr "当前无字幕"
+
+msgid "No differences to display."
+msgstr "无可显示的差异。"
+
+msgid "No edges to link"
+msgstr "无可关联的边界"
+
+msgid "No episodes to compare"
+msgstr "没有可比较的分集"
+
+msgid "No line format link to remove"
+msgstr "没有可解除的逐行格式关联"
+
+msgid "No line format to delete"
+msgstr "没有可删除的逐行格式"
+
+msgid "No linked comments now · See Review and decisions for earlier records"
+msgstr "当前无关联批注 · 请在审核和判定中查看当时记录"
+
+msgid "No matches.  "
+msgstr "没有匹配文字。  "
+
+msgid "No matching cue"
+msgstr "无对应字幕"
+
+msgid "No matching notices."
+msgstr "无符合条件的通知。"
+
+msgid "No matching requests."
+msgstr "无符合条件的请求。"
+
+msgid "No messages"
+msgstr "没有消息"
+
+msgid "No neighboring cue in this direction."
+msgstr "此方向无相邻字幕。"
+
+msgid "No neighboring cue to swap with."
+msgstr "没有可交换的相邻字幕。"
+
+msgid "No new changes"
+msgstr "无新更改"
+
+msgid "No notes"
+msgstr "无备注"
+
+msgid "No overlap"
+msgstr "时间不重叠"
+
+msgid "No proposals. Import one using the CLI offer command."
+msgstr "没有提案。请使用 CLI 的 offer 命令导入。"
+
+msgid "No related review records"
+msgstr "无相关审核记录"
+
+msgid "No results to check. See All records for earlier comments."
+msgstr "无待确认结果。请在全部记录中查看此前意见。"
+
+msgid "No saved copies"
+msgstr "无保留副本"
+
+msgid "No saved differences"
+msgstr "没有已保存的差异"
+
+msgid "No standalone copy stored for this episode"
+msgstr "本集无保留的独立工作副本"
+
+msgid "No subtitles"
+msgstr "无字幕"
+
+msgid "No tracks"
+msgstr "没有轨道"
+
+msgid "No video · Visual check skipped"
+msgstr "无视频 · 未进行画面验证"
+
+msgid "None"
+msgstr "无"
+
+msgid "None of these"
+msgstr "均不符合"
+
+#, python-brace-format
+msgid "Not a regular file · {file}"
+msgstr "不是普通文件 · {file}"
+
+msgid "Not selected"
+msgstr "未选择"
+
+msgid "Note · "
+msgstr "备注 · "
+
+msgid "Notes · Heard text or suggestion"
+msgstr "补充意见 · 听清的部分或建议"
+
+msgid "Notes · What you heard or propose"
+msgstr "补充意见 · 听清的部分或建议内容"
+
+msgid "Notices"
+msgstr "通知"
+
+msgid "Omit"
+msgstr "省略"
+
+msgid "On hold"
+msgstr "搁置"
+
+msgid "On-screen text"
+msgstr "画面文字"
+
+msgid "One side only"
+msgstr "仅一侧"
+
+msgid "Only this cue changes. Create a shared format or choose one with the same line count."
+msgstr "仅更改此字幕。可创建共享格式或选择行数相同的格式。"
+
+msgid "Open"
+msgstr "打开"
+
+msgid "Open a project to see agent requests and notices."
+msgstr "打开项目后可查看代理的审核请求和通知。"
+
+msgid "Open a saved .subwork file or a registered episode first"
+msgstr "请先打开已保存的 .subwork 文件或已登记的分集"
+
+msgid "Open a standalone .subwork file, video or SRT."
+msgstr "打开独立 .subwork 文件、视频或 SRT。"
+
+msgid "Open a standalone copy with separate body and screen tracks"
+msgstr "请打开正文与画面轨道分开的独立双轨副本"
+
+msgid "Open a work file, video, SRT or ASS"
+msgstr "打开工作文件、视频、SRT 或 ASS"
+
+msgid "Open and read the notice."
+msgstr "打开并查看通知。"
+
+msgid "Open cue list and return to selection"
+msgstr "打开字幕列表并返回所选字幕"
+
+msgid "Open one ASS file at a time"
+msgstr "请一次打开一个 ASS 文件"
+
+msgid "Open or replace video…"
+msgstr "打开或替换视频…"
+
+msgid "Open project…"
+msgstr "打开项目…"
+
+msgid "Open request and jump to its range."
+msgstr "打开请求并跳转至相应区间。"
+
+#, python-brace-format
+msgid "Open subtitles and review history for {name}."
+msgstr "打开 {name} 的字幕和审核记录。"
+
+msgid "Open the next item matching the current filter."
+msgstr "打开当前筛选条件下的下一项。"
+
+msgid "Open work, video or subtitles…"
+msgstr "打开工作文件、视频或字幕…"
+
+msgid "Open, save, export subtitles and set preferences"
+msgstr "打开、保存、导出字幕和设置偏好"
+
+msgid "Open…"
+msgstr "打开…"
+
+#, python-brace-format
+msgid "Operation failed · {details}"
+msgstr "操作失败 · {details}"
+
+msgid "Order"
+msgstr "顺序"
+
+msgid "Original comment target"
+msgstr "原批注对象"
+
+msgid "Original copy"
+msgstr "原文件副本"
+
+msgid "Original cue changed. Requesting a time range instead."
+msgstr "原字幕已变化，改用时间区间请求。"
+
+msgid "Original cue removed. Select a range manually."
+msgstr "原字幕已不存在，请手动选择区间。"
+
+#, python-brace-format
+msgid "Original item {parent} · Decision record {patch}"
+msgstr "原始条目 {parent} · 判定记录 {patch}"
+
+msgid "Original target · "
+msgstr "原对象 · "
+
+msgid "Original video and an applied standalone copy required"
+msgstr "需要原视频和已应用的独立工作副本"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Other draft"
+msgstr "其他工作稿"
+
+msgid "Outline"
+msgstr "描边"
+
+msgid "Output"
+msgstr "输出"
+
+msgid "Output path mismatch"
+msgstr "输出路径不匹配"
+
+msgid "Output settings changed"
+msgstr "输出设置已更改"
+
+msgid "Output settings · "
+msgstr "输出设置 · "
+
+#, python-brace-format
+msgid "Overlap reduced from {value} ms · Remaining {value2}"
+msgstr "重叠从 {value} 毫秒缩短 · 剩余 {value2}"
+
+#, python-brace-format
+msgid "Overlap {value} ms · From {start} ms"
+msgstr "重叠 {value} 毫秒 · 起于 {start} 毫秒"
+
+msgid "Overlap · After change "
+msgstr "时间重叠 · 更改后 "
+
+msgid "Overlapping speech"
+msgstr "同时说话"
+
+msgid "Overview · Click to seek, drag to pan"
+msgstr "全片 · 点击跳转，拖动浏览"
+
+msgid "Overwrite original SRT · "
+msgstr "覆盖原 SRT · "
+
+msgid "Padding and gaps must be 0–60000 ms"
+msgstr "留白和间隔须为 0–60000 毫秒"
+
+msgid "Padding ms"
+msgstr "留白 ms"
+
+msgid "Padding must be at least 0 ms"
+msgstr "留白须不小于 0 毫秒"
+
+msgid "Partial quote would change. Check links first."
+msgstr "部分引用将变化。请先检查关联。"
+
+#, python-brace-format
+msgid "Partial quotes carried over · {moved}"
+msgstr "继承部分引用 {moved} 条"
+
+#, python-brace-format
+msgid "Partial quotes restored · {value}"
+msgstr "恢复部分引用 {value} 条"
+
+#, python-brace-format
+msgid "Partial quotes unlinked {value} “{value2}” · Check pending translations"
+msgstr "解除部分引用 {value} 条“{value2}” · 请检查关联翻译的待处理项"
+
+msgid "Partially heard"
+msgstr "只听清部分"
+
+msgid "Partly applied"
+msgstr "部分应用"
+
+msgid "Pause and apply the text"
+msgstr "请暂停并应用正文"
+
+msgid "Pause and edit the cue at the playhead"
+msgstr "暂停并编辑当前位置的字幕"
+
+msgid "Pending"
+msgstr "待处理"
+
+msgid "Per-line sizes set. Check line breaks and layout together in the editor."
+msgstr "已设置逐行字号。请在编辑器中同时检查换行和布局。"
+
+#, python-brace-format
+msgid "Permission denied · {details}"
+msgstr "没有权限 · {details}"
+
+msgid "Pin"
+msgstr "固定"
+
+msgid "Pinned"
+msgstr "已固定"
+
+msgid "Pinned items are always shown."
+msgstr "始终显示固定项。"
+
+msgid "Plain cue"
+msgstr "普通字幕"
+
+msgid "Play / Pause · Space or F7"
+msgstr "播放 / 暂停 · 空格或 F7"
+
+msgid "Play all ranges"
+msgstr "连续播放"
+
+msgid "Play changed ranges in the current editor. See the comparison for older subtitles."
+msgstr "在当前编辑界面播放更改区间。旧字幕请查看比较列表。"
+
+msgid "Play changes"
+msgstr "播放更改区间"
+
+msgid "Play comment range"
+msgstr "试听批注区间"
+
+msgid "Play first cue"
+msgstr "播放第一条字幕区间"
+
+msgid "Play just this range once."
+msgstr "仅播放指定区间一次。"
+
+msgid "Play once"
+msgstr "播放一次"
+
+msgid "Play one"
+msgstr "播放一处"
+
+msgid "Play previous two seconds · F6"
+msgstr "播放前两秒 · F6"
+
+msgid "Play range"
+msgstr "试听区间"
+
+msgid "Play selection once · F8"
+msgstr "播放所选区间一次 · F8"
+
+msgid "Play the open video and subtitles."
+msgstr "使用当前打开的视频和字幕播放。"
+
+msgid "Play the requested range. · F8"
+msgstr "试听请求指定区间。· F8"
+
+msgid "Play the selection once. · F8"
+msgstr "播放所选区间一次。· F8"
+
+msgid "Play this range once in the current video."
+msgstr "播放当前视频的对应区间一次。"
+
+msgid "Playback failed. Check the file and audio output, then retry."
+msgstr "播放失败。请检查文件和音频输出后重试"
+
+msgid "Playback requires the same video"
+msgstr "仅可在同一视频中播放"
+
+#, python-brace-format
+msgid "Playing changes · {count} left · F7 to stop"
+msgstr "播放更改区间 · 剩余 {count} 段 · F7 停止"
+
+msgid "Practice save verified. Answers and comments remain pending until reviewed."
+msgstr "练习保存结果已验证。回答和评论将保留至智能体审核。"
+
+msgid "Preferences"
+msgstr "首选项"
+
+msgid "Preferences…"
+msgstr "首选项…"
+
+msgid "Preparing video"
+msgstr "视频准备中"
+
+msgid "Press Ctrl+S to resume this save."
+msgstr "按 Ctrl+S 继续本次保存。"
+
+msgid "Press Ctrl+S to save and retry"
+msgstr "请按 Ctrl+S 保存后重试"
+
+msgid "Prev    "
+msgstr "上一项    "
+
+msgid "Preview"
+msgstr "预览"
+
+msgid "Preview adoption"
+msgstr "预览采纳结果"
+
+#, python-brace-format
+msgid "Preview changes / {name}"
+msgstr "预览更改 / {name}"
+
+msgid "Preview cue changes"
+msgstr "预览字幕更改"
+
+msgid "Previous"
+msgstr "上一项"
+
+msgid "Previous comment · "
+msgstr "上一条意见 · "
+
+#, python-brace-format
+msgid "Previous comment · {text}\nDecision · {decision} · {reason}"
+msgstr "此前意见 · {text}\n判定 · {decision} · {reason}"
+
+msgid "Previous draft preserved as a separate copy."
+msgstr "旧草稿已保留为独立副本。"
+
+#, python-brace-format
+msgid "Previous user saves · {human_before}"
+msgstr "此前用户保存 {human_before} 次"
+
+msgid "Previous value"
+msgstr "所选项原值"
+
+msgid "Project"
+msgstr "项目"
+
+msgid "Project ID"
+msgstr "项目 ID"
+
+msgid "Project and work file commits…"
+msgstr "项目和工作文件的提交…"
+
+msgid "Project commit"
+msgstr "项目提交"
+
+msgid "Project commit plan changed. Review it again."
+msgstr "项目提交计划已更改，请重新审核"
+
+#, python-brace-format
+msgid "Project limit {limit} cps"
+msgstr "项目标准 {limit} 字/秒"
+
+msgid "Project or path already registered"
+msgstr "项目或路径已登记"
+
+msgid "Project path changed"
+msgstr "项目路径已更改"
+
+msgid "Project saved"
+msgstr "项目已保存"
+
+msgid "Properties"
+msgstr "属性"
+
+msgid "Proposal"
+msgstr "提案"
+
+msgid "Proposal base"
+msgstr "提案基准"
+
+#, python-brace-format
+msgid "Proposed {count} · Reviews {count2} ·  "
+msgstr "提案 {count} 项 · 审核记录 {count2} 条 ·  "
+
+msgid "Provide evidence for manual layout changes"
+msgstr "需要手动布局更改的依据"
+
+msgid "Purpose"
+msgstr "用途"
+
+msgid "Put this on hold. No need to guess when unsure."
+msgstr "记录为搁置。不确定时无需猜测。"
+
+msgid "Question withdrawn"
+msgstr "问题已撤回"
+
+msgid "Quit"
+msgstr "退出"
+
+msgid "Read"
+msgstr "已读"
+
+msgid "Read canceled"
+msgstr "读取已取消"
+
+msgid "Read notices"
+msgstr "已读通知"
+
+msgid "Reading speed"
+msgstr "阅读速度"
+
+msgid "Ready"
+msgstr "就绪"
+
+msgid "Reason for SRT omission"
+msgstr "SRT 省略原因"
+
+msgid "Reason for display choice"
+msgstr "显示决定依据"
+
+msgid "Reassign speakers"
+msgstr "需要重新指定说话人"
+
+msgid "Recent files will appear here."
+msgstr "最近的工作将显示在这里。"
+
+#, python-brace-format
+msgid "Recent user saves · {manual}"
+msgstr "用户最近保存 {manual} 次"
+
+msgid "Recent work"
+msgstr "最近的工作"
+
+msgid "Recent work and handoff · Count includes pending, unsaved, held and unread items"
+msgstr "最近工作与交接 · 数量包括待审核、未保存、搁置和未读项"
+
+#, python-brace-format
+msgid "Recent work · Unresolved {pending} · On hold {deferred}"
+msgstr "最近的工作 · 未解决 {pending} 项 · 搁置 {deferred} 项"
+
+msgid "Recheck"
+msgstr "复审"
+
+msgid "Recheck annotation line, offset and quote"
+msgstr "请重新检查注释行、起点和引用"
+
+msgid "Recheck targets"
+msgstr "请重新检查对象"
+
+msgid "Record"
+msgstr "记录"
+
+msgid "Record confirmation of the current content."
+msgstr "记录已确认当前内容。"
+
+msgid "Record reply"
+msgstr "记录回复"
+
+msgid "Record the speaker relationship to adjacent lines."
+msgstr "记录与前后台词的说话人关系。"
+
+msgid "Record your choice and comments. Save with Ctrl+S to share with the agent."
+msgstr "记录选择与意见。按 Ctrl+S 保存后代理即可读取。"
+
+msgid "Recorded changes"
+msgstr "已记录的应用"
+
+msgid "Recorded location · Review scope "
+msgstr "记录的应用位置 · 审核范围 "
+
+#, python-brace-format
+msgid "Recorded reply · {key} · {value}"
+msgstr "已记录回复 · {key} · {value}"
+
+msgid "Recorded · Unsaved"
+msgstr "已记录 · 未保存"
+
+msgid "Recover draft"
+msgstr "恢复草稿"
+
+msgid "Recover the pending save first."
+msgstr "请先恢复未完成的保存。"
+
+msgid "Recover · "
+msgstr "恢复 · "
+
+msgid "Recovery data is missing or damaged."
+msgstr "恢复数据缺失或损坏。"
+
+#, python-brace-format
+msgid "Recovery pending · {reason}\n{name} · Task {id}\nSaved version {revision_id} · Replies {count} · Comments {count6}\nParts of the interrupted save or later input may be missing. Using the saved version preserves readable drafts as copies without applying unsaved edits."
+msgstr "等待恢复 · {reason}\n{name} · 工作 {id}\n保存版本 {revision_id} · 回复 {count} 条 · 批注 {count6} 条\n中断的保存或后续输入可能部分缺失。使用已保存版本将保留可读草稿的副本，不应用未保存的内容。"
+
+msgid "Recovery pending. Cancel to keep the editing lock and original files."
+msgstr "等待恢复。取消将保留编辑权和原文件。"
+
+msgid "Recovery pending. Reopen this episode in the editor to check the draft."
+msgstr "等待恢复。请在编辑器重新打开本集检查草稿。"
+
+msgid "Recreated review video fingerprint mismatch"
+msgstr "重新生成的审核视频指纹不匹配"
+
+msgid "Redefine the selected comment range."
+msgstr "重新指定所选批注区间。"
+
+msgid "Redo subtitle edit · Ctrl+Y"
+msgstr "重做字幕编辑 · Ctrl+Y"
+
+msgid "Ref."
+msgstr "参考"
+
+msgid "Reference"
+msgstr "参考资料"
+
+msgid "Reference height"
+msgstr "基准高度"
+
+msgid "Reference transcript   "
+msgstr "基准转录   "
+
+msgid "Reference width"
+msgstr "基准宽度"
+
+msgid "Register"
+msgstr "登记"
+
+msgid "Register and open"
+msgstr "登记并打开"
+
+msgid "Register and save"
+msgstr "登记并保存"
+
+msgid "Register follow-up"
+msgstr "登记复审请求"
+
+msgid "Register one comment and save the project."
+msgstr "请添加一条评论并保存项目。"
+
+msgid "Register the comment · Ctrl+Enter\nSave with Ctrl+S."
+msgstr "登记批注 · Ctrl+Enter\n按 Ctrl+S 保存。"
+
+msgid "Register the comment. · Ctrl+Enter\nPress Ctrl+S to save."
+msgstr "登记批注。· Ctrl+Enter\n按 Ctrl+S 保存。"
+
+msgid "Register track"
+msgstr "登记轨道"
+
+msgid "Registered"
+msgstr "登记版"
+
+msgid "Registered items saved · Unfinished input remains in drafts"
+msgstr "登记内容已保存 · 未完成输入仍在草稿中"
+
+msgid "Registering translation track…"
+msgstr "正在登记翻译轨道…"
+
+msgid "Registration base or draft changed"
+msgstr "登记基准或草稿已更改"
+
+msgid "Registration reason"
+msgstr "登记原因"
+
+msgid "Reject"
+msgstr "驳回"
+
+msgid "Reject remaining"
+msgstr "驳回剩余项"
+
+#, python-brace-format
+msgid "Related changes · {count}"
+msgstr "相关更改 {count}"
+
+msgid "Related comment · "
+msgstr "相关意见 · "
+
+msgid "Related comments"
+msgstr "相关批注"
+
+msgid "Related cues changed later. The following is the record at decision time."
+msgstr "判定后相关字幕有更改。以下为判定时的记录。"
+
+msgid "Remove existing speech timing and use the comparison cue timing."
+msgstr "删除已有发声时间并使用比较字幕的时间。"
+
+msgid "Remove the unsaved comment from the list."
+msgstr "从列表移除未保存的批注。"
+
+msgid "Reopen history"
+msgstr "请重新打开历史"
+
+msgid "Reopen the episode"
+msgstr "请重新打开本集"
+
+msgid "Reopen the episode with the original cache."
+msgstr "请使用原缓存重新打开本集。"
+
+msgid "Reopen the latest project."
+msgstr "请重新打开最新项目。"
+
+msgid "Reopen the project and check the current cues first."
+msgstr "请先重新打开项目并检查当前字幕。"
+
+msgid "Reopen this file, keeping edits and playback position."
+msgstr "重新打开此文件，保留编辑和播放位置。"
+
+msgid "Reorder"
+msgstr "调整顺序"
+
+msgid "Reorder lines here without changing display times."
+msgstr "保留显示时间，调整本区间的台词顺序。"
+
+msgid "Replace"
+msgstr "替换"
+
+msgid "Replace ASS settings · "
+msgstr "替换 ASS 设置 · "
+
+msgid "Replace selected track…"
+msgstr "替换选中轨道…"
+
+msgid "Replace track"
+msgstr "替换轨道"
+
+msgid "Reply base changed · Check the existing draft."
+msgstr "回复基准已更改 · 请检查已有草稿。"
+
+msgid "Reply recorded · Unsaved"
+msgstr "已记录回复 · 未保存"
+
+msgid "Request another review"
+msgstr "请求复审"
+
+msgid "Required limits"
+msgstr "强制标准"
+
+msgid "Reselect the locked target."
+msgstr "重新选择固定的对象。"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Reset all"
+msgstr "全部重置"
+
+#, python-brace-format
+msgid "Resolved {resolutions} · Holds cleared {closed}"
+msgstr "已解决 {resolutions} · 已解除搁置 {closed}"
+
+msgid "Response fingerprint conflict"
+msgstr "回复指纹冲突"
+
+msgid "Restore"
+msgstr "恢复"
+
+msgid "Restore archived tracks before editing."
+msgstr "编辑前请恢复归档轨道。"
+
+msgid "Restore entire result"
+msgstr "完整恢复结果版"
+
+msgid "Restore from archive with its original status."
+msgstr "从归档恢复原状态。"
+
+msgid "Restore plan changed. Review it again."
+msgstr "恢复计划已更改，请重新检查"
+
+#, python-brace-format
+msgid "Restore plan {digest}"
+msgstr "还原计划 {digest}"
+
+#, python-brace-format
+msgid "Restore selection · {field}"
+msgstr "恢复所选项 · {field}"
+
+msgid "Restore specification or base changed"
+msgstr "恢复规范或基准已更改"
+
+msgid "Restore version"
+msgstr "恢复版本"
+
+#, python-brace-format
+msgid "Restored file fingerprint mismatch · {file}"
+msgstr "还原后的文件指纹不匹配 · {file}"
+
+msgid "Resubmit after mapping changes"
+msgstr "映射更改后须重新提案"
+
+msgid "Resubmit after structural changes"
+msgstr "结构更改后须重新提案"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Results to review"
+msgstr "待确认结果"
+
+msgid "Resume saving"
+msgstr "继续保存"
+
+msgid "Resume work"
+msgstr "继续工作"
+
+msgid "Retry structural edits after saving"
+msgstr "请在保存后重试字幕结构更改"
+
+msgid "Retry when saving finishes."
+msgstr "请在保存完成后重试。"
+
+msgid "Return to normal visibility rules."
+msgstr "恢复常规显示条件。"
+
+msgid "Reveal before returning"
+msgstr "显示后返回列表"
+
+msgid "Reveal candidates"
+msgstr "显示候选"
+
+msgid "Reveal candidates and apply text first"
+msgstr "请先显示候选并应用正文"
+
+msgid "Reveal candidates and check the comment target."
+msgstr "请显示候选后检查批注对象。"
+
+msgid "Reveal candidates and finish saving first"
+msgstr "请先显示候选并完成保存"
+
+msgid "Reveal candidates first"
+msgstr "请先显示候选"
+
+msgid "Reveal candidates first."
+msgstr "请先显示候选。"
+
+msgid "Reveal candidates to check unfinished text."
+msgstr "请显示候选并检查未完成正文。"
+
+msgid "Reverse order"
+msgstr "时间倒序"
+
+msgid "Reversed order"
+msgstr "顺序颠倒"
+
+msgid "Revert"
+msgstr "还原"
+
+msgid "Revert commit"
+msgstr "还原提交"
+
+msgid "Review agent proposals"
+msgstr "审核代理提案"
+
+msgid "Review agent proposals…"
+msgstr "审核代理提案…"
+
+msgid "Review and decisions"
+msgstr "审核和判定"
+
+msgid "Review base or response changed"
+msgstr "审核副本的基准版或回复已更改"
+
+msgid "Review branch"
+msgstr "审核分支"
+
+msgid "Review changes"
+msgstr "审核更改"
+
+msgid "Review changes or press Ctrl+Enter to apply · Undo to revert"
+msgstr "审核更改或按 Ctrl+Enter 应用 · 撤销可还原"
+
+msgid "Review copy"
+msgstr "审核副本"
+
+msgid "Review copy or plan changed"
+msgstr "审核副本或计划已更改"
+
+msgid "Review copy path"
+msgstr "审核副本路径"
+
+msgid "Review copy saved · "
+msgstr "审核副本已保存 · "
+
+msgid "Review copy video changed"
+msgstr "审核副本视频已更改"
+
+#, python-brace-format
+msgid "Review data fingerprint mismatch · {digest}"
+msgstr "审核数据指纹不匹配 · {digest}"
+
+msgid "Review decision not found."
+msgstr "找不到审核判定。"
+
+msgid "Review edits"
+msgstr "检查更改内容"
+
+msgid "Review interrupted edit"
+msgstr "检查中断的编辑"
+
+msgid "Review limits"
+msgstr "审核标准"
+
+msgid "Review registration"
+msgstr "检查登记内容"
+
+msgid "Review registration and removal per track first"
+msgstr "请先逐轨审核登记和移除"
+
+msgid "Review request"
+msgstr "审核请求"
+
+msgid "Review requests"
+msgstr "审核请求"
+
+msgid "Review response "
+msgstr "审核回复 "
+
+msgid "Review results"
+msgstr "审核处理结果"
+
+msgid "Review selected text and timing.\nPress Ctrl+Enter while typing to apply immediately."
+msgstr "检查所选字幕的正文和时间。\n输入时按 Ctrl+Enter 直接应用。"
+
+msgid "Review structure and all mappings"
+msgstr "审核结构和全部映射"
+
+msgid "Review the previous decision and target and add a comment. Register and save with Ctrl+S."
+msgstr "检查此前判定和对象并补充意见。登记后按 Ctrl+S 保存。"
+
+msgid "Review the whole commit for structural changes"
+msgstr "结构更改请审核整个提交"
+
+msgid "Review video input mismatch"
+msgstr "审核视频输入不匹配"
+
+msgid "Right margin"
+msgstr "右边距"
+
+msgid "Role is translation. Keep existing cues and review source alignment separately."
+msgstr "角色为翻译。保留现有字幕，另行审核原文对应关系。"
+
+msgid "SRT and ASS output settings…"
+msgstr "SRT 和 ASS 输出设置…"
+
+msgid "SRT annotation already present in dialogue"
+msgstr "台词已包含 SRT 注释"
+
+#, python-brace-format
+msgid "SRT annotation {cue} · Recheck dialogue, screen text and insertion point"
+msgstr "SRT 注释 {cue} · 请重新检查台词、画面文字和插入位置"
+
+msgid "SRT changed."
+msgstr "SRT 已更改。"
+
+msgid "SRT changed. Edit and check again."
+msgstr "SRT 已更改。请修改后重新检查。"
+
+msgid "SRT display"
+msgstr "SRT 显示"
+
+msgid "SRT omission reason required · omit/"
+msgstr "需要 SRT 省略原因 · omit/"
+
+msgid "SRT only"
+msgstr "仅 SRT"
+
+msgid "SRT reproduction mismatch"
+msgstr "SRT 复现不符"
+
+#, python-brace-format
+msgid "SRT {value} · Lines {lines} · {cps} cps"
+msgstr "SRT {value} · {lines} 行 · {cps} 字/秒"
+
+msgid "SRT · Compare source"
+msgstr "SRT · 对照原文"
+
+msgid "Same"
+msgstr "相同"
+
+msgid "Same as both"
+msgstr "与前后均相同"
+
+msgid "Same as next speaker"
+msgstr "与后一句相同"
+
+msgid "Same as previous speaker"
+msgstr "与前一句相同"
+
+msgid "Same as previous · "
+msgstr "与上一条相同 · "
+
+msgid "Same property edited differently"
+msgstr "同一属性有不同更改"
+
+msgid "Same start time. Only list order changes, end times stay unchanged."
+msgstr "开始时间相同。仅更改列表顺序，保留结束时间。"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save and keep input"
+msgstr "保存并保留输入"
+
+msgid "Save and release lock"
+msgstr "保存并交还编辑权"
+
+msgid "Save as…"
+msgstr "另存为…"
+
+msgid "Save before changing protection"
+msgstr "请先保存再更改保护设置"
+
+msgid "Save before playing"
+msgstr "请先保存再播放"
+
+msgid "Save changes?"
+msgstr "保存更改吗？"
+
+msgid "Save complete"
+msgstr "保存完成"
+
+msgid "Save complete · "
+msgstr "保存完成 · "
+
+msgid "Save current work to a file · Ctrl+S"
+msgstr "保存当前工作到文件 · Ctrl+S"
+
+msgid "Save failed "
+msgstr "保存失败 "
+
+msgid "Save failed · "
+msgstr "保存失败 · "
+
+msgid "Save failed · Try again"
+msgstr "保存失败 · 请重试"
+
+msgid "Save first with Ctrl+S"
+msgstr "请先按 Ctrl+S 保存"
+
+msgid "Save interrupted"
+msgstr "保存中断"
+
+msgid "Save interrupted · Ctrl+S to resume"
+msgstr "保存中断 · Ctrl+S 继续"
+
+msgid "Save interrupted · Try again"
+msgstr "保存中断 · 请重试"
+
+msgid "Save interrupted."
+msgstr "保存已中断。"
+
+msgid "Save lock changes with Ctrl+S."
+msgstr "按 Ctrl+S 保存锁定更改。"
+
+msgid "Save manual edits first"
+msgstr "请先保存手动编辑"
+
+msgid "Save on hold · Use Edit → Change target on highlighted comments to reselect cues."
+msgstr "暂缓保存 · 请在高亮批注中选择修改 → 更改对象，重新指定字幕。"
+
+msgid "Save project · Ctrl+S\nSave subtitles, locks, registered comments and recorded answers. Unfinished input stays in drafts."
+msgstr "保存项目 · Ctrl+S\n保存字幕、锁定、已登记批注及已记录回复。未完成的输入保留为草稿。"
+
+msgid "Save registered requests with Ctrl+S before handoff."
+msgstr "登记的请求按 Ctrl+S 保存后才会交接。"
+
+msgid "Save resumed. Check replies, comments and pending input."
+msgstr "已继续保存。请检查回复、批注和剩余输入。"
+
+msgid "Save to original"
+msgstr "保存到原文件"
+
+msgid "Save to the work file"
+msgstr "请保存到工作文件"
+
+msgid "Save work (.subwork or one .srt)"
+msgstr "保存工作 (.subwork 或单个 .srt)"
+
+#, python-brace-format
+msgid "Save {value} · {value2}"
+msgstr "保存 {value} · {value2}"
+
+msgid "Save, then check targets and name."
+msgstr "请保存后检查对象和名称。"
+
+msgid "Saved"
+msgstr "已保存"
+
+msgid "Saved  ·  "
+msgstr "已保存 ·  "
+
+msgid "Saved state changed during the check. Try again."
+msgstr "检查期间保存状态已更改。请重试。"
+
+msgid "Saved version and project review criteria checked."
+msgstr "已检查保存版本及项目审核标准。"
+
+msgid "Saved version changed"
+msgstr "保存版本已更改"
+
+msgid "Saved version changed. Reopen to check."
+msgstr "保存版本已更改，请重新打开检查。"
+
+#, python-brace-format
+msgid "Saved version · {revision} · Cue changes {count}"
+msgstr "保存版本 · {revision} · 字幕更改 {count} 条"
+
+msgid "Saved work · Tags do not affect approval"
+msgstr "已保存工作 · 标签不影响审核批准"
+
+msgid "Saved · "
+msgstr "已保存 · "
+
+msgid "Saved · Ctrl+W closes the episode and releases the lock"
+msgstr "已保存 · 按 Ctrl+W 关闭本集并交还编辑权"
+
+msgid "Saved · More changes pending"
+msgstr "已保存 · 仍有更改"
+
+msgid "Saved · Still editing"
+msgstr "已保存 · 编辑中"
+
+msgid "Saving"
+msgstr "正在保存"
+
+msgid "Saving draft"
+msgstr "正在保存草稿"
+
+msgid "Screen "
+msgstr "画面 "
+
+msgid "Screen evidence ID or observed/description"
+msgstr "画面依据 ID 或 observed/观察内容"
+
+msgid "Screen styles (comma-separated)"
+msgstr "画面样式（逗号分隔）"
+
+msgid "Screen track ID"
+msgstr "画面轨道 ID"
+
+msgid "Screen track IDs (comma-separated)"
+msgstr "画面轨道 ID（逗号分隔）"
+
+msgid "Scroll the timeline to keep the playhead visible."
+msgstr "自动滚动时间轴，使播放线保持可见。"
+
+msgid "Scroll to the current cue during playback, keeping selection and input."
+msgstr "播放时滚动至当前字幕，保留选择和输入。"
+
+msgid "Search current track"
+msgstr "搜索当前轨道"
+
+msgid "Seek step · ← →"
+msgstr "跳转步长 · ← →"
+
+msgid "Select"
+msgstr "选择"
+
+msgid "Select ASS"
+msgstr "选择 ASS"
+
+msgid "Select ASS from the same edition"
+msgstr "选择同一版本的 ASS"
+
+msgid "Select SRT"
+msgstr "选择 SRT"
+
+msgid "Select a base track different from the result track"
+msgstr "请选择不同于结果轨道的基准轨道"
+
+msgid "Select a body or screen track"
+msgstr "请选择正文或画面轨道"
+
+msgid "Select a changed item"
+msgstr "请选择更改项"
+
+msgid "Select a cue at the current time"
+msgstr "请选择当前时间的字幕"
+
+msgid "Select a cue first."
+msgstr "请先选择字幕。"
+
+msgid "Select a cue in the list first."
+msgstr "请先在列表选择字幕。"
+
+msgid "Select a local file"
+msgstr "请选择本地文件"
+
+msgid "Select a property and a comparison cue."
+msgstr "请选择属性和比较字幕。"
+
+msgid "Select an insertion point"
+msgstr "请选择插入位置"
+
+msgid "Select at least two"
+msgstr "请至少选择两项"
+
+msgid "Select changed ranges between two saved versions"
+msgstr "需要两个保存版本间的更改区间"
+
+msgid "Select combined SRT"
+msgstr "选择合并版 SRT"
+
+#, python-brace-format
+msgid "Select cue {number}"
+msgstr "选择字幕 {number}"
+
+#, python-brace-format
+msgid "Select cue {n}"
+msgstr "选择字幕 {n}"
+
+msgid "Select dialogue"
+msgstr "选择台词"
+
+msgid "Select dialogue within the screen interval"
+msgstr "请选择画面显示区间内的台词"
+
+msgid "Select episode · "
+msgstr "选择集数 · "
+
+msgid "Select exactly one cue."
+msgstr "请只选择一条字幕。"
+
+msgid "Select one cue"
+msgstr "请选择一条字幕"
+
+msgid "Select one cue to edit"
+msgstr "请选择一条要编辑的字幕"
+
+msgid "Select one or more cues in the list"
+msgstr "请在列表中选择至少一条字幕"
+
+msgid "Select only one cue."
+msgstr "请只选一条字幕。"
+
+msgid "Select project.toml"
+msgstr "选择 project.toml"
+
+msgid "Select reference video"
+msgstr "选择基准视频"
+
+msgid "Select target for another review"
+msgstr "选择复审对象"
+
+msgid "Select the rain/main/demo practice project."
+msgstr "请选择练习项目 rain/main/demo。"
+
+msgid "Select track SRT"
+msgstr "选择轨道 SRT"
+
+msgid "Select video"
+msgstr "选择视频"
+
+msgid "Selected changes saved."
+msgstr "已保存所选更改。"
+
+msgid "Selected cue layout and SRT text…"
+msgstr "所选字幕的布局和 SRT 并列显示…"
+
+msgid "Selected cues"
+msgstr "所选字幕"
+
+msgid "Selected range"
+msgstr "选中区间"
+
+#, python-brace-format
+msgid "Selected {count} · Both lines must start with “- ”."
+msgstr "已选 {count} 条 · 两行都须以“- ”开头。"
+
+msgid "Selecting"
+msgstr "选择中"
+
+msgid "Selection changed"
+msgstr "选择已更改"
+
+msgid "Selection is empty"
+msgstr "选择范围为空"
+
+#, python-brace-format
+msgid "Selection {name} · {value} · Drag to adjust"
+msgstr "所选区间 {name} · {value} · 拖动调整"
+
+#, python-brace-format
+msgid "Selection · {detail} characters per line (limit {value})"
+msgstr "所选字幕 · 每行 {detail} 字（标准 {value} 字）"
+
+#, python-brace-format
+msgid "Selection · {detail} cps (limit {value} cps)"
+msgstr "所选字幕 · {detail} 字/秒（标准 {value} 字/秒）"
+
+msgid "Separate"
+msgstr "单独"
+
+msgid "Set allow_cross_language=true to import another language."
+msgstr "导入其他语言请设置 allow_cross_language=true。"
+
+msgid "Set language, timeline and playback padding defaults."
+msgstr "设置语言、时间轴和播放留白的默认值。"
+
+msgid "Set range"
+msgstr "设置区间"
+
+msgid "Shadow"
+msgstr "阴影"
+
+msgid "Shared format name"
+msgstr "共享格式名称"
+
+#, python-brace-format
+msgid "Shared style · Used by {count} cues"
+msgstr "共享样式 · 应用于 {count} 条字幕"
+
+msgid "Shift"
+msgstr "平移时间"
+
+msgid "Shift (seconds) · Negative for earlier, positive for later"
+msgstr "偏移秒数 · 负数提前，正数延后"
+
+msgid "Shift selected cues equally, preserving their durations."
+msgstr "将选中字幕平移相同时长，保留显示时长。"
+
+msgid "Short duration"
+msgstr "显示过短"
+
+msgid "Short text · Blank for full text"
+msgstr "缩写 · 留空显示全文"
+
+msgid "Show 12 s"
+msgstr "显示 12 秒"
+
+msgid "Show 2 s"
+msgstr "显示 2 秒"
+
+msgid "Show 24 s"
+msgstr "显示 24 秒"
+
+msgid "Show 4 s"
+msgstr "显示 4 秒"
+
+msgid "Show 60 s"
+msgstr "显示 60 秒"
+
+msgid "Show 8 s"
+msgstr "显示 8 秒"
+
+msgid "Show all"
+msgstr "显示全部"
+
+msgid "Show as a new notice again."
+msgstr "重新显示为新通知。"
+
+msgid "Show candidates first"
+msgstr "请先显示候选"
+
+msgid "Show keyboard shortcuts · F1"
+msgstr "显示快捷键 · F1"
+
+msgid "Show on timeline"
+msgstr "在时间轴显示"
+
+msgid "Show one cue from first start to last end. You can edit the merged text."
+msgstr "从最早开始到最后结束显示为一条，可编辑合并后的正文。"
+
+msgid "Show playback and editing shortcuts. · F1"
+msgstr "显示播放和字幕编辑快捷键。· F1"
+
+msgid "Show previous comment and decision"
+msgstr "查看此前意见和判定"
+
+msgid "Show separately"
+msgstr "单独显示"
+
+msgid "Show with dialogue"
+msgstr "与台词并列"
+
+#, python-brace-format
+msgid "Showing {count}"
+msgstr "显示 {count} 条"
+
+msgid "Simplified Chinese"
+msgstr "简体中文"
+
+#, python-brace-format
+msgid "Size for line {i} · Blank for style default"
+msgstr "第 {i} 行字号 · 留空使用样式默认值"
+
+msgid "Snap"
+msgstr "吸附"
+
+msgid "Snap to playhead and nearby cue edges.\nHold Alt while dragging to disable temporarily."
+msgstr "吸附到播放线及附近字幕边界。\n拖动时按住 Alt 临时禁用。"
+
+msgid "Snap to playhead or adjacent cues. Hold Alt to bypass."
+msgstr "吸附到播放线或相邻字幕。按住 Alt 临时禁用"
+
+msgid "Some changes may have been saved. "
+msgstr "可能只保存了部分更改。 "
+
+msgid "Some changes may have been saved. Resume saving or keep the draft. Later edits are kept separately."
+msgstr "可能只保存了部分更改。请继续保存或保留草稿。后续输入会单独保留。"
+
+#, python-brace-format
+msgid "Some cues are shorter than {kind} {value}."
+msgstr "部分字幕的显示时长短于 {kind} {value}。"
+
+#, python-brace-format
+msgid "Some cues exceed {speed_cps} characters per second."
+msgstr "部分字幕超过每秒 {speed_cps} 字。"
+
+msgid "Sort regardless of save state. Track and project comments appear last."
+msgstr "排序不受保存状态影响。轨道和项目批注排在最后。"
+
+msgid "Source language"
+msgstr "源语言"
+
+msgid "Source link"
+msgstr "原文关联"
+
+msgid "Source links"
+msgstr "关联原文"
+
+#, python-brace-format
+msgid "Source links · Added {added} · Removed {removed}"
+msgstr "原文关联 · 添加 {added} 条 · 解除 {removed} 条"
+
+msgid "Speaker"
+msgstr "说话人"
+
+msgid "Speaker identification"
+msgstr "说话人判定"
+
+msgid "Speaker · "
+msgstr "说话人 · "
+
+msgid "Specify a new .subwork file"
+msgstr "请指定新的 .subwork 文件"
+
+msgid "Specify at least one line size for shared formats"
+msgstr "共享格式须输入至少一行的字号"
+
+msgid "Specify both screen track and style"
+msgstr "请同时指定画面轨道和样式"
+
+msgid "Specify each track's role"
+msgstr "请指定每条轨道的角色"
+
+msgid "Specify mapping or choose structural changes."
+msgstr "请指定映射或选择结构更改。"
+
+msgid "Specify only a title for standalone files"
+msgstr "独立文件请仅指定标题"
+
+msgid "Specify start and end times"
+msgstr "请指定起止时间"
+
+msgid "Spectrum audio · mono mixes channels, c0 and c1 select the first and second."
+msgstr "频谱音频 · mono 为混合，c0、c1 为第一和第二声道。"
+
+msgid "Spectrum height"
+msgstr "频谱高度"
+
+msgid "Spectrum unavailable · "
+msgstr "频谱不可用 · "
+
+msgid "Speech time"
+msgstr "发声时间"
+
+#, python-brace-format
+msgid "Speech {value} – {value2}\n"
+msgstr "发声 {value} – {value2}\n"
+
+msgid "Speed"
+msgstr "播放速度"
+
+msgid "Split"
+msgstr "拆分"
+
+#, python-brace-format
+msgid "Split at {value} · Before {value2} / After {value3}"
+msgstr "拆分时间 {value} · 前 {value2} / 后 {value3}"
+
+msgid "Split event"
+msgstr "拆分"
+
+msgid "Split into two cues"
+msgstr "拆成两条字幕"
+
+msgid "Split one cue into two.\nIn the preview, set the text break and the second cue's start time."
+msgstr "将一条字幕拆成两条。\n在预览中设置文字分割位置和第二条字幕的开始时间。"
+
+msgid "Standalone"
+msgstr "独立版"
+
+msgid "Standalone copy from selected result"
+msgstr "所选结果提交的独立工作副本"
+
+msgid "Standalone video or audio differs from registered edition"
+msgstr "独立视频或音频与登记版本不符"
+
+msgid "Standalone work in episode"
+msgstr "本集内的独立工作副本"
+
+msgid "Standard workspace required"
+msgstr "需要标准工作区"
+
+msgid "Start"
+msgstr "开始"
+
+msgid "Start (s)"
+msgstr "开始（秒）"
+
+msgid "Start and end are in seconds. Check duration and text below."
+msgstr "起止时间以秒为单位。请检查下方时长和正文。"
+
+msgid "Start before end, within the video."
+msgstr "请在视频范围内设置起止时间，开始须早于结束。"
+
+msgid "Start of selected commit"
+msgstr "所选提交的起始版本"
+
+msgid "Start with blank subtitles. Add video and tracks later. · Ctrl+N"
+msgstr "从空白字幕开始，稍后可添加视频和轨道。· Ctrl+N"
+
+msgid "Start,end (ms) · Blank for default timing"
+msgstr "起止时间 (ms) · 留空使用默认值"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stop checking and keep the current work. You cannot cancel once draft recovery begins."
+msgstr "停止检查，保留当前工作。开始恢复草稿后无法取消。"
+
+msgid "Stop loop"
+msgstr "停止循环"
+
+msgid "Structural changes remove speech timing and require allow_drop_speech=true."
+msgstr "结构更改将移除发声时间，需要 allow_drop_speech=true。"
+
+msgid "Structure"
+msgstr "结构"
+
+msgid "Style alignment"
+msgstr "样式对齐"
+
+msgid "Subtitle edit"
+msgstr "字幕编辑"
+
+msgid "Subtitle fingerprint mismatch"
+msgstr "字幕指纹不符"
+
+msgid "Subtitles are hidden during the first listen"
+msgstr "首次试听时隐藏字幕"
+
+msgid "Suggest wording"
+msgstr "自行建议"
+
+msgid "Supply --media and --role for each track"
+msgstr "请提供 --media 并为每条轨道指定 --role"
+
+msgid "Swap the display times of both lines."
+msgstr "交换两句台词的显示时间。"
+
+msgid "Swap the two cues?"
+msgstr "交换两条字幕吗？"
+
+msgid "Swap with a neighboring cue. Preview affected lines and times first."
+msgstr "与相邻字幕交换，先预览涉及的台词和时间。"
+
+msgid "Switched editing language. Drag again to adjust timing."
+msgstr "已切换编辑语言。再次拖动可调整时间。"
+
+#, python-brace-format
+msgid "Symbolic link in diagnostics · {file}"
+msgstr "诊断数据中有符号链接 · {file}"
+
+msgid "Sync check"
+msgstr "同步检查"
+
+msgid "System default"
+msgstr "跟随系统"
+
+msgid "Tag  "
+msgstr "标签  "
+
+msgid "Tag already exists"
+msgstr "标签已存在"
+
+msgid "Tag result"
+msgstr "为结果添加标签"
+
+msgid "Target"
+msgstr "对象"
+
+msgid "Target changed · Reselect cues and change the comment target"
+msgstr "对象已变更 · 请重新选择字幕并更改批注对象"
+
+msgid "Target changed. Cancel and save again."
+msgstr "对象已变更。请取消后重新保存。"
+
+msgid "Target language"
+msgstr "目标语言"
+
+msgid "Target track missing. Choose again."
+msgstr "目标轨道不存在，请重新指定"
+
+msgid "Text"
+msgstr "正文"
+
+msgid "Text collision"
+msgstr "文字冲突"
+
+msgid "Text differs"
+msgstr "文字差异"
+
+msgid "Text must match to import only line breaks."
+msgstr "仅导入换行时正文必须一致。"
+
+msgid "Text to find"
+msgstr "查找文字"
+
+msgid "Text to insert"
+msgstr "插入文字"
+
+msgid "The diagnostics folder changed"
+msgstr "诊断文件夹已更改"
+
+msgid "The shift goes before zero or past the end of the video."
+msgstr "偏移后字幕将早于零秒或超出视频结尾。"
+
+msgid "The working copy will include another language. Confirm before previewing."
+msgstr "工作副本将包含其他语言的正文。请同意后预览。"
+
+msgid "These changes directly relate to this comment."
+msgstr "这些更改与此意见直接关联。"
+
+msgid "This comment is being saved"
+msgstr "正在保存此批注"
+
+msgid "This item only"
+msgstr "仅此项"
+
+msgid "This notice was written for an earlier base."
+msgstr "此通知基于旧版编写。"
+
+msgid "This request refers to an earlier subtitle version. Check the original range."
+msgstr "此请求针对旧版字幕。请检查原问题的区间。"
+
+msgid "Time"
+msgstr "时间"
+
+msgid "Time interval"
+msgstr "时间区间"
+
+msgid "Time range"
+msgstr "时间范围"
+
+msgid "Timeline pixels per second"
+msgstr "时间轴像素/秒"
+
+msgid "Timing"
+msgstr "时间点"
+
+msgid "Title"
+msgstr "标题"
+
+msgid "Toggle bookmark here"
+msgstr "切换当前位置书签"
+
+msgid "Track ID already registered."
+msgstr "轨道 ID 已登记。"
+
+msgid "Track and project comments"
+msgstr "轨道和项目批注"
+
+msgid "Track registered · "
+msgstr "轨道登记完成 · "
+
+msgid "Track roles in order, e.g. transcript, translation:t0, other"
+msgstr "按轨道顺序指定 transcript、translation:t0、other 等"
+
+#, python-brace-format
+msgid "Track {visibility} · {verb}. Keep history and locks."
+msgstr "轨道 {visibility} · {verb}。保留历史和锁定。"
+
+msgid "Traditional Chinese"
+msgstr "繁体中文"
+
+msgid "Transcript draft"
+msgstr "转录稿"
+
+msgid "Translation draft"
+msgstr "翻译稿"
+
+msgid "Translation review"
+msgstr "翻译审核"
+
+msgid "Try again after saving finishes"
+msgstr "保存完成后重试"
+
+msgid "Two speakers"
+msgstr "双人对话"
+
+msgid "Unapplied text · "
+msgstr "未应用的正文 · "
+
+msgid "Uncertain match"
+msgstr "匹配不确定"
+
+msgid "Undo addition"
+msgstr "撤销添加"
+
+msgid "Undo check"
+msgstr "撤销确认"
+
+msgid "Undo subtitle edit · Ctrl+Z"
+msgstr "撤销字幕编辑 · Ctrl+Z"
+
+msgid "Unfinished comment · "
+msgstr "未完成批注 · "
+
+msgid "Unlink"
+msgstr "解除关联"
+
+msgid "Unlink shared format first"
+msgstr "请先解除共享格式关联"
+
+#, python-brace-format
+msgid "Unlink {n} cues and delete format. Each cue retains its sizes."
+msgstr "解除 {n} 条字幕关联并删除格式。保留每条字幕的字号。"
+
+msgid "Unlock required"
+msgstr "需要解锁"
+
+msgid "Unmatched"
+msgstr "无匹配"
+
+msgid "Unpin"
+msgstr "取消固定"
+
+msgid "Unregistered comments, review drafts and unfinished replies are not shared. Keeping them reserves the episode for recovery until reopened."
+msgstr "未登记的批注、复审草稿和未完成的回复不会交接。保留后本集将等待恢复，直至重新打开。"
+
+msgid "Unsaved"
+msgstr "未保存"
+
+#, python-brace-format
+msgid "Unsupported ASS · {issues}"
+msgstr "不支持的 ASS · {issues}"
+
+msgid "Unsupported filter"
+msgstr "不支持的滤镜"
+
+msgid "Unsupported restore manifest"
+msgstr "不支持的还原清单"
+
+msgid "Unsupported work file"
+msgstr "不支持的工作文件"
+
+msgid "Unused selection"
+msgstr "未使用的选择"
+
+#, python-brace-format
+msgid "Update times for {count} comment and save?\n"
+msgid_plural "Update times for {count} comments and save?\n"
+msgstr[0] "更新 {count} 条批注的时间并保存吗？\n"
+
+msgid "Use .subwork for video, notes or multiple tracks"
+msgstr "视频、备注或多轨道请保存为 .subwork"
+
+msgid "Use a path relative to the episode"
+msgstr "请使用相对于本集的路径"
+
+msgid "Use a standalone work file."
+msgstr "请使用独立工作文件。"
+
+msgid "Use a unique ID with letters, numbers, hyphens and underscores."
+msgstr "请用英文字母、数字、连字符和下划线组成唯一 ID。"
+
+msgid "Use backup JSON export for standalone notes"
+msgstr "独立备注请使用备用 JSON 导出"
+
+msgid "Use lowercase Latin letters, digits and hyphens in IDs"
+msgstr "ID 请使用小写英文字母、数字和连字符"
+
+msgid "Use one line without tags for inline SRT annotations"
+msgstr "SRT 行内注释请使用无标签的单行文字"
+
+#, python-brace-format
+msgid "Use playhead as {caption} time"
+msgstr "将当前播放位置设为{caption}时间"
+
+msgid "Use project save"
+msgstr "请使用项目保存"
+
+msgid "Use the playhead as the end of the comment range."
+msgstr "将播放位置设为批注区间终点。"
+
+msgid "Use the playhead as the start of the comment range."
+msgstr "将播放位置设为批注区间起点。"
+
+msgid "Use the selection as the comment target."
+msgstr "以所选范围作为批注对象。"
+
+msgid "Use the selection as the start and end of a new cue."
+msgstr "将所选区间作为新字幕的起止时间。"
+
+msgid "Use this order?"
+msgstr "改为此顺序吗？"
+
+msgid "Use time format 00:02.320"
+msgstr "请输入 00:02.320 格式的时间"
+
+msgid "Use unique format names of 1–64 characters"
+msgstr "请使用 1–64 个字符的唯一格式名称"
+
+msgid "User edits"
+msgstr "用户编辑"
+
+msgid "User edits and review"
+msgstr "用户编辑与审核"
+
+msgid "User review"
+msgstr "用户审核"
+
+msgid "Using saved version · Remaining data kept as a copy."
+msgstr "已使用保存版本 · 其余数据保留为副本。"
+
+#, python-brace-format
+msgid "Verifying history · {current}/{total}"
+msgstr "正在核实历史 · {current}/{total}"
+
+msgid "Version  "
+msgstr "保存版本  "
+
+msgid "Version changed during save. Keep the draft and reopen."
+msgstr "保存中版本已变更。请保留草稿并重新打开。"
+
+msgid "Version changed externally."
+msgstr "版本已在外部更改。"
+
+msgid "Version changed. Inspect the interrupted save."
+msgstr "版本已更改。请检查中断的保存。"
+
+msgid "Version changed. Reopen it."
+msgstr "版本已变更，请重新打开。"
+
+msgid "Version or review changed during lock check. Retry."
+msgstr "检查编辑权时版本或审核数据已更改，请重试"
+
+msgid "Version or reviews changed while reading. Refresh."
+msgstr "读取时版本或审核数据有更改，请刷新"
+
+msgid "Vertical margin"
+msgstr "垂直边距"
+
+msgid "Video missing or fingerprint mismatch. Relink from File."
+msgstr "视频缺失或指纹不符，请从文件菜单重新关联"
+
+#, python-brace-format
+msgid "Video or audio fingerprint mismatch · {file}"
+msgstr "视频或音频指纹不匹配 · {file}"
+
+msgid "Video order"
+msgstr "时间顺序"
+
+msgid "Video subtitles"
+msgstr "视频字幕"
+
+msgid "Video with notes can only be relinked to the same edition"
+msgstr "带备注的视频只能重新关联同一版本"
+
+msgid "View changes"
+msgstr "查看更改"
+
+msgid "View comments and results."
+msgstr "查看批注与处理结果。"
+
+msgid "View comments for a project or language as a whole."
+msgstr "查看针对整个项目或语言的批注。"
+
+msgid "View copy"
+msgstr "查看副本"
+
+msgid "View copy · Copy what you need"
+msgstr "查看副本 · 请复制所需内容"
+
+msgid "View shortcuts and timeline controls."
+msgstr "查看快捷键与时间轴操作。"
+
+msgid "View the next spectrum range without seeking."
+msgstr "查看后一段频谱，保持播放位置。"
+
+msgid "View the preceding spectrum range without seeking."
+msgstr "查看前一段频谱，保持播放位置。"
+
+msgid "Wait for saving to finish before adding, deleting, splitting or merging cues"
+msgstr "保存完成后可添加、删除、拆分或合并字幕"
+
+msgid "Wait for saving to finish before using Save as"
+msgstr "请等保存完成后再另存为"
+
+msgid "Waiting for another task"
+msgstr "正在等待其他任务"
+
+msgid "When should the cues appear?"
+msgstr "何时显示字幕？"
+
+msgid "Where should the cue split?"
+msgstr "从哪里拆分？"
+
+msgid "Withdrawn"
+msgstr "已撤回"
+
+msgid "Withdrawn · "
+msgstr "已撤回 · "
+
+msgid "Work already open"
+msgstr "工作已打开"
+
+msgid "Work file changed"
+msgstr "工作文件已更改"
+
+msgid "Work file commit"
+msgstr "工作文件提交"
+
+msgid "Work file fingerprint mismatch"
+msgstr "工作文件指纹不符"
+
+msgid "Work file for another video"
+msgstr "其他视频的工作文件"
+
+msgid "Work fingerprint mismatch"
+msgstr "工作指纹不符"
+
+msgid "Work name"
+msgstr "工作名称"
+
+msgid "Work.subwork"
+msgstr "工作.subwork"
+
+msgid "Working copy   "
+msgstr "工作副本   "
+
+msgid "Working copy changed"
+msgstr "工作副本已更改"
+
+msgid "Working copy changed externally. Reopen it."
+msgstr "工作副本已在外部更改，请重新打开。"
+
+#, python-brace-format
+msgid "Working copy {name} · Cues {count} · Warnings {count3}"
+msgstr "工作副本 {name} · {count} 条 · 警告 {count3} 条"
+
+msgid "Write only what you heard in the notes."
+msgstr "在补充意见中仅填写听清的部分。"
+
+msgid "You can manually edit the selected text."
+msgstr "可手动校正所选项的正文。"
+
+msgid "You can undo after applying"
+msgstr "应用后可撤销"
+
+msgid "ZIP verification failed"
+msgstr "ZIP 验证失败"
+
+msgid "Zoom 1–4000, loop padding 0–60000 ms"
+msgstr "缩放 1–4000，循环留白 0–60000 毫秒"
+
+msgid "Zoom in for finer timing."
+msgstr "放大时间轴以细看边界。"
+
+msgid "Zoom out to show twice the duration."
+msgstr "缩小时间轴以显示两倍时长。"
+
+msgid "[Previous decision]"
+msgstr "[上次判定记录]"
+
+#, python-brace-format
+msgid "rain/main · Notices {notices} · Answers {answers} · Unanswered {pending} · Comments {comments} · Manual patches {patches}"
+msgstr "rain/main · 通知 {notices} 条 · 回答 {answers} 条 · 未回答 {pending} 条 · 评论 {comments} 条 · 手动更改 {patches} 组"
+
+msgid "s"
+msgstr "秒"
+
+#, python-brace-format
+msgid "{action} and save"
+msgstr "{action}并保存"
+
+#, python-brace-format
+msgid "{k} · Registered {revision_id}"
+msgstr "{k} 登记版 {revision_id}"
+
+#, python-brace-format
+msgid "{k} · {v}"
+msgstr "{k} {v} 条"
+
+#, python-brace-format
+msgid "{lang} · Cue {number} · {value} cps"
+msgstr "{lang} 已选第 {number} 条 · {value} 字/秒"
+
+#, python-brace-format
+msgid "{lang} · Selected {count}"
+msgstr "{lang} 已选 {count} 条"
+
+#, python-brace-format
+msgid "{name} {value} → {value3} {delta} ms · Duration {value5} s"
+msgstr "{name} {value} → {value3} {delta} 毫秒 · 显示 {value5} 秒"
+
+#, python-brace-format
+msgid "{name} · All {count} tracks ({langs})"
+msgstr "{name} · 全部 {count} 条轨道 ({langs})"
+
+#, python-brace-format
+msgid "{observation} · {start}–{end} ms · {speed} chars/s"
+msgstr "{observation} · {start}–{end} ms · {speed} 字/秒"
+
+#, python-brace-format
+msgid "{reason}\nBase {revision}\nResponse {response_id}"
+msgstr "{reason}\n基准版 {revision}\n回复 {response_id}"
+
+#, python-brace-format
+msgid "{time} earlier"
+msgstr "提前{time}"
+
+#, python-brace-format
+msgid "{time} later"
+msgstr "延后{time}"
+
+#, python-brace-format
+msgid "{title} · All {value} cues"
+msgstr "{title} · 全部 {value} 条字幕"
+
+#, python-brace-format
+msgid "{title} · Approvals {count}"
+msgstr "{title} 已批准 {count} 项"
+
+#, python-brace-format
+msgid "{title} · Cues {count}"
+msgstr "{title} · 字幕 {count} 条"
+
+#, python-brace-format
+msgid "{title} · Episodes {count} · Standalone files {count3} · {value}"
+msgstr "{title} · 登记版 {count} 集 · 独立版 {count3} 个 · {value}"
+
+#, python-brace-format
+msgid "{track_id} · {language} role"
+msgstr "{track_id} · {language} 的角色"
+
+#, python-brace-format
+msgid "{track} · {cue_id} · Version {value}\n{reason} · Evidence {evidence}"
+msgstr "{track} · {cue_id} · 版本 {value}\n{reason} · 依据 {evidence}"
+
+#, python-brace-format
+msgid "{value} / {count} · Ranges {count3}"
+msgstr "{value} / {count} 项 · {count3} 段"
+
+#, python-brace-format
+msgid "{value} and {value2} · {value3}"
+msgstr "第 {value} 和第 {value2} 条 · {value3}"
+
+#, python-brace-format
+msgid "{value} cps · "
+msgstr "{value} 字/秒 · "
+
+#, python-brace-format
+msgid "{value} s"
+msgstr "{value} 秒"
+
+#, python-brace-format
+msgid "{value} {value2}\n{value3} → {value4} · Saves {count} · Responses {count6} · Track details {count7}"
+msgstr "{value} {value2}\n{value3} → {value4} 保存 {count} 次 · 回复 {count6} 条 · 轨道信息 {count7} 项"
+
+#, python-brace-format
+msgid "{value} · Base {value2} · Reason  "
+msgstr "{value} · 基准 {value2} · 提案原因  "
+
+#, python-brace-format
+msgid "{value} · {count} · Total warnings {count3}"
+msgstr "{value} {count} 个 · 共 {count3} 条警告"
+
+#, python-brace-format
+msgid "{value} · {language} ({track_id}) / Base · {value4}\nCues {count} · New pending items {count6} · No automatic alignment\nReason · {reason}\nRegistration saves a new project version."
+msgstr "{value} · {language} ({track_id}) / 基准 · {value4}\n字幕 {count} 条 · 新增待处理 {count6} 项 · 无自动匹配\n原因 · {reason}\n登记后将保存新项目版本。"
+
+#, python-brace-format
+msgid "{value} – {value2} s · 0–8 kHz"
+msgstr "{value} – {value2} 秒 · 0–8 kHz"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s"
+msgstr "{value} – {value2} · {value3} 秒"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s · {title}"
+msgstr "{value} – {value2} · {value3} 秒 · {title}"
+
+msgid "· 1 track, 1 cue, 2 lines · ASS 48/36 · SRT text matches"
+msgstr "· 1 条轨道，1 条字幕，2 行 · ASS 48/36 · SRT 原文一致"
+
+msgid "· 2 linked notes · 4 ASS cues · 2 SRT dialogue cues"
+msgstr "· 已关联 2 条注释 · ASS 字幕 4 条 · SRT 对白 2 条"
+
+#, python-brace-format
+msgid "“{value}” shortens from {value2} to {value3}."
+msgstr "“{value}”的显示时长将从 {value2} 缩短到 {value3}。"
+
+msgid "← List"
+msgstr "← 列表"
+
+msgid "← Previous"
+msgstr "← 上一项"
+
+msgid "← → Seek by step · Shift 0.1 s · Ctrl 5 s\n, . Step one frame · Space / F7 Play or pause\nF6 Previous 2 s · F8 Play once · F9 Loop or stop\n\n↑ ↓ Previous / next cue · C Comment\nCtrl+Enter Apply text / add comment\nUse F6–F9 when editing text.\nShortcuts pause during IME composition.\n\nTime ↑ ↓ 10 ms · Shift 100 ms · Ctrl 1 ms · Alt 1 frame\nDrag to select · Space+drag to pan · Esc to clear\nF5 Check saved version · Ctrl+W Close · Ctrl+S Save\nCtrl+E Export subtitles · Ctrl+Z / Y Undo / redo"
+msgstr "← → 按步长跳转 · Shift 0.1 秒 · Ctrl 5 秒\n, . 逐帧移动 · 空格 / F7 播放或暂停\nF6 前两秒 · F8 播放一次 · F9 循环或停止\n\n↑ ↓ 上一条 / 下一条字幕 · C 批注\nCtrl+Enter 应用正文 / 添加批注\n编辑正文时请使用 F6–F9。\n输入法组字期间禁用快捷键。\n\n时间 ↑ ↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 帧\n拖动选择 · 空格+拖动平移 · Esc 清除\nF5 检查保存版本 · Ctrl+W 关闭 · Ctrl+S 保存\nCtrl+E 导出字幕 · Ctrl+Z / Y 撤销 / 重做"
+
+msgid "↑ Swap with previous"
+msgstr "↑ 与上一条交换"
+
+msgid "↓ Swap with next"
+msgstr "↓ 与下一条交换"
+
+msgid "↳ Go to playhead"
+msgstr "↳ 转到播放位置"
+
+msgid "− Auto"
+msgstr "− 自动"
+
+msgid "▶ At decision time"
+msgstr "▶ 判定时的时间"
+
+msgid "▶ Play range"
+msgstr "▶ 试听区间"
+
+msgid "✓ Follow playback"
+msgstr "✓ 跟随播放"
+
+msgid "＋ Cue"
+msgstr "＋ 字幕"
+
+msgid "＋ New cue"
+msgstr "＋ 新字幕"
+
+msgid "＋ New cue or Ctrl+Enter to add"
+msgstr "＋ 新字幕或 Ctrl+Enter 添加"

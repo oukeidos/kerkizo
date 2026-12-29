@@ -1,0 +1,407 @@
+{
+  "schema": "subwork.patch.v1",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "audio_index": 0,
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44"
+  },
+  "patch_id": "edit1",
+  "base": {
+    "revision_id": "rev1",
+    "snapshot_sha256": "8df559528be4b361c99039bee68643cb9b964236fb88cad1413b46264d51ad93"
+  },
+  "next_revision_id": "rev2",
+  "issues": [
+    {
+      "issue_id": "i1",
+      "evidence": [
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "a1"
+        },
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "a2"
+        }
+      ],
+      "decision": "change",
+      "reason": "Merge the phrases from the same speaker and correct the color."
+    },
+    {
+      "issue_id": "i2",
+      "evidence": [
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "n1"
+        }
+      ],
+      "decision": "change",
+      "reason": "Verify the line and add it to both languages."
+    },
+    {
+      "issue_id": "i3",
+      "evidence": [
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "n2"
+        }
+      ],
+      "decision": "change",
+      "reason": "Separate the successive lines."
+    },
+    {
+      "issue_id": "i4",
+      "evidence": [
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "n3"
+        }
+      ],
+      "decision": "keep",
+      "reason": "Keep the tone"
+    },
+    {
+      "issue_id": "i5",
+      "evidence": [
+        {
+          "kind": "review",
+          "response_id": "reply1",
+          "response_sha256": "e67db9c1e0ef89e452844b51b218e05b999d5cd2f5b38e94cc75f57ad9aa4bf0",
+          "entry_id": "a3"
+        }
+      ],
+      "decision": "defer",
+      "reason": "Replay the last syllable"
+    },
+    {
+      "issue_id": "i6",
+      "evidence": [
+        {
+          "kind": "agent",
+          "locator": "First review"
+        }
+      ],
+      "decision": "change",
+      "reason": "Remove the duplicate and adjust the start time."
+    }
+  ],
+  "operations": [
+    {
+      "op_id": "o1",
+      "issue_ids": [
+        "i1"
+      ],
+      "track_id": "ja",
+      "op": "merge",
+      "before": [
+        {
+          "cue_id": "j1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 1600
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "青い"
+            }
+          ]
+        },
+        {
+          "cue_id": "j2",
+          "display": {
+            "start_ms": 1610,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "箱だ。"
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "cue_id": "j5",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "青い箱だ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "op_id": "o2",
+      "issue_ids": [
+        "i1"
+      ],
+      "track_id": "ko",
+      "op": "update",
+      "before": [
+        {
+          "cue_id": "k1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "검은 상자야."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "cue_id": "k1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "파란 상자야."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "op_id": "o3",
+      "issue_ids": [
+        "i2"
+      ],
+      "track_id": "ja",
+      "op": "insert",
+      "before": [],
+      "after": [
+        {
+          "cue_id": "j6",
+          "display": {
+            "start_ms": 5100,
+            "end_ms": 5800
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "あっ！"
+            }
+          ]
+        }
+      ],
+      "left_id": "j3",
+      "right_id": "j4"
+    },
+    {
+      "op_id": "o4",
+      "issue_ids": [
+        "i2"
+      ],
+      "track_id": "ko",
+      "op": "insert",
+      "before": [],
+      "after": [
+        {
+          "cue_id": "k5",
+          "display": {
+            "start_ms": 5100,
+            "end_ms": 5800
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "앗!"
+            }
+          ]
+        }
+      ],
+      "left_id": "k3",
+      "right_id": "k4"
+    },
+    {
+      "op_id": "o5",
+      "issue_ids": [
+        "i3"
+      ],
+      "track_id": "ko",
+      "op": "split",
+      "before": [
+        {
+          "cue_id": "k2",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 4400
+          },
+          "layout": "dialogue",
+          "lines": [
+            {
+              "text": "기다려."
+            },
+            {
+              "text": "왜?"
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "cue_id": "k6",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 3600
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "기다려."
+            }
+          ]
+        },
+        {
+          "cue_id": "k7",
+          "display": {
+            "start_ms": 3600,
+            "end_ms": 4400
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "왜?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "op_id": "o6",
+      "issue_ids": [
+        "i6"
+      ],
+      "track_id": "ko",
+      "op": "delete",
+      "before": [
+        {
+          "cue_id": "k3",
+          "display": {
+            "start_ms": 4700,
+            "end_ms": 4850
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "중복"
+            }
+          ]
+        }
+      ],
+      "after": []
+    },
+    {
+      "op_id": "o7",
+      "issue_ids": [
+        "i6"
+      ],
+      "track_id": "ko",
+      "op": "update",
+      "before": [
+        {
+          "cue_id": "k4",
+          "display": {
+            "start_ms": 6300,
+            "end_ms": 7100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "거기."
+            }
+          ]
+        }
+      ],
+      "after": [
+        {
+          "cue_id": "k4",
+          "display": {
+            "start_ms": 6390,
+            "end_ms": 7100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "거기."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "link_changes": {
+    "remove": [
+      {
+        "source_ids": [
+          "j1",
+          "j2"
+        ],
+        "target_ids": [
+          "k1"
+        ]
+      },
+      {
+        "source_ids": [
+          "j3"
+        ],
+        "target_ids": [
+          "k2"
+        ]
+      }
+    ],
+    "add": [
+      {
+        "source_ids": [
+          "j5"
+        ],
+        "target_ids": [
+          "k1"
+        ]
+      },
+      {
+        "source_ids": [
+          "j3"
+        ],
+        "target_ids": [
+          "k6",
+          "k7"
+        ]
+      },
+      {
+        "source_ids": [
+          "j6"
+        ],
+        "target_ids": [
+          "k5"
+        ]
+      }
+    ]
+  }
+}

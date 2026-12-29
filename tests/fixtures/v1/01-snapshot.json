@@ -1,0 +1,181 @@
+{
+  "schema": "subwork.snapshot.v1",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "audio_index": 0,
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44"
+  },
+  "revision_id": "rev1",
+  "duration_ms": 8100,
+  "tracks": [
+    {
+      "track_id": "ja",
+      "language": "ja",
+      "role": "transcript",
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "cues": [
+        {
+          "cue_id": "j1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 1600
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "青い"
+            }
+          ]
+        },
+        {
+          "cue_id": "j2",
+          "display": {
+            "start_ms": 1610,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "箱だ。"
+            }
+          ]
+        },
+        {
+          "cue_id": "j3",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 4400
+          },
+          "layout": "dialogue",
+          "lines": [
+            {
+              "text": "待って。"
+            },
+            {
+              "text": "何？"
+            }
+          ]
+        },
+        {
+          "cue_id": "j4",
+          "display": {
+            "start_ms": 6300,
+            "end_ms": 7100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "そこ。"
+            }
+          ],
+          "speech": {
+            "start_ms": 6390,
+            "end_ms": 6900
+          }
+        }
+      ],
+      "srt_sha256": "1b173eca8a274c48b21381269c6a27e7d1b35c92b4da708a19b36659f8df8350"
+    },
+    {
+      "track_id": "ko",
+      "language": "ko",
+      "role": "translation",
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "cues": [
+        {
+          "cue_id": "k1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "검은 상자야."
+            }
+          ]
+        },
+        {
+          "cue_id": "k2",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 4400
+          },
+          "layout": "dialogue",
+          "lines": [
+            {
+              "text": "기다려."
+            },
+            {
+              "text": "왜?"
+            }
+          ]
+        },
+        {
+          "cue_id": "k3",
+          "display": {
+            "start_ms": 4700,
+            "end_ms": 4850
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "중복"
+            }
+          ]
+        },
+        {
+          "cue_id": "k4",
+          "display": {
+            "start_ms": 6300,
+            "end_ms": 7100
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "거기."
+            }
+          ]
+        }
+      ],
+      "srt_sha256": "9092a48ebc25a072c78d2e5b554a810e6f1fdf0e1203c55f28cf9318305f0a72"
+    }
+  ],
+  "links": [
+    {
+      "source_ids": [
+        "j1",
+        "j2"
+      ],
+      "target_ids": [
+        "k1"
+      ]
+    },
+    {
+      "source_ids": [
+        "j3"
+      ],
+      "target_ids": [
+        "k2"
+      ]
+    },
+    {
+      "source_ids": [
+        "j4"
+      ],
+      "target_ids": [
+        "k4"
+      ]
+    }
+  ]
+}

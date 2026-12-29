@@ -1,0 +1,252 @@
+{
+  "schema": "subwork.snapshot.v3",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "duration_ms": 10000,
+  "revision_id": "r30",
+  "tracks": [
+    {
+      "track_id": "ja",
+      "role": "transcript",
+      "language": "ja",
+      "cues": [
+        {
+          "cue_id": "jf1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "柿、桃"
+            }
+          ]
+        },
+        {
+          "cue_id": "jf2",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 3500
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "買って"
+            }
+          ]
+        },
+        {
+          "cue_id": "ja3",
+          "display": {
+            "start_ms": 3650,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "帰るよ。"
+            }
+          ]
+        },
+        {
+          "cue_id": "j9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "またね。"
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "srt_sha256": "1064e6a90b0833c6c30cc1d1e934e4b4431a11bb7ed9cf7a3bce21003bb1c182"
+    },
+    {
+      "track_id": "ko",
+      "role": "translation",
+      "language": "ko",
+      "cues": [
+        {
+          "cue_id": "kf1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 2900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "감, 복숭아"
+            }
+          ]
+        },
+        {
+          "cue_id": "kf2",
+          "display": {
+            "start_ms": 3000,
+            "end_ms": 3500
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "사서"
+            }
+          ]
+        },
+        {
+          "cue_id": "ko3",
+          "display": {
+            "start_ms": 3600,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "갈게."
+            }
+          ]
+        },
+        {
+          "cue_id": "k9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "또 봐."
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "source_track_id": "ja",
+      "srt_sha256": "a9d3ecd440c9367602880680e59ea06eabce405e8fede4174ebe2f21382ebb13"
+    }
+  ],
+  "links": [
+    {
+      "source_ids": [
+        "j9"
+      ],
+      "target_ids": [
+        "k9"
+      ]
+    },
+    {
+      "source_ids": [
+        "ja3"
+      ],
+      "target_ids": [
+        "ko3"
+      ]
+    },
+    {
+      "source_ids": [
+        "jf1"
+      ],
+      "target_ids": [
+        "kf1"
+      ]
+    },
+    {
+      "source_ids": [
+        "jf2"
+      ],
+      "target_ids": [
+        "kf2"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "track_id": "ko",
+      "cue_id": "ja3",
+      "flags": [
+        "coverage_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jf1",
+      "flags": [
+        "coverage_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jf2",
+      "flags": [
+        "coverage_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "jx",
+      "flags": [
+        "coverage_changed",
+        "retired"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kf1",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kf2",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "ko3",
+      "flags": [
+        "mapping_changed",
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kx",
+      "flags": [
+        "mapping_changed",
+        "retired",
+        "review_required",
+        "source_changed",
+        "unmapped"
+      ]
+    }
+  ],
+  "deferred": []
+}

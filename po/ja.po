@@ -1,0 +1,4490 @@
+msgid ""
+msgstr "Project-Id-Version: Kerkizo\nLanguage: ja\nPO-Revision-Date: 2026-12-29 00:00+0000\nLast-Translator: Kerkizo\nLanguage-Team: ja\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+#, python-brace-format
+msgid "\nMappings {count}\n"
+msgstr "\n対応 {count}件\n"
+
+msgid "   Below minimum duration"
+msgstr "   最短時間未満"
+
+#, python-brace-format
+msgid "   Cues {value} · Responses {value2}"
+msgstr "   字幕 {value}件 回答 {value2}件"
+
+msgid "   Short"
+msgstr "   短い"
+
+msgid "   Too fast"
+msgstr "   速度超過"
+
+msgid "   · Linked cues"
+msgstr "   · 関連字幕"
+
+msgid "  No current linked cues"
+msgstr "  現在の関連字幕なし"
+
+msgid "  · Registered"
+msgstr "  · 登録版"
+
+#, python-brace-format
+msgid " and {value} more"
+msgstr " ほか{value}件"
+
+msgid " back · ←"
+msgstr " 戻る · ←"
+
+msgid " comparison · No automatic changes"
+msgstr " 対照 · 自動適用なし"
+
+msgid " forward · →"
+msgstr " 進む · →"
+
+msgid " locked"
+msgstr " ロック"
+
+msgid " time · 00:02.320"
+msgstr " 時刻 · 00:02.320"
+
+#, python-brace-format
+msgid " · Comments {notes}"
+msgstr " · コメント {notes}件"
+
+#, python-brace-format
+msgid " · New results {unseen}"
+msgstr " · 新着結果 {unseen}"
+
+msgid " · New subtitle version"
+msgstr " · 字幕の新版"
+
+msgid " · Notes changed"
+msgstr " · メモ変更"
+
+msgid " · Output settings changed"
+msgstr " · 出力設定変更"
+
+msgid " · Record again after editing."
+msgstr " · 変更後に再記録してください。"
+
+msgid " · Shortened "
+msgstr " · 短縮 "
+
+msgid " · Unfinished input kept in drafts"
+msgstr " · 入力中の内容は下書きに保持"
+
+#, python-brace-format
+msgid " · Unsaved {count}"
+msgstr " · 未保存 {count}件"
+
+msgid "--episode requires --project"
+msgstr "--episode には --project が必要です"
+
+msgid "0.1 s"
+msgstr "0.1秒"
+
+msgid "0.5 s"
+msgstr "0.5秒"
+
+msgid "0–8 kHz · Drag edges or move cues"
+msgstr "0–8 kHz · ドラッグで境界・位置調整"
+
+msgid "1 frame"
+msgstr "1フレーム"
+
+msgid "1 s"
+msgstr "1秒"
+
+msgid "10 s"
+msgstr "10秒"
+
+msgid "2 s"
+msgstr "2秒"
+
+msgid "5 s"
+msgstr "5秒"
+
+msgid "A command is required"
+msgstr "実行するコマンドが必要です"
+
+msgid "ASS 5+1 · SRT 5 · 1 introduction · Original fingerprint matches"
+msgstr "ASS 5+1 · SRT 5 · 紹介 1 回 · 元ファイルの指紋が一致"
+
+msgid "ASS bounds check failed · "
+msgstr "ASS領域検査失敗 · "
+
+msgid "ASS exceeds the 4 MiB limit"
+msgstr "ASSが上限4 MiBを超えています"
+
+msgid "ASS font size  "
+msgstr "ASS文字サイズ  "
+
+msgid "ASS layout and style"
+msgstr "ASS配置とスタイル"
+
+msgid "ASS only"
+msgstr "ASSのみ"
+
+msgid "ASS position · "
+msgstr "ASS位置 · "
+
+msgid "ASS positioning · Show collisions"
+msgstr "ASS位置調整 · 衝突表示"
+
+msgid "ASS sizes and line count differ · "
+msgstr "ASS行別サイズと行数の不一致 · "
+
+msgid "ASS · Compare source"
+msgstr "ASS · 原文対照"
+
+msgid "Accept"
+msgstr "採用"
+
+msgid "Accept remaining"
+msgstr "残りを採用"
+
+msgid "Accept structure"
+msgstr "構造を採用"
+
+msgid "Accepting another language requires consent."
+msgstr "他言語の採用には同意が必要です。"
+
+msgid "Action"
+msgstr "操作"
+
+msgid "Active"
+msgstr "進行中"
+
+msgid "Active comments"
+msgstr "進行中のコメント"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Add and manage tracks"
+msgstr "トラック追加・管理"
+
+msgid "Add another track to compare first."
+msgstr "先に比較用の別トラックを追加してください。"
+
+msgid "Add cue"
+msgstr "字幕を追加"
+
+msgid "Add empty track"
+msgstr "空トラックを追加"
+
+msgid "Add or cancel the unfinished comment first"
+msgstr "入力中のコメントを追加または取り消してください"
+
+msgid "Add the new cue or undo"
+msgstr "新しい字幕を追加するか取り消してください"
+
+msgid "Add track"
+msgstr "トラック追加"
+
+#, python-brace-format
+msgid "Add {step} ms to the shift."
+msgstr "移動量に{step}msを加えます。"
+
+msgid "Add, duplicate or archive tracks…"
+msgstr "トラックを追加・複製・保管…"
+
+msgid "Additional comment"
+msgstr "追加意見"
+
+msgid "Adjust playback padding and spectrum height."
+msgstr "再生前後の余白とスペクトルの高さを調整します。"
+
+msgid "Adjust touching cue edges together.\nMoving one end moves the next start too."
+msgstr "接する字幕の境界を一緒に調整します。\n終了を動かすと次の開始も移動します。"
+
+msgid "Adjust touching edges of adjacent cues together"
+msgstr "隣接字幕の接する境界も調整"
+
+#, python-brace-format
+msgid "Adjust {name} · Current {value}\nDrag to adjust · Shift for new range · Alt disables snapping"
+msgstr "{name}時刻調整 · 現在{value}\nドラッグで調整 · Shift 新規範囲 · Alt 吸着解除"
+
+msgid "Adopt copy"
+msgstr "コピーを採用"
+
+msgid "Adopt review copy"
+msgstr "確認用コピーを採用"
+
+msgid "Adopt selected properties from the comparison"
+msgstr "比較画面で選択した属性を採用"
+
+msgid "Advanced · Export registered drafts (JSON)…"
+msgstr "詳細 · 登録済み下書きを書き出す (JSON)…"
+
+msgid "After"
+msgstr "変更後"
+
+msgid "After a manual edit, apply and save it, then check with --edited."
+msgstr "手動で編集した場合は変更を適用して保存し、--edited で確認してください。"
+
+msgid "After adding"
+msgstr "追加後"
+
+msgid "After change"
+msgstr "変更後"
+
+msgid "After editing"
+msgstr "編集後"
+
+msgid "After merge"
+msgstr "結合後"
+
+msgid "After merging"
+msgstr "結合後"
+
+msgid "After saving"
+msgstr "保存後"
+
+msgid "After shifting"
+msgstr "移動後"
+
+msgid "After split"
+msgstr "分割後"
+
+msgid "After splitting"
+msgstr "分割後"
+
+msgid "Afterwards"
+msgstr "後"
+
+msgid "Agent"
+msgstr "エージェント"
+
+msgid "Agent decision ·   "
+msgstr "エージェント判定 ·   "
+
+#, python-brace-format
+msgid "Agent saves {count} · Latest {value}"
+msgstr "エージェント保存 {count}回 · 最新 {value}"
+
+msgid "Agent ·  "
+msgstr "エージェント ·  "
+
+#, python-brace-format
+msgid "Agent · Pending {pending}"
+msgstr "エージェント · 待ち{pending}"
+
+msgid "Alignment 1–9 · Blank for style"
+msgstr "配置 1–9 · 空欄でスタイル準拠"
+
+msgid "All changes"
+msgstr "全変更"
+
+#, python-brace-format
+msgid "All changes saved together · {count}"
+msgstr "同時保存の全変更 {count}"
+
+msgid "All choices take effect only with Apply and save in the confirmation window."
+msgstr "すべての選択は変更確認画面で「適用して保存」を押すと反映されます。"
+
+msgid "All records"
+msgstr "全履歴"
+
+msgid "All subtitle changes in that save."
+msgstr "この保存版の全字幕変更です。"
+
+msgid "All targets"
+msgstr "全対象"
+
+msgid "All tracks"
+msgstr "全トラック"
+
+msgid "Allow changes to a manually edited cue?"
+msgstr "手動で編集した字幕の変更を許可しますか？"
+
+msgid "Allow speech time removal or choose Display only."
+msgstr "発話時刻の削除に同意するか「表示のみ」を選択してください。"
+
+#, python-brace-format
+msgid "Allow text from another language · {b} → {a} (not needed for timing only)"
+msgstr "別言語の本文を取り込むことに同意 · {b} → {a}（時刻のみの場合は不要）"
+
+msgid "Already applied"
+msgstr "反映済み"
+
+msgid "An ASS replay record is required"
+msgstr "ASS の復元記録が必要です"
+
+msgid "Annotation position or cue timing changed"
+msgstr "注釈位置または台詞時刻変更"
+
+msgid "Another editor holds the lock. Save and close the episode or run finish."
+msgstr "別の作業者が編集中です。保存して閉じるか finish で返却してください。"
+
+msgid "Another item has a draft. Register or cancel it in Follow-up draft."
+msgstr "他の項目に入力中の意見があります。再確認の下書きから登録または取消してください。"
+
+msgid "Another operation is running. Try again shortly."
+msgstr "他の処理中です。しばらくして再試行してください"
+
+msgid "Another response arrived. Check the review first."
+msgstr "別の回答が届きました。先に内容を確認してください。"
+
+msgid "Answer only the first question and save the project."
+msgstr "最初の質問にだけ回答し、プロジェクトを保存してください。"
+
+msgid "Answered"
+msgstr "回答済み"
+
+#, python-brace-format
+msgid "Applied at · {tid} · Count {count} · {value}"
+msgstr "反映位置 · {tid} · {count}件 · {value}"
+
+msgid "Applied · "
+msgstr "反映 · "
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Apply and save"
+msgstr "適用して保存"
+
+msgid "Apply edits"
+msgstr "修正を適用"
+
+msgid "Apply or undo pending changes first."
+msgstr "先に編集中の変更を適用または取り消してください。"
+
+msgid "Apply or undo text and timing edits"
+msgstr "本文・時刻の変更を適用または取り消してください"
+
+msgid "Apply or undo the cue changes first."
+msgstr "先に字幕変更を適用または取り消してください。"
+
+msgid "Apply or undo the cue in progress."
+msgstr "入力中の字幕を適用または取り消してください。"
+
+msgid "Apply or undo the text draft"
+msgstr "本文の下書きを適用または取り消してください"
+
+msgid "Apply or undo the text draft first"
+msgstr "先に本文の下書きを適用または取り消してください"
+
+msgid "Apply settings"
+msgstr "設定を適用"
+
+msgid "Apply text and choose an empty folder"
+msgstr "本文を適用し空のフォルダーを選択してください"
+
+msgid "Apply text or save, then retry"
+msgstr "本文を適用または保存して再試行してください"
+
+msgid "Apply the changes shown."
+msgstr "表示中の変更を適用します。"
+
+msgid "Apply the text and specify a language in standalone mode"
+msgstr "単独作業で本文を適用し言語を指定してください"
+
+msgid "Apply the text draft"
+msgstr "本文の下書きの適用が必要"
+
+msgid "Apply the text in standalone mode first"
+msgstr "先に単独作業で本文を適用してください"
+
+msgid "Apply this preview. Undo with Ctrl+Z."
+msgstr "プレビューを適用します。Ctrl+Z で取り消せます。"
+
+msgid "Apply verified mapping"
+msgstr "確認した対応を適用"
+
+msgid "Archive"
+msgstr "保管"
+
+msgid "Archive folder"
+msgstr "保管庫"
+
+msgid "Archive on this computer. Pending decisions are kept."
+msgstr "この端末の保管庫に移動します。未決の判定は維持します。"
+
+msgid "Archived track"
+msgstr "保管トラック"
+
+msgid "Archived · "
+msgstr "保管 · "
+
+msgid "Archiving keeps review history and locks."
+msgstr "保管してもレビュー履歴とロックは保持されます。"
+
+msgid "At screen edge, outside screen or invisible"
+msgstr "画面端・範囲外・非表示"
+
+msgid "Attach a video first"
+msgstr "先に動画を指定してください"
+
+msgid "Attach the reference video from the File menu first"
+msgstr "先にファイルメニューで基準動画を指定してください"
+
+msgid "Attach video"
+msgstr "動画を関連付ける"
+
+msgid "Audio index (from 0)"
+msgstr "音声番号 (0から)"
+
+#, python-brace-format
+msgid "Audio {index}"
+msgstr "音声 {index}"
+
+msgid "Auto-format selected two-line dialogue"
+msgstr "選択した2行のダッシュを自動書式に変換"
+
+msgid "Auto-locked"
+msgstr "自動固定"
+
+msgid "Automatic base starts at opening this episode or the last manual commit."
+msgstr "自動基準では今回開いた時点か最後の手動コミットからまとめます。"
+
+msgid "Awaiting review"
+msgstr "確認待ち"
+
+msgid "Back"
+msgstr "戻る"
+
+msgid "Back to list"
+msgstr "一覧へ"
+
+msgid "Base"
+msgstr "基準"
+
+msgid "Base changed"
+msgstr "基準変更"
+
+msgid "Base changed · Previous draft kept "
+msgstr "基準変更 · 旧下書きを保持 "
+
+msgid "Base changed. Compare the draft."
+msgstr "基準変更。下書きを照合してください"
+
+msgid "Base changed. Draft kept. Open the latest version to check the copy."
+msgstr "基準変更。下書きは保持されました。最新版でコピーを確認してください。"
+
+msgid "Base mismatch"
+msgstr "基準不一致"
+
+msgid "Base transcript"
+msgstr "基準の文字起こし"
+
+msgid "Base version "
+msgstr "基準 "
+
+msgid "Base version changed"
+msgstr "基準版変更"
+
+#, python-brace-format
+msgid "Batch {count} / {count2} recorded · Ctrl+S saves recorded replies only."
+msgstr "依頼 {count} / {count2}件記録 · Ctrl+S は記録済み回答だけを保存します。"
+
+msgid "Before"
+msgstr "前"
+
+msgid "Before change"
+msgstr "変更前"
+
+msgid "Before correction"
+msgstr "訂正前"
+
+msgid "Before correction · "
+msgstr "訂正前 · "
+
+msgid "Before merge"
+msgstr "結合前"
+
+msgid "Before split"
+msgstr "分割前"
+
+msgid "Blank lines can only be saved in drafts"
+msgstr "空行は下書きにのみ保存できます"
+
+msgid "Blind listening"
+msgstr "目隠し試聴"
+
+msgid "Blind listening active. Reveal candidates before adjusting cues."
+msgstr "目隠し試聴中です。候補表示後に字幕を調整できます。"
+
+msgid "Blind listening · Listen to the original audio first"
+msgstr "目隠し試聴 · 先に原音を聞いてください"
+
+msgid "Blind listening · Reveal candidates to edit or compare."
+msgstr "目隠し試聴中 · 候補表示後に編集・比較できます。"
+
+msgid "Body track ID"
+msgstr "本文トラックID"
+
+#, python-brace-format
+msgid "Body {body} · Screen {screen} · SRT matches {merged}"
+msgstr "本文 {body} · 画面 {screen} · SRT一致 {merged}"
+
+msgid "Bold (-1 or 0)"
+msgstr "太字 (-1 / 0)"
+
+#, python-brace-format
+msgid "Bookmarks · {count}"
+msgstr "ブックマーク {count}件"
+
+msgid "Both"
+msgstr "共通"
+
+msgid "Both languages"
+msgstr "両言語"
+
+msgid "Busy. Keep the draft and save again."
+msgstr "処理中です。下書きを保持し再度保存してください"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Cancel input"
+msgstr "入力取消"
+
+msgid "Cancel target changes and restore the previous target."
+msgstr "対象変更を取り消し以前の対象に戻します。"
+
+msgid "Cancel the comment in progress. · Esc"
+msgstr "入力中のコメントを取り消します。· Esc"
+
+msgid "Cancel without applying changes."
+msgstr "変更を適用せずに取り消します。"
+
+msgid "Canceled draft input for this item only."
+msgstr "この項目の仮入力だけ取り消しました。"
+
+msgid "Canceling check…"
+msgstr "検査を中止中…"
+
+msgid "Candidate"
+msgstr "候補"
+
+#, python-brace-format
+msgid "Candidate {value}"
+msgstr "候補 {value}"
+
+msgid "Cannot combine --unit with standalone input"
+msgstr "--unit と単独入力は併用できません"
+
+msgid "Cannot combine a path with input options"
+msgstr "パスと入力オプションは併用できません"
+
+msgid "Cannot combine project and standalone input"
+msgstr "プロジェクトと単独入力は併用できません"
+
+msgid "Cannot determine frame rate."
+msgstr "フレームレートを取得できません。"
+
+msgid "Cannot isolate changes for this target. Check all changes."
+msgstr "対象の変更を特定できません。全変更を確認してください。"
+
+msgid "Cannot load ASS bounds checker · "
+msgstr "ASS領域検査ツールを読み込めません · "
+
+msgid "Cannot read copy · "
+msgstr "コピーを読み込めません · "
+
+msgid "Cannot read notices · "
+msgstr "お知らせを読み込めません · "
+
+msgid "Cannot read the unit. Check the path printed at the start of the exercise."
+msgstr "エピソードを読み込めません。練習開始時に表示されたパスを確認してください。"
+
+msgid "Cannot save to a symbolic link"
+msgstr "シンボリックリンクには保存できません"
+
+msgid "Cannot verify unfinished input from the older version."
+msgstr "旧版の未完了入力を確認できません。"
+
+msgid "Change"
+msgstr "変更"
+
+msgid "Change target"
+msgstr "対象変更"
+
+msgid "Change the comment target or register the comment first."
+msgstr "入力中のコメントの対象を変えるか先に登録してください。"
+
+msgid "Changed"
+msgstr "変更反映"
+
+msgid "Changed during project commit"
+msgstr "作品コミット中に変更"
+
+msgid "Changes by save"
+msgstr "保存ごとの変更"
+
+#, python-brace-format
+msgid "Changes {count} · Ranges {count2}"
+msgstr "変更 {count}件 · {count2}区間"
+
+msgid "Changing"
+msgstr "変更中"
+
+msgid "Check"
+msgstr "検査"
+
+msgid "Check again"
+msgstr "再検査"
+
+msgid "Check and next"
+msgstr "確認して次へ"
+
+msgid "Check audio index"
+msgstr "音声番号を確認してください"
+
+msgid "Check changes to line formats or inline text"
+msgstr "行別書式と挿入文の変更を確認してください"
+
+msgid "Check comment time"
+msgstr "コメント時刻を確認してください"
+
+msgid "Check commit revert scope"
+msgstr "コミットの取消範囲を確認"
+
+msgid "Check comparison base order"
+msgstr "比較基準の順序を確認してください"
+
+msgid "Check comparison order"
+msgstr "比較順序確認"
+
+msgid "Check complete"
+msgstr "確認完了"
+
+msgid "Check complete · Finishing up"
+msgstr "検査完了 · 終了処理中"
+
+msgid "Check conversion choice "
+msgstr "変換選択を確認 "
+
+#, python-brace-format
+msgid "Check conversion mapping · {field} · {options}"
+msgstr "変換対応確認 · {field} · {options}"
+
+msgid "Check conversion tracks"
+msgstr "変換トラック確認"
+
+msgid "Check current edits and comments and press Ctrl+S. Unfinished notes are kept."
+msgstr "現在の編集と登録済みコメントを確認し Ctrl+S で保存してください。入力中のメモは保持されます。"
+
+msgid "Check differences for each line"
+msgstr "各行の違いを確認してください"
+
+msgid "Check display and reading speed. Convert two-line dashes only if output stays identical."
+msgstr "表示と読み速度を確認します。出力が同じ場合のみ2行のダッシュを変換します。"
+
+msgid "Check editable ASS range"
+msgstr "ASS編集範囲を確認"
+
+msgid "Check format links and individual sizes"
+msgstr "書式リンクと個別サイズを確認してください"
+
+msgid "Check how deletion affects selected cues and links before deleting."
+msgstr "選択字幕とリンクへの影響を確認してから削除します。"
+
+msgid "Check inline SRT annotation target and evidence"
+msgstr "SRT挿入注釈の対象と根拠を確認してください"
+
+msgid "Check later order changes"
+msgstr "後の順序変更を確認"
+
+msgid "Check line format"
+msgstr "行別書式を確認してください"
+
+msgid "Check line format changes"
+msgstr "行別書式変更を確認してください"
+
+msgid "Check line format name"
+msgstr "行別書式名を確認してください"
+
+msgid "Check lock target"
+msgstr "ロック対象を確認してください"
+
+msgid "Check mapping"
+msgstr "対応確認"
+
+msgid "Check new files from the interrupted older save. Inspect history before recovery."
+msgstr "旧版の中断した保存による新規ファイルを確認し、履歴を確認後に復元を選んでください。"
+
+msgid "Check or Ctrl+click at least two cues."
+msgstr "チェックか Ctrl+クリックで字幕を2件以上選択してください。"
+
+msgid "Check or change line, language and range"
+msgstr "台詞・言語・範囲の確認と変更"
+
+msgid "Check order and timing after the swap."
+msgstr "交換後の台詞の順序と時刻を確認します。"
+
+msgid "Check output removal with reverse on the last edit"
+msgstr "出力設定の削除は直前の編集の reverse で確認してください"
+
+msgid "Check output settings again"
+msgstr "出力設定を再確認してください"
+
+msgid "Check playback state"
+msgstr "再生状態を確認してください"
+
+msgid "Check project and episode"
+msgstr "作品・エピソード確認"
+
+msgid "Check range"
+msgstr "区間を確認"
+
+msgid "Check restore target or property"
+msgstr "復元対象または属性を確認"
+
+msgid "Check result"
+msgstr "結果を確認"
+
+msgid "Check save status and blind listening, then retry."
+msgstr "保存状態と目隠し試聴を確認し再試行してください。"
+
+msgid "Check saved version and review base"
+msgstr "保存版とレビュー基準を確認"
+
+msgid "Check screen track"
+msgstr "画面トラック確認"
+
+msgid "Check settings or two-track copy"
+msgstr "既存設定または2トラックのコピーを確認"
+
+msgid "Check speaker layout first."
+msgstr "先に話者の配置を確認してください。"
+
+msgid "Check standalone file"
+msgstr "単独ファイル確認"
+
+msgid "Check start < end ≤ video length"
+msgstr "開始 < 終了 ≤ 動画の長さを確認してください"
+
+msgid "Check targets"
+msgstr "対象確認"
+
+#, python-brace-format
+msgid "Check targets of {notes} linked comments. Their contents are kept."
+msgstr "関連コメント{notes}件の対象を確認してください。内容は保持されます。"
+
+msgid "Check template links"
+msgstr "テンプレートのリンクを確認してください"
+
+msgid "Check text cursor and split time"
+msgstr "本文のカーソルと分割時刻を確認してください"
+
+msgid "Check that only the second cue on the en track was edited as instructed."
+msgstr "en トラックの 2 番目の字幕だけを指示どおりに編集したか確認してください。"
+
+msgid "Check the comparison track ID"
+msgstr "比較トラックIDを確認してください"
+
+msgid "Check the dialogue or range referenced by this comment."
+msgstr "コメント対象の台詞や時間範囲を確認します。"
+
+msgid "Check the interrupted save first."
+msgstr "中断した保存を先に確認してください。"
+
+msgid "Check the list before committing. Current episode versions are kept."
+msgstr "一覧を確認してコミットしてください。各回の現在版を維持します。"
+
+msgid "Check the new format name"
+msgstr "新しい書式名を確認してください"
+
+msgid "Check the path printed at the start of the exercise."
+msgstr "練習開始時に表示されたパスを確認してください。"
+
+msgid "Check the review request again."
+msgstr "レビュー依頼を再確認してください。"
+
+msgid "Check the selection and compare again. To revert, select a commit as the result."
+msgstr "条件を確認して再比較してください。元に戻すには結果でコミットを選択します。"
+
+msgid "Check the text"
+msgstr "本文を確認してください"
+
+msgid "Check the working copy"
+msgstr "作業版を確認してください"
+
+msgid "Check this result and move to the next unchecked comment. Find it again in All records."
+msgstr "確認して次の未確認コメントへ移動します。全履歴で再表示できます。"
+
+msgid "Check time · Example 00:02.320"
+msgstr "時刻を確認 · 例 00:02.320"
+
+msgid "Check timing"
+msgstr "時刻を確認"
+
+msgid "Check track restoration in the CLI first"
+msgstr "トラック構成の復元は先にCLIで確認してください"
+
+msgid "Check work name"
+msgstr "作業名を確認してください"
+
+msgid "Check your selection"
+msgstr "選択を確認してください"
+
+msgid "Checked decisions"
+msgstr "確認済みの処理結果"
+
+msgid "Checked · "
+msgstr "確認済み · "
+
+msgid "Checked · View again in All records."
+msgstr "確認済み · 全履歴で再表示できます。"
+
+msgid "Checking current version and cues"
+msgstr "現在版と字幕を確認中"
+
+msgid "Checking files"
+msgstr "ファイルを確認中"
+
+#, python-brace-format
+msgid "Checking fingerprint · {percent}%"
+msgstr "指紋確認中 · {percent}%"
+
+msgid "Checking for version and review changes"
+msgstr "版とレビューの変更を確認中"
+
+#, python-brace-format
+msgid "Checking history · Checked {count}"
+msgstr "履歴検査中 · {count}件確認"
+
+msgid "Checking input files"
+msgstr "入力ファイルを確認中"
+
+msgid "Checking media duration and audio tracks"
+msgstr "動画の長さと音声を確認中"
+
+msgid "Checking project and input"
+msgstr "作品と入力を確認中"
+
+msgid "Checking received proposals."
+msgstr "受信した提案を確認中です。"
+
+msgid "Checking recent work…"
+msgstr "最近の作業を確認中…"
+
+msgid "Checking requests and replies"
+msgstr "依頼と回答を確認中"
+
+#, python-brace-format
+msgid "Checking reviews · Checked {count}"
+msgstr "レビュー検査中 · {count}件確認"
+
+msgid "Checking versions and fingerprints…"
+msgstr "版と指紋を確認中…"
+
+msgid "Chinese"
+msgstr "中国語"
+
+msgid "Choose SRT and ASS output settings in File first"
+msgstr "先にファイルからSRT・ASS出力設定を選んでください"
+
+msgid "Choose a .subwork file inside this episode"
+msgstr "選択したエピソード内の .subwork を指定してください"
+
+msgid "Choose a candidate"
+msgstr "候補を選択してください"
+
+msgid "Choose a candidate and select Find differences."
+msgstr "候補を選び「差分を検索」を押してください。"
+
+msgid "Choose a comment target"
+msgstr "コメント対象を選択してください"
+
+msgid "Choose a comparison track and select Find differences."
+msgstr "比較トラックを選び「差分を検索」を押してください。"
+
+msgid "Choose a cue"
+msgstr "字幕を選択してください"
+
+msgid "Choose a file outside the episode. Use exports for renders inside it."
+msgstr "エピソード外のファイルを選択してください。内部の合成出力は exports を使用します。"
+
+msgid "Choose a language track"
+msgstr "言語トラックを選択してください"
+
+msgid "Choose a new .subwork path"
+msgstr "新しい .subwork パスを指定してください"
+
+msgid "Choose a new path for standalone v2"
+msgstr "単独v2は新しいパスを指定してください"
+
+msgid "Choose a project.toml file"
+msgstr "project.toml を選択してください"
+
+msgid "Choose a reference video to register a new project."
+msgstr "基準動画を選び新しい作品を登録します。"
+
+msgid "Choose a split with text on both sides."
+msgstr "両側に文字が残る位置を選択してください。"
+
+msgid "Choose an SRT or ASS file"
+msgstr "SRT または ASS ファイルを選択してください"
+
+msgid "Choose an answer or put it on hold"
+msgstr "回答を選ぶか保留してください"
+
+msgid "Choose an empty folder"
+msgstr "空のフォルダーを選択"
+
+#, python-brace-format
+msgid "Choose an interface language · {options}"
+msgstr "表示言語を選択してください · {options}"
+
+msgid "Choose dialogue contained in the on-screen interval."
+msgstr "画面表示区間に収まる台詞を選択してください。"
+
+msgid "Choose display to retain speech timing. Removal requires allow_drop_speech=true."
+msgstr "発話時刻を保つには display のみ選択。削除には allow_drop_speech=true が必要です。"
+
+msgid "Choose from the revealed candidates."
+msgstr "表示した候補から選びます。"
+
+msgid "Choose if no candidate fits."
+msgstr "適切な候補がない場合に選択します。"
+
+msgid "Choose insertion point"
+msgstr "挿入位置を選択"
+
+msgid "Choose language"
+msgstr "言語選択"
+
+msgid "Choose plain cues with both lines starting with “- ”."
+msgstr "両行が「- 」で始まる通常字幕だけ選択してください。"
+
+msgid "Choose the duration shown in the spectrum."
+msgstr "スペクトルの表示時間を選択します。"
+
+msgid "Choose the project's project.toml, then an episode."
+msgstr "作品の project.toml を選び、エピソードを選択します。"
+
+msgid "Choose the version manually after structural changes"
+msgstr "構造変更後は復元版を手動で選択してください"
+
+msgid "Choose two tracks to compare"
+msgstr "比較する2トラックを選択してください"
+
+msgid "Choose workspace.toml"
+msgstr "workspace.toml を選択してください"
+
+msgid "Choose workspace.toml for registration"
+msgstr "登録先の workspace.toml を選択"
+
+msgid "Circular reference"
+msgstr "循環参照"
+
+msgid "Clear only this item's draft selection and notes and return to its last record."
+msgstr "この項目の仮選択とメモだけを消し、直前の記録に戻します。"
+
+msgid "Clear range · Esc"
+msgstr "区間解除 · Esc"
+
+msgid "Clear scope · Show all rounds"
+msgstr "範囲解除 · 全ラウンド表示"
+
+msgid "Click list or timeline · Ctrl to add, Shift for range"
+msgstr "一覧・時間軸でクリック選択、Ctrl 追加、Shift 範囲選択"
+
+msgid "Click or drag to seek."
+msgstr "クリックまたはドラッグで再生位置を移動します。"
+
+msgid "Click or use arrow keys to split the text. Adjust the time with the slider."
+msgstr "クリックか矢印キーで分割位置を選び、スライダーで時刻を調整してください。"
+
+msgid "Click to seek · Drag to select · Shift for new range · Middle button or Space to pan · Wheel to zoom"
+msgstr "クリック移動 · ドラッグ選択 · Shift 新規範囲 · 中ボタンまたはSpaceで移動 · ホイール拡大"
+
+msgid "Click to switch editing language, then drag to adjust."
+msgstr "クリックで編集言語を切り替えてからドラッグで調整します。"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "Close after saving finishes"
+msgstr "保存完了後に閉じてください"
+
+msgid "Close draft"
+msgstr "下書きを閉じる"
+
+msgid "Close episode and release lock"
+msgstr "エピソードを閉じて編集権を返却"
+
+msgid "Close the change preview first"
+msgstr "先に変更プレビューを閉じてください"
+
+msgid "Close this window."
+msgstr "現在のウィンドウを閉じます。"
+
+msgid "Close work"
+msgstr "作業を閉じる"
+
+msgid "Color &HAABBGGRR"
+msgstr "色 &HAABBGGRR"
+
+msgid "Combined"
+msgstr "併記"
+
+msgid "Combined SRT and split text differ · "
+msgstr "統合SRTと分離文の不一致 · "
+
+msgid "Comment and review markers on spectrum and timeline"
+msgstr "スペクトルと時間軸のコメント・確認マーカー"
+
+msgid "Comment target · Selected dialogue, range, position, language or entire project"
+msgstr "コメント対象 · 選択台詞、時間範囲、現在位置、言語、作品全体"
+
+msgid "Comments"
+msgstr "コメント"
+
+msgid "Comments outside filter"
+msgstr "フィルター外のコメント"
+
+#, python-brace-format
+msgid "Comments {count} · "
+msgstr "コメント {count}件 · "
+
+#, python-brace-format
+msgid "Comments · {count}"
+msgstr "コメント {count}"
+
+msgid "Commit"
+msgstr "コミット"
+
+#, python-brace-format
+msgid "Commit failed. Saved work is safe. Close again to skip the commit. {exc}"
+msgstr "コミット失敗。保存版は保持されます。コミットせず閉じるには再度閉じてください。{exc}"
+
+msgid "Commit history and review"
+msgstr "コミット履歴と変更の確認"
+
+msgid "Commit history and review…"
+msgstr "コミット履歴と変更の確認…"
+
+msgid "Commit through current version"
+msgstr "現在版までコミット"
+
+msgid "Compare ASS lines"
+msgstr "ASSの行別差分"
+
+msgid "Compare a conflict copy with current cues, comments and replies."
+msgstr "競合コピーと現在の字幕・コメント・回答を確認します。"
+
+msgid "Compare again"
+msgstr "再比較"
+
+msgid "Compare changes"
+msgstr "変更比較"
+
+msgid "Compare combined SRT and split copy"
+msgstr "統合SRTと分離コピーを照合"
+
+msgid "Compare same track"
+msgstr "同一トラック比較"
+
+msgid "Compare this target first. See other edits from the same save under All changes."
+msgstr "対象の変更前後を確認します。同時保存の他の修正は全変更で確認できます。"
+
+msgid "Compare tracks"
+msgstr "トラック比較"
+
+msgid "Compare tracks…"
+msgstr "トラックを比較…"
+
+#, python-brace-format
+msgid "Comparing edits · {current}/{total}"
+msgstr "編集履歴を比較中 · {current}/{total}"
+
+msgid "Comparing file metadata and fingerprint samples"
+msgstr "ファイル状態と指紋サンプルを照合中"
+
+msgid "Comparing registered version and specification"
+msgstr "登録版と仕様を照合中"
+
+msgid "Comparison candidate"
+msgstr "比較候補"
+
+msgid "Comparison cue"
+msgstr "比較字幕"
+
+msgid "Comparison track ID (linked source first)"
+msgstr "比較トラックID（リンク原文優先）"
+
+msgid "Concurrent source"
+msgstr "同時刻の原文"
+
+msgid "Confirm"
+msgstr "確定"
+
+msgid "Confirm as is"
+msgstr "現状を確認"
+
+msgid "Confirm changes"
+msgstr "変更確認"
+
+msgid "Confirm target"
+msgstr "変更確定"
+
+msgid "Confirm the target change first"
+msgstr "先に対象変更を確定してください"
+
+msgid "Conflict copy "
+msgstr "競合コピー "
+
+msgid "Conflicts with a manual edit. Provide verified evidence and a reason. ask UNIT --conflicts PATCH"
+msgstr "手動編集と競合。確認済みの根拠と理由が必要です。ask UNIT --conflicts PATCH"
+
+msgid "Conflicts with later changes"
+msgstr "後続変更と競合します"
+
+msgid "Consecutive saves by one editor. This may differ from the number of handoffs."
+msgstr "作業者が変わるまでの連続保存です。実際の交代回数とは異なる場合があります。"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Conversion stopped because output changed"
+msgstr "出力が変わるため変換中止"
+
+msgid "Convert to new project…"
+msgstr "新規プロジェクトに変換…"
+
+msgid "Copy comments kept separately"
+msgstr "コピーの意見は別途保持"
+
+msgid "Copy only sizes from a cue with the same line count"
+msgstr "同じ行数の字幕からサイズだけコピー"
+
+msgid "Copy original unchanged…"
+msgstr "原本をそのままコピー…"
+
+msgid "Copy to new file"
+msgstr "新しいファイルにコピー"
+
+msgid "Correct"
+msgstr "校正"
+
+msgid "Correct manually"
+msgstr "手動校正"
+
+msgid "Could not log additional input for recovery"
+msgstr "追加入力の復元記録に失敗"
+
+msgid "Could not refresh video subtitles · "
+msgstr "動画字幕更新失敗 · "
+
+msgid "Could not release lock · "
+msgstr "編集権の返却に失敗 · "
+
+#, python-brace-format
+msgid "Could not save diagnostics. Temporary folder retained · {path}"
+msgstr "診断データを保存できません。保持した一時フォルダー · {path}"
+
+msgid "Could not save position"
+msgstr "位置の保存に失敗"
+
+msgid "Could not save recent work · "
+msgstr "最近の作業の記録に失敗 · "
+
+msgid "Create a cue"
+msgstr "新しい字幕を作成"
+
+msgid "Create a cue at the playhead and review its timing and text."
+msgstr "再生位置に字幕を作り、時刻と本文を確認します。"
+
+msgid "Create a new workspace for subtitle projects."
+msgstr "字幕プロジェクト用のワークスペースを作成します。"
+
+msgid "Criteria changed. Select Compare again."
+msgstr "条件が変わりました。再比較を押してください。"
+
+msgid "Ctrl+Enter Apply · Ctrl+S Save · mm:ss.mmm · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 frame"
+msgstr "Ctrl+Enter 適用 · Ctrl+S 保存 · 分:秒.ミリ秒 · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1フレーム"
+
+msgid "Ctrl+Enter applies the text. Select Review changes to preview."
+msgstr "Ctrl+Enter で本文を適用。「変更を確認」でプレビューします。"
+
+msgid "Ctrl+Enter to register · Esc to cancel"
+msgstr "Ctrl+Enter 登録 · Esc 取消"
+
+msgid "Ctrl+S only saves. Check unfinished input and close with Ctrl+W to release the lock."
+msgstr "Ctrl+S は保存のみです。未登録の入力を確認し Ctrl+W で閉じて編集権を返却してください。"
+
+msgid "Ctrl+click toggles · Shift+click selects range · Drag to move together"
+msgstr "Ctrl+クリックで切替 · Shift+クリックで範囲選択 · ドラッグで一括移動"
+
+msgid "Cue changed · Draft saved · Undo available"
+msgstr "字幕変更 · 下書き保存済み · 取消可能"
+
+msgid "Cue changed · Undo available"
+msgstr "字幕変更 · 取消可能"
+
+msgid "Cue deleted later"
+msgstr "後に削除された字幕"
+
+msgid "Cue lock changed"
+msgstr "字幕のロックを変更"
+
+msgid "Cue outside video"
+msgstr "動画範囲外の字幕"
+
+msgid "Cue playback padding (ms)"
+msgstr "字幕前後の余白 (ms)"
+
+msgid "Cue protection"
+msgstr "字幕の保護"
+
+#, python-brace-format
+msgid "Cue {value} → {i}"
+msgstr "{value}番 → {i}番"
+
+msgid "Cues"
+msgstr "字幕一覧"
+
+msgid "Cues to delete"
+msgstr "削除する字幕"
+
+#, python-brace-format
+msgid "Cues · {count}"
+msgstr "字幕一覧 {count}"
+
+#, python-brace-format
+msgid "Cues · {cues} · Changes in plan · {changes}"
+msgstr "字幕 {cues} 件 · 計画内の変更 {changes} 件"
+
+msgid "Current"
+msgstr "現在"
+
+#, python-brace-format
+msgid "Current candidate {i}"
+msgstr "現在の候補 {i}"
+
+msgid "Current cue"
+msgstr "現在の字幕"
+
+msgid "Current line"
+msgstr "現在の台詞"
+
+msgid "Current location"
+msgstr "現在位置"
+
+msgid "Current order"
+msgstr "現在の順序"
+
+msgid "Current position"
+msgstr "現在位置"
+
+msgid "Current saved version"
+msgstr "現在の保存版"
+
+msgid "Current target · "
+msgstr "現在の対象 · "
+
+msgid "Current work"
+msgstr "現在の作業"
+
+#, python-brace-format
+msgid "Current {current}\nProposed {proposed}"
+msgstr "現在 {current}\n提案 {proposed}"
+
+msgid "Current · "
+msgstr "現在 · "
+
+msgid "Decision"
+msgstr "判定"
+
+msgid "Decision and changes"
+msgstr "判定と変更前後"
+
+msgid "Decision patch · "
+msgstr "判定パッチ · "
+
+msgid "Decision record missing. Reopen the episode."
+msgstr "判定記録がありません。開き直してください。"
+
+msgid "Decision · "
+msgstr "判定 · "
+
+msgid "Default"
+msgstr "既定"
+
+msgid "Default style size"
+msgstr "スタイル既定サイズ"
+
+msgid "Default subtitle language"
+msgstr "既定の字幕言語"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Delete only the cues below in this track. Keep other tracks and video."
+msgstr "このトラックの以下の字幕だけ削除します。他トラックと動画は残ります。"
+
+msgid "Delete shared format"
+msgstr "共有書式を削除"
+
+msgid "Delete this comment?\n"
+msgstr "コメントを削除しますか？\n"
+
+#, python-brace-format
+msgid "Delete {n}"
+msgstr "{n}件を削除"
+
+#, python-brace-format
+msgid "Delete {n} cue?"
+msgid_plural "Delete {n} cues?"
+msgstr[0] "字幕{n}件を削除しますか？"
+
+msgid "Deleted or split"
+msgstr "削除または分割済み"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Detected version or review changes outside the interrupted save."
+msgstr "中断した保存以外の版やレビューの変更を検出しました。"
+
+msgid "Dialogue"
+msgstr "台詞"
+
+msgid "Dialogue format (same display)"
+msgstr "台詞書式（表示同一）"
+
+msgid "Dialogue or screen text changed. Check the dialogue and insertion point."
+msgstr "台詞または画面文字が変わりました。台詞と挿入位置を再確認してください。"
+
+msgid "Dialogue requires two lines"
+msgstr "会話は2行です"
+
+msgid "Diff summary"
+msgstr "差分概要"
+
+msgid "Different edition, links or combined SRT"
+msgstr "別の版・リンク・統合SRT"
+
+msgid "Different editions"
+msgstr "版が異なります"
+
+msgid "Different segmentation. Choose Structure or specify individual mappings."
+msgstr "区切りが異なります。構造を選ぶか対応を個別指定してください。"
+
+msgid "Different speaker"
+msgstr "別の話者"
+
+msgid "Different video"
+msgstr "別の動画"
+
+msgid "Discard additional comments. Closing the window keeps a follow-up draft."
+msgstr "追加意見を破棄します。ウィンドウを閉じると再確認の下書きに残ります。"
+
+msgid "Discard current draft"
+msgstr "現在の下書きを破棄"
+
+msgid "Discard unsaved input"
+msgstr "未保存の入力を破棄"
+
+msgid "Display"
+msgstr "表示"
+
+msgid "Display and speech"
+msgstr "表示・発話"
+
+msgid "Display duration"
+msgstr "表示時間"
+
+msgid "Display name (optional)"
+msgstr "表示名（任意）"
+
+msgid "Display only"
+msgstr "表示のみ"
+
+msgid "Display order also changes. "
+msgstr "表示順も変わります。 "
+
+msgid "Display time"
+msgstr "表示時刻"
+
+msgid "Don't save"
+msgstr "保存しない"
+
+msgid "Done"
+msgstr "処理済み"
+
+msgid "Draft and local recovery record differ."
+msgstr "下書きとローカル復元記録が一致しません。"
+
+msgid "Draft autosaved"
+msgstr "下書き自動保存済み"
+
+msgid "Draft base differs from current saved version."
+msgstr "下書きの基準版が現在の保存版と異なります。"
+
+msgid "Draft changed in another window · Copy "
+msgstr "別ウィンドウで下書き変更 · コピー "
+
+#, python-brace-format
+msgid "Draft reply · {key} · {value}"
+msgstr "入力中の回答 · {key} · {value}"
+
+msgid "Draft restored"
+msgstr "下書き復元"
+
+msgid "Draft save failed"
+msgstr "下書き保存失敗"
+
+msgid "Draft save failed · Project save stopped"
+msgstr "下書き保存失敗 · プロジェクト保存中止"
+
+msgid "Drafting"
+msgstr "入力中"
+
+msgid "Drag horizontally to pan."
+msgstr "左右にドラッグして表示区間を移動します。"
+
+msgid "Drag on the spectrum or mark start and end."
+msgstr "スペクトルをドラッグするか開始・終了を指定してください。"
+
+msgid "Drag selected cue to reposition"
+msgstr "選択字幕をドラッグして配置"
+
+msgid "Drop a video with SRT or ASS subtitles, or a saved work file."
+msgstr "動画とSRT・ASS字幕、または保存した作業ファイルをドロップしてください。"
+
+msgid "Drop one video with SRT or ASS files, or a single work file"
+msgstr "動画1つとSRT・ASS、または作業ファイル1つをドロップしてください"
+
+msgid "Duplicate ID"
+msgstr "ID重複"
+
+msgid "Duplicate SRT annotation · "
+msgstr "SRT注釈の重複 · "
+
+msgid "Duplicate body text"
+msgstr "本文重複"
+
+msgid "Duplicate screen text"
+msgstr "画面文字重複"
+
+msgid "Duplicate track"
+msgstr "トラック複製"
+
+#, python-brace-format
+msgid "Earlier work · {value}"
+msgstr "以前の作業 {value}件"
+
+msgid "Edit"
+msgstr "修正"
+
+msgid "Edit an unsaved comment in the input field."
+msgstr "未保存のコメントを入力欄で編集します。"
+
+msgid "Edit at playhead"
+msgstr "再生位置で編集"
+
+msgid "Edit cue text"
+msgstr "字幕本文の編集"
+
+msgid "Edit shared format"
+msgstr "共有書式を編集"
+
+msgid "Edit text"
+msgstr "本文編集"
+
+msgid "Edit text or display time."
+msgstr "本文または表示時刻を変更してください。"
+
+msgid "Edit the old two-speaker format and save again."
+msgstr "旧会話書式を編集し再保存してください。"
+
+msgid "Edit this text manually. Keep the original line count and speakers."
+msgstr "手動校正用の本文です。元の行数と話者を維持してください。"
+
+msgid "Edited manually"
+msgstr "手動編集済み"
+
+msgid "Editing"
+msgstr "編集中"
+
+msgid "Editing language"
+msgstr "編集中の言語"
+
+msgid "Editing lock changed. Check the latest version and lock."
+msgstr "編集権が変わりました。最新版と編集権を確認してください。"
+
+msgid "Edition ID"
+msgstr "版ID"
+
+msgid "Edition mismatch"
+msgstr "版が一致しません"
+
+msgid "Editor"
+msgstr "編集画面"
+
+msgid "Edits changed. Cancel and reopen."
+msgstr "編集内容が変わりました。キャンセルして開き直してください。"
+
+msgid "Empty Spanish track added. Both original outputs and fingerprints match."
+msgstr "空のスペイン語トラックを追加しました。元の出力と指紋は両方とも一致します。"
+
+msgid "Empty range · Enter text and add"
+msgstr "空白区間 · 本文を入力して追加"
+
+msgid "Empty screen text track required"
+msgstr "空の画面文字トラックが必要"
+
+msgid "Empty work file"
+msgstr "空の作業ファイル"
+
+msgid "End"
+msgstr "終了"
+
+msgid "End (s)"
+msgstr "終了（秒）"
+
+msgid "End must be later than start."
+msgstr "終了時刻は開始時刻より後にしてください。"
+
+msgid "English"
+msgstr "英語"
+
+msgid "English SRT registered, reviewed and finalized"
+msgstr "英語 SRT を登録、確認、確定しました"
+
+msgid "Enlarge video"
+msgstr "動画を拡大"
+
+msgid "Ensure the entire cue fits within the annotation interval"
+msgstr "注釈の表示区間内に台詞全体が収まるか確認してください"
+
+msgid "Enter a comment and check the target.\n"
+msgstr "コメントを入力し対象を確認してください。\n"
+
+msgid "Enter a comment below the video and press Ctrl+Enter."
+msgstr "動画の下にコメントを入力し Ctrl+Enter を押してください。"
+
+msgid "Enter a note"
+msgstr "メモを入力してください"
+
+msgid "Enter a review reason"
+msgstr "審査理由を入力してください"
+
+msgid "Enter a review reason first."
+msgstr "先に審査理由を入力してください。"
+
+msgid "Enter a shift, e.g. −0.300 to move 0.3 seconds earlier"
+msgstr "移動量を入力。例 0.3秒早める場合は −0.300"
+
+msgid "Enter a time within the video · Example 00:02.320"
+msgstr "動画内の時刻を入力 · 例 00:02.320"
+
+msgid "Enter a title and languages"
+msgstr "タイトルと言語を入力してください"
+
+msgid "Enter seconds with up to three decimal places, e.g. 0.300"
+msgstr "秒を小数第3位まで入力してください。例 0.300"
+
+msgid "Enter text without blank lines."
+msgstr "空行なしで本文を入力してください。"
+
+msgid "Enter track ID, language code and reason."
+msgstr "トラックID、言語コード、理由を入力してください。"
+
+msgid "Enter two lines for two speakers."
+msgstr "二人の会話は2行で入力してください。"
+
+msgid "Enter two lines to prefix each with a dash."
+msgstr "2行入力すると各行の先頭に - が付きます。"
+
+msgid "Enter verbatim from dialogue"
+msgstr "台詞どおりに入力"
+
+msgid "Enter what you heard or suggest"
+msgstr "聞き取れた部分か提案を入力してください"
+
+msgid "Enter your suggestion in the notes."
+msgstr "補足に提案内容を記入してください。"
+
+msgid "Entire episode"
+msgstr "エピソード全体"
+
+msgid "Entire language track"
+msgstr "言語トラック全体"
+
+msgid "Entire project"
+msgstr "作品全体"
+
+msgid "Entire track"
+msgstr "トラック全体"
+
+msgid "Episode ID"
+msgstr "エピソードID"
+
+msgid "Episode details"
+msgstr "この回の詳細"
+
+msgid "Episode not found"
+msgstr "該当するエピソードがありません"
+
+msgid "Episode or work file required"
+msgstr "エピソードか作業ファイルが必要"
+
+msgid "Example · Note"
+msgstr "例 · 注釈"
+
+msgid "Exclude the speaker mark from the quote"
+msgstr "話者記号を除いて引用してください"
+
+msgid "Excluded"
+msgstr "除外"
+
+msgid "Existing cue mapping JSON (line → ID)"
+msgstr "既存字幕対応JSON（行番号 → ID）"
+
+msgid "Existing response conflict"
+msgstr "既存回答と競合"
+
+msgid "Export all tracks…"
+msgstr "全トラックを書き出す…"
+
+msgid "Export outside the episode or to its runs or exports folder."
+msgstr "エピソード外または runs・exports に書き出してください。"
+
+msgid "Export review copy"
+msgstr "確認用の作業版を書き出す"
+
+msgid "Export subtitles…"
+msgstr "字幕を書き出す…"
+
+#, python-brace-format
+msgid "Export {format} using output settings…"
+msgstr "出力設定で{format}を書き出す…"
+
+msgid "External change detected. Use Save as."
+msgstr "外部変更を検出。名前を付けて保存してください"
+
+msgid "External change or check failed · Stop saving and check the copy. "
+msgstr "外部変更または確認失敗 · 保存を中止しコピーを確認してください。 "
+
+msgid "External change. Check the latest version."
+msgstr "外部変更。最新版を確認してください。"
+
+msgid "External change. Keep the draft and reopen."
+msgstr "外部変更。下書きを保持して開き直してください。"
+
+msgid "External changes detected. Keep the draft and reopen to check what was saved."
+msgstr "外部で変更されました。下書きを保管し、開き直して保存範囲を確認してください。"
+
+msgid "External changes detected. Keep the draft and reopen."
+msgstr "外部変更を検出。下書きを保管して開き直してください。"
+
+#, python-brace-format
+msgid "Extracted audio fingerprint mismatch · {file}"
+msgstr "抽出した音声の指紋が一致しません · {file}"
+
+msgid "File"
+msgstr "ファイル"
+
+msgid "File changed during media check. Retry."
+msgstr "メディア確認中にファイル変更。再確認してください。"
+
+msgid "File check canceled."
+msgstr "ファイルの確認を中止しました。"
+
+#, python-brace-format
+msgid "File not found · {details}"
+msgstr "ファイルが見つかりません · {details}"
+
+msgid "Filter active work, completed records and archives."
+msgstr "進行中・処理済み・保管庫を区別します。"
+
+msgid "Find comments"
+msgstr "コメント検索"
+
+msgid "Find comments by cue, range, position, track or project."
+msgstr "字幕・区間・位置・トラック・作品別にコメントを検索します。"
+
+msgid "Find cues in the editing language and edit text and timing."
+msgstr "編集言語の字幕を検索し本文と時刻を修正します。"
+
+msgid "Find differences"
+msgstr "差分を検索"
+
+msgid "Find requests and notices"
+msgstr "依頼・お知らせを検索"
+
+msgid "Find requests and notices by status."
+msgstr "依頼とお知らせを状態別に検索します。"
+
+msgid "Find text"
+msgstr "本文検索"
+
+msgid "Finish blind listening before adding cues."
+msgstr "聞き取り終了後に字幕を追加してください。"
+
+msgid "Finish composing text before closing"
+msgstr "文字変換を確定してから閉じてください"
+
+msgid "Finish input and save first."
+msgstr "入力と保存を先に完了してください。"
+
+msgid "Finish input and saving, then try again."
+msgstr "入力・保存完了後に再試行してください。"
+
+msgid "Finish the first listen and reveal subtitles and possible answers."
+msgstr "初回試聴を終え字幕と回答候補を表示します。"
+
+msgid "First listen · Subtitles and candidates are hidden. Listen before revealing them."
+msgstr "初回試聴 · 字幕と候補は非表示です。原音を聞いてから候補を表示してください。"
+
+msgid "Fixed position x,y · Blank for auto"
+msgstr "固定位置 x,y · 空欄で自動"
+
+msgid "Follow cues"
+msgstr "一覧を追従"
+
+msgid "Follow-up draft"
+msgstr "再確認の下書き"
+
+msgid "Follow-up draft · "
+msgstr "再確認の下書き · "
+
+msgid "Follow-up registered · Not yet saved. Press Ctrl+S."
+msgstr "再確認依頼を登録 · 未保存です。Ctrl+S で保存してください。"
+
+#, python-brace-format
+msgid "Follow-up · {text}"
+msgstr "再確認依頼 · {text}"
+
+msgid "Font"
+msgstr "フォント"
+
+msgid "Font size per line"
+msgstr "行別文字サイズ"
+
+#, python-brace-format
+msgid "Font {font} → {actual}"
+msgstr "フォント {font} → {actual}"
+
+msgid "For many-to-many structures specify each parent and mapping in adopt."
+msgstr "多対多の構造は adopt で各親と対応を指定してください。"
+
+msgid "Format"
+msgstr "書式"
+
+msgid "Format and combined text"
+msgstr "書式・併記"
+
+msgid "Format and properties (same display)"
+msgstr "書式・属性（表示同一）"
+
+msgid "Format · "
+msgstr "書式 · "
+
+#, python-brace-format
+msgid "Found {value} matches. Choose where to insert."
+msgstr "{value}か所に一致。挿入位置を選択してください。"
+
+msgid "Full screen"
+msgstr "全画面"
+
+msgid "Further edits affect this location. Review it again."
+msgstr "反映位置に後続変更があります。再確認をお勧めします。"
+
+msgid "Gap"
+msgstr "空白区間"
+
+msgid "Gap (ms)  "
+msgstr "空白区間 (ms)  "
+
+msgid "Get started"
+msgstr "はじめる"
+
+msgid "Go to comparison track"
+msgstr "比較トラックへ移動"
+
+#, python-brace-format
+msgid "Handoff base · {checkpoint} ({value})"
+msgstr "引き継ぎ基準 · {checkpoint} ({value})"
+
+msgid "Help"
+msgstr "ヘルプ"
+
+msgid "Hidden"
+msgstr "非表示"
+
+msgid "Hide editing controls to enlarge video or return to editing."
+msgstr "編集領域を隠して動画を拡大するか編集画面に戻ります。"
+
+msgid "Hold recorded · Unsaved"
+msgstr "保留を記録 · 未保存"
+
+msgid "Hold resolved"
+msgstr "保留解除"
+
+msgid "Hold resolved · "
+msgstr "保留解除 · "
+
+msgid "Import"
+msgstr "読み込み"
+
+msgid "Import SRT"
+msgstr "SRT読み込み"
+
+msgid "Import SRT into track…"
+msgstr "トラックにSRTを読み込む…"
+
+msgid "Import linked work as a new track"
+msgstr "リンク済みの作業は新規トラックに読み込んでください"
+
+msgid "Import subtitles…"
+msgstr "字幕を読み込む…"
+
+msgid "Import tracks with notes as new tracks"
+msgstr "メモ付きのトラックは新規トラックに読み込んでください"
+
+msgid "In standalone mode, leave comments below the video and save them in the work file."
+msgstr "単独作業では動画の下にコメントを入力し作業ファイルに保存できます。"
+
+msgid "Include parentheses, e.g. (lighthouse)"
+msgstr "括弧を含める。例（灯台）"
+
+msgid "Independent change"
+msgstr "独立した変更"
+
+msgid "Individual sizes · Unlink"
+msgstr "個別サイズ · 解除"
+
+msgid "Initial snapshot registered. Check the tracks and review targets next."
+msgstr "初期スナップショットを登録しました。次にトラックと確認対象を確認してください。"
+
+msgid "Initial version"
+msgstr "初回登録版"
+
+msgid "Inline SRT annotations allow up to two lines"
+msgstr "SRT挿入注釈は2行までです"
+
+msgid "Input video"
+msgstr "入力動画"
+
+msgid "Insert in dialogue"
+msgstr "台詞に挿入"
+
+msgid "Inspect and import ASS…"
+msgstr "ASSを検査・読み込み…"
+
+msgid "Integer 1–999 · Blank for style default"
+msgstr "整数1–999 · 空欄はスタイル既定値"
+
+msgid "Interface language"
+msgstr "表示言語"
+
+msgid "Interface language changes take effect the next time you start Kerkizo."
+msgstr "表示言語の変更は次回の起動時に反映されます。"
+
+msgid "Interface language for this session"
+msgstr "今回の表示言語"
+
+msgid "Interrupted edit recovered. Check remaining input."
+msgstr "中断した編集を復元しました。残りの入力を確認してください。"
+
+msgid "Invalid FFmpeg settings"
+msgstr "FFmpeg の設定が無効です"
+
+msgid "Invalid bookmark time"
+msgstr "ブックマーク時刻エラー"
+
+msgid "Invalid comparison view"
+msgstr "比較画面情報エラー"
+
+msgid "Invalid note format"
+msgstr "メモ形式エラー"
+
+msgid "Invalid note interval"
+msgstr "メモ区間エラー"
+
+msgid "Invalid note or bookmark"
+msgstr "メモまたはブックマークのエラー"
+
+msgid "Invalid note quote"
+msgstr "メモ引用エラー"
+
+msgid "Invalid note range"
+msgstr "メモ範囲エラー"
+
+msgid "Invalid note target"
+msgstr "メモ対象エラー"
+
+msgid "Invalid restore manifest version"
+msgstr "復元マニフェストのバージョンが無効です"
+
+msgid "Invalid review interval"
+msgstr "確認区間が無効です"
+
+msgid "Invalid selection or note"
+msgstr "選択またはメモのエラー"
+
+msgid "Invalid split position"
+msgstr "分割位置エラー"
+
+msgid "Invalid text draft"
+msgstr "本文下書きエラー"
+
+msgid "Invalid time range"
+msgstr "時間範囲エラー"
+
+msgid "Invalid track or zoom"
+msgstr "トラックまたは倍率のエラー"
+
+msgid "Invalid video details"
+msgstr "動画情報エラー"
+
+msgid "Invalid video list"
+msgstr "動画リストが無効です"
+
+msgid "Invalid view data"
+msgstr "画面情報エラー"
+
+msgid "Invalid view settings"
+msgstr "画面設定エラー"
+
+msgid "Italic (-1 or 0)"
+msgstr "斜体 (-1 / 0)"
+
+msgid "Items were handled together. Only related changes are shown. Individual reasons cannot be separated."
+msgstr "一括処理のため関連変更だけ表示します。個別の修正理由は区別できません。"
+
+msgid "Japanese"
+msgstr "日本語"
+
+msgid "Japanese source overlay · Review only"
+msgstr "動画上の日本語原文 · 確認用"
+
+msgid "Japanese transcript registered, corrected and finalized"
+msgstr "日本語の文字起こしを登録、修正、確定しました"
+
+msgid "KERKIZO_TURN and SUBWORK_TURN differ."
+msgstr "KERKIZO_TURN と SUBWORK_TURN が一致しません。"
+
+msgid "Keep"
+msgstr "維持"
+
+msgid "Keep a copy and close"
+msgstr "コピーを残して閉じる"
+
+msgid "Keep a copy and open latest"
+msgstr "コピーを残して最新版を開く"
+
+msgid "Keep a copy and use saved version"
+msgstr "コピーを残して保存版を使う"
+
+msgid "Keep comment target and time while navigating."
+msgstr "移動してもコメントの対象と時刻を保持します。"
+
+msgid "Keep draft and close"
+msgstr "下書きを保管して閉じる"
+
+msgid "Keep existing cues and review source alignment separately."
+msgstr "既存字幕を保持し原文との対応は別途確認します。"
+
+#, python-brace-format
+msgid "Keep links to {count} other cues."
+msgstr "相手字幕{count}件とのリンクを保持します。"
+
+msgid "Keep personal settings out of the diagnostics folder"
+msgstr "診断フォルダーに個人設定を入れないでください"
+
+msgid "Keep showing this item in the list and timeline after processing."
+msgstr "処理後も一覧と時間軸に表示します。"
+
+msgid "Keep this target and time when navigating."
+msgstr "移動後も現在の対象と時刻を維持します。"
+
+msgid "Keep your draft reply and return to the review list."
+msgstr "入力中の回答を保持しレビュー一覧に戻ります。"
+
+msgid "Kerkizo subtitle editor"
+msgstr "Kerkizo 字幕エディター"
+
+msgid "Keyboard shortcuts"
+msgstr "キーボードショートカット"
+
+msgid "Korean"
+msgstr "韓国語"
+
+msgid "Language code"
+msgstr "言語コード"
+
+msgid "Language codes include ko, ja and en"
+msgstr "言語コード例 · ko, ja, en"
+
+msgid "Language to edit"
+msgstr "編集言語"
+
+msgid "Last 2 s"
+msgstr "直前2秒"
+
+msgid "Last check undone."
+msgstr "直前の確認を取り消しました。"
+
+msgid "Later    "
+msgstr "以降    "
+
+msgid "Latest results"
+msgstr "新着順"
+
+msgid "Layer"
+msgstr "レイヤー"
+
+msgid "Layout"
+msgstr "配置"
+
+msgid "Layout and SRT display"
+msgstr "配置とSRT表示"
+
+msgid "Layout locked "
+msgstr "配置ロック中 "
+
+msgid "Left margin"
+msgstr "左余白"
+
+msgid "Line breaks"
+msgstr "改行"
+
+msgid "Line counts differ. Select line breaks too."
+msgstr "行数が異なります。改行も選択してください。"
+
+#, python-brace-format
+msgid "Line {i} size must be blank or an integer from 1 to 999"
+msgstr "{i}行目は空欄または1～999の整数にしてください"
+
+#, python-brace-format
+msgid "Line {i} · {text}"
+msgstr "{i}行目 {text}"
+
+#, python-brace-format
+msgid "Line {line} · "
+msgstr "{line}行目 · "
+
+#, python-brace-format
+msgid "Line {line} · {style} · {text}"
+msgstr "{line}行目 {style} {text}"
+
+#, python-brace-format
+msgid "Line {value}, character {value2} · {context}"
+msgstr "{value}行目 {value2}文字目 · {context}"
+
+msgid "Link"
+msgstr "関連付け"
+
+msgid "Link SRT and ASS to a two-track copy…"
+msgstr "2トラックのコピーにSRT・ASSを関連付け…"
+
+msgid "Link edges"
+msgstr "境界を連動"
+
+msgid "Link working copy"
+msgstr "作業版を関連付け"
+
+#, python-brace-format
+msgid "Linked comments {count} · {summary}"
+msgstr "関連コメント {count}件 {summary}"
+
+msgid "Linked deletion target. Check links first."
+msgstr "削除対象にリンクあり。先に確認してください"
+
+#, python-brace-format
+msgid "Linked now {n} · After applying {count}. Choose individual sizes to change this cue only."
+msgstr "現在{n}件 · 適用後{count}件。この字幕だけ変更する場合は個別サイズを選択してください。"
+
+msgid "Linked source"
+msgstr "関連する原文"
+
+#, python-brace-format
+msgid "Links removed {count} · Unresolved after changes {count2} · Warnings {count3}"
+msgstr "リンク解除 {count}件 · 変更後の未解決 {count2}件 · 警告 {count3}件"
+
+#, python-brace-format
+msgid "Links to {count} other cues will be removed. Other tracks keep their cues."
+msgstr "相手字幕{count}件のリンクを解除します。他トラックの字幕は残ります。"
+
+msgid "List or timeline · Ctrl to add, Shift for range"
+msgstr "一覧・時間軸で Ctrl 追加選択、Shift 範囲選択"
+
+msgid "Listen"
+msgstr "試聴"
+
+msgid "Listen on loop"
+msgstr "繰り返し試聴"
+
+msgid "Listen to the selection or use it for a cue or comment."
+msgstr "選択区間を試聴するか字幕・コメントに使います。"
+
+msgid "Listening check"
+msgstr "聞き取り確認"
+
+msgid "Load sizes"
+msgstr "サイズを読込"
+
+msgid "Location differs from the original draft."
+msgstr "元の下書きと場所が異なります。"
+
+msgid "Lock acquisition, write protection, reads, notices and release verified"
+msgstr "ロックの取得、書き込み制限、読み取り、通知、解放を確認しました"
+
+#, python-brace-format
+msgid "Lock change · {key} · {fields}"
+msgstr "ロック変更 · {key} · {fields}"
+
+msgid "Lock layout"
+msgstr "配置ロック"
+
+msgid "Lock target"
+msgstr "対象固定"
+
+msgid "Lock text"
+msgstr "本文ロック"
+
+msgid "Lock text, timing and layout separately. Save to the project with Ctrl+S."
+msgstr "本文・表示時刻・配置を個別にロックし Ctrl+S で保存します。"
+
+msgid "Lock timing"
+msgstr "時刻ロック"
+
+msgid "Locked cue. Unlock it under Cue protection first. "
+msgstr "ロック中の字幕です。先に字幕の保護で解除してください。 "
+
+msgid "Locked target · "
+msgstr "固定対象 · "
+
+msgid "Loop"
+msgstr "ループ"
+
+msgid "Loop / Stop"
+msgstr "ループ / 停止"
+
+msgid "Loop / Stop · F9"
+msgstr "ループ / 停止 · F9"
+
+msgid "Loop only the selection. Stop with F9."
+msgstr "選択区間のみループ。F9 で停止します。"
+
+msgid "Loop or stop the selected range. · F9"
+msgstr "選択区間をループまたは停止します。· F9"
+
+msgid "Loop padding (ms)"
+msgstr "ループ前後の余白 (ms)"
+
+msgid "Loop range"
+msgstr "区間ループ"
+
+msgid "Loop the requested range. · F9"
+msgstr "依頼の区間をループします。· F9"
+
+msgid "Lyrics"
+msgstr "歌詞"
+
+msgid "Manage tracks"
+msgstr "トラック管理"
+
+msgid "Manually locked"
+msgstr "手動固定"
+
+msgid "Margins · left,right,vertical"
+msgstr "個別余白 左,右,縦"
+
+msgid "Mark checked on this device without changing the decision."
+msgstr "この端末で確認済みにします。判定は変わりません。"
+
+msgid "Mark end"
+msgstr "終了を設定"
+
+msgid "Mark read"
+msgstr "既読にする"
+
+msgid "Mark start"
+msgstr "開始を設定"
+
+msgid "Mark the last result as unchecked again."
+msgstr "最後に確認した結果を未確認に戻します。"
+
+msgid "Mark this notice as read on this computer."
+msgstr "この端末で既読にします。"
+
+msgid "Mark unread"
+msgstr "未読にする"
+
+msgid "Media changed during analysis"
+msgstr "解析中にメディア変更"
+
+msgid "Media changed · Save and reopen"
+msgstr "メディア変更 · 保存して開き直してください"
+
+msgid "Media changed. Relink it."
+msgstr "メディアが変更されました。再指定してください"
+
+msgid "Media changed. Reopen the file."
+msgstr "メディアが変更されました。開き直してください。"
+
+msgid "Merge"
+msgstr "結合"
+
+msgid "Merge checked cues.\nCheck text and start and end times in the preview."
+msgstr "チェックした字幕を結合します。\nプレビューで本文と開始・終了時刻を確認してください。"
+
+msgid "Merge event"
+msgstr "結合"
+
+#, python-brace-format
+msgid "Merge {n}"
+msgstr "{n}件を結合"
+
+#, python-brace-format
+msgid "Merge {n} cues into one?"
+msgstr "{n}件を1つの字幕に結合しますか？"
+
+msgid "Missing body text"
+msgstr "本文なし"
+
+#, python-brace-format
+msgid "Missing fonts · {missing}  "
+msgstr "不足フォント {missing}件  "
+
+#, python-brace-format
+msgid "Missing from restore manifest · {file}"
+msgstr "復元マニフェストにありません · {file}"
+
+msgid "Move both edges, preserving durations and gaps between selected cues."
+msgstr "開始と終了を一緒に移動し、表示時間と選択字幕間の間隔を維持します。"
+
+msgid "Move range"
+msgstr "移動範囲"
+
+msgid "Move standalone work to an empty registered episode"
+msgstr "単独作業を空の登録済みエピソードに移行"
+
+msgid "Move the slider between cue start and end."
+msgstr "スライダーを字幕の開始と終了の間に移動してください。"
+
+msgid "Move to an empty episode in a project…"
+msgstr "既存プロジェクトの空のエピソードへ移行…"
+
+msgid "Move to empty episode · "
+msgstr "空のエピソードへ移行 · "
+
+msgid "Move, merge or delete selected cues together."
+msgstr "選択字幕をまとめて移動・結合・削除できます。"
+
+msgid "Multiple candidates"
+msgstr "候補複数"
+
+msgid "My comment"
+msgstr "自分のコメント"
+
+msgid "Name a saved version ·  "
+msgstr "保存版に名前を付ける ·  "
+
+#, python-brace-format
+msgid "Name and size changes apply to the {count} cues below."
+msgstr "名前とサイズの変更は以下の字幕{count}件に適用します。"
+
+msgid "Name for duplicated style"
+msgstr "複製するスタイルの名前"
+
+msgid "Name these sizes to share within this copy."
+msgstr "入力したサイズに名前を付けてこの作業版で共有します。"
+
+msgid "Needs review"
+msgstr "要確認"
+
+msgid "New"
+msgstr "新着"
+
+msgid "New commit or tag name"
+msgstr "新しいコミットまたはタグ名"
+
+msgid "New decisions"
+msgstr "新しい処理結果"
+
+msgid "New file"
+msgstr "新規ファイル"
+
+msgid "New file saved · "
+msgstr "新規ファイル保存 · "
+
+msgid "New notices"
+msgstr "新しいお知らせ"
+
+msgid "New project from video…"
+msgstr "動画から新規プロジェクト…"
+
+msgid "New project · transcript / translation:t0 / other"
+msgstr "新規プロジェクト · transcript / translation:t0 / other"
+
+msgid "New proposal"
+msgstr "新規"
+
+msgid "New result · "
+msgstr "新着結果 · "
+
+msgid "New review copy"
+msgstr "新しい確認用コピー"
+
+msgid "New shared format"
+msgstr "共有書式を作成"
+
+msgid "New subtitle track…"
+msgstr "新しい字幕トラック…"
+
+msgid "New track ID"
+msgstr "新規トラックID"
+
+msgid "New work"
+msgstr "新規作成"
+
+msgid "New work file"
+msgstr "新規作業ファイル"
+
+msgid "New workspace directory"
+msgstr "新しいワークスペースのディレクトリ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "Next bookmark"
+msgstr "次のブックマーク"
+
+msgid "Next ›"
+msgstr "次へ ›"
+
+msgid "Next →"
+msgstr "次へ →"
+
+msgid "No adjacent cue to swap."
+msgstr "交換できる隣の字幕がありません。"
+
+msgid "No agent saves recorded yet."
+msgstr "エージェントの保存記録はまだありません。"
+
+msgid "No archived items."
+msgstr "保管項目なし。"
+
+msgid "No base transcript. Add a transcript first."
+msgstr "基準がありません。先に文字起こしを追加してください。"
+
+msgid "No changed ranges to play"
+msgstr "再生する変更区間なし"
+
+msgid "No comments match the filters."
+msgstr "条件に合うコメントはありません。"
+
+msgid "No cue"
+msgstr "字幕なし"
+
+msgid "No cues were edited by this decision."
+msgstr "この判定による字幕修正はありません。"
+
+msgid "No current cue"
+msgstr "現在の字幕なし"
+
+msgid "No differences to display."
+msgstr "表示する差分なし。"
+
+msgid "No edges to link"
+msgstr "連動する境界なし"
+
+msgid "No episodes to compare"
+msgstr "比較可能な回なし"
+
+msgid "No line format link to remove"
+msgstr "解除する書式リンクがありません"
+
+msgid "No line format to delete"
+msgstr "削除する行別書式がありません"
+
+msgid "No linked comments now · See Review and decisions for earlier records"
+msgstr "現在の関連コメントなし · 以前の記録はレビュー・判定で確認してください"
+
+msgid "No matches.  "
+msgstr "一致する文がありません。  "
+
+msgid "No matching cue"
+msgstr "該当字幕なし"
+
+msgid "No matching notices."
+msgstr "該当するお知らせなし。"
+
+msgid "No matching requests."
+msgstr "該当する依頼なし。"
+
+msgid "No messages"
+msgstr "受信メッセージなし"
+
+msgid "No neighboring cue in this direction."
+msgstr "この方向に隣の字幕はありません。"
+
+msgid "No neighboring cue to swap with."
+msgstr "交換する隣の字幕がありません。"
+
+msgid "No new changes"
+msgstr "新しい変更なし"
+
+msgid "No notes"
+msgstr "メモなし"
+
+msgid "No overlap"
+msgstr "時刻重複なし"
+
+msgid "No proposals. Import one using the CLI offer command."
+msgstr "提案がありません。CLIの offer で読み込んでください。"
+
+msgid "No related review records"
+msgstr "関連する確認記録なし"
+
+msgid "No results to check. See All records for earlier comments."
+msgstr "未確認の結果はありません。過去の意見は全履歴で確認してください。"
+
+msgid "No saved copies"
+msgstr "保管したコピーなし"
+
+msgid "No saved differences"
+msgstr "保存した差分がありません"
+
+msgid "No standalone copy stored for this episode"
+msgstr "この回に保存した単独作業版なし"
+
+msgid "No subtitles"
+msgstr "字幕なし"
+
+msgid "No tracks"
+msgstr "トラックなし"
+
+msgid "No video · Visual check skipped"
+msgstr "動画なし · 画面未確認"
+
+msgid "None"
+msgstr "なし"
+
+msgid "None of these"
+msgstr "候補になし"
+
+#, python-brace-format
+msgid "Not a regular file · {file}"
+msgstr "通常のファイルではありません · {file}"
+
+msgid "Not selected"
+msgstr "未選択"
+
+msgid "Note · "
+msgstr "メモ · "
+
+msgid "Notes · Heard text or suggestion"
+msgstr "補足 · 聞き取れた部分または提案"
+
+msgid "Notes · What you heard or propose"
+msgstr "補足 · 聞き取れた部分または提案内容"
+
+msgid "Notices"
+msgstr "お知らせ"
+
+msgid "Omit"
+msgstr "省略"
+
+msgid "On hold"
+msgstr "保留"
+
+msgid "On-screen text"
+msgstr "画面文字"
+
+msgid "One side only"
+msgstr "片側のみ"
+
+msgid "Only this cue changes. Create a shared format or choose one with the same line count."
+msgstr "この字幕だけ変更します。共有書式の作成か同じ行数の書式の選択ができます。"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Open a project to see agent requests and notices."
+msgstr "プロジェクトを開くとエージェントの依頼とお知らせが表示されます。"
+
+msgid "Open a saved .subwork file or a registered episode first"
+msgstr "先に保存した .subwork ファイルか登録エピソードを開いてください"
+
+msgid "Open a standalone .subwork file, video or SRT."
+msgstr "単独の .subwork、動画またはSRTを開きます。"
+
+msgid "Open a standalone copy with separate body and screen tracks"
+msgstr "本文・画面の2トラックに分けた単独コピーを開いてください"
+
+msgid "Open a work file, video, SRT or ASS"
+msgstr "作業ファイル、動画、SRT・ASSを開く"
+
+msgid "Open and read the notice."
+msgstr "お知らせを開いて確認します。"
+
+msgid "Open cue list and return to selection"
+msgstr "字幕一覧で選択した字幕に戻る"
+
+msgid "Open one ASS file at a time"
+msgstr "ASSファイルは1つずつ開いてください"
+
+msgid "Open or replace video…"
+msgstr "動画を開く・差し替える…"
+
+msgid "Open project…"
+msgstr "プロジェクトを開く…"
+
+msgid "Open request and jump to its range."
+msgstr "依頼を開き該当区間へ移動します。"
+
+#, python-brace-format
+msgid "Open subtitles and review history for {name}."
+msgstr "{name} の字幕とレビュー履歴を開きます。"
+
+msgid "Open the next item matching the current filter."
+msgstr "現在の条件で次の項目を開きます。"
+
+msgid "Open work, video or subtitles…"
+msgstr "作業ファイル・動画・字幕を開く…"
+
+msgid "Open, save, export subtitles and set preferences"
+msgstr "開く・保存・字幕の書き出し・設定"
+
+msgid "Open…"
+msgstr "開く…"
+
+#, python-brace-format
+msgid "Operation failed · {details}"
+msgstr "操作失敗 · {details}"
+
+msgid "Order"
+msgstr "順序"
+
+msgid "Original comment target"
+msgstr "元のコメント対象"
+
+msgid "Original copy"
+msgstr "原本のコピー"
+
+msgid "Original cue changed. Requesting a time range instead."
+msgstr "元の字幕が変わったため時間範囲で依頼します。"
+
+msgid "Original cue removed. Select a range manually."
+msgstr "元の字幕がありません。手動で範囲を選択してください。"
+
+#, python-brace-format
+msgid "Original item {parent} · Decision record {patch}"
+msgstr "元の項目 {parent} · 判定記録 {patch}"
+
+msgid "Original target · "
+msgstr "元の対象 · "
+
+msgid "Original video and an applied standalone copy required"
+msgstr "元動画と適用済みの単独作業版が必要です"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Other draft"
+msgstr "その他の作業版"
+
+msgid "Outline"
+msgstr "縁取り"
+
+msgid "Output"
+msgstr "出力"
+
+msgid "Output path mismatch"
+msgstr "出力パスが一致しません"
+
+msgid "Output settings changed"
+msgstr "出力設定変更"
+
+msgid "Output settings · "
+msgstr "出力設定 · "
+
+#, python-brace-format
+msgid "Overlap reduced from {value} ms · Remaining {value2}"
+msgstr "重複 {value}msから縮小 · 残り{value2}"
+
+#, python-brace-format
+msgid "Overlap {value} ms · From {start} ms"
+msgstr "重複 {value}ms · {start}msから"
+
+msgid "Overlap · After change "
+msgstr "時間の重複 · 変更後 "
+
+msgid "Overlapping speech"
+msgstr "同時発話"
+
+msgid "Overview · Click to seek, drag to pan"
+msgstr "全体 · クリックで移動、ドラッグでスクロール"
+
+msgid "Overwrite original SRT · "
+msgstr "元のSRTを上書き · "
+
+msgid "Padding and gaps must be 0–60000 ms"
+msgstr "余白と間隔は0～60000msです"
+
+msgid "Padding ms"
+msgstr "余白 ms"
+
+msgid "Padding must be at least 0 ms"
+msgstr "余白は0ms以上です"
+
+msgid "Partial quote would change. Check links first."
+msgstr "部分引用が変わります。先にリンクを確認してください。"
+
+#, python-brace-format
+msgid "Partial quotes carried over · {moved}"
+msgstr "部分引用を継承 {moved}件"
+
+#, python-brace-format
+msgid "Partial quotes restored · {value}"
+msgstr "部分引用を復元 {value}件"
+
+#, python-brace-format
+msgid "Partial quotes unlinked {value} “{value2}” · Check pending translations"
+msgstr "部分引用を解除 {value}件「{value2}」· 関連翻訳の未解決項目を確認してください"
+
+msgid "Partially heard"
+msgstr "一部のみ聞き取り"
+
+msgid "Partly applied"
+msgstr "一部反映"
+
+msgid "Pause and apply the text"
+msgstr "一時停止して本文を適用してください"
+
+msgid "Pause and edit the cue at the playhead"
+msgstr "一時停止して再生位置の字幕を編集"
+
+msgid "Pending"
+msgstr "処理待ち"
+
+msgid "Per-line sizes set. Check line breaks and layout together in the editor."
+msgstr "行別サイズ指定あり。エディターで改行と配置を併せて確認してください。"
+
+#, python-brace-format
+msgid "Permission denied · {details}"
+msgstr "アクセス権がありません · {details}"
+
+msgid "Pin"
+msgstr "固定"
+
+msgid "Pinned"
+msgstr "固定済み"
+
+msgid "Pinned items are always shown."
+msgstr "固定項目は常に表示します。"
+
+msgid "Plain cue"
+msgstr "通常字幕"
+
+msgid "Play / Pause · Space or F7"
+msgstr "再生 / 一時停止 · Space または F7"
+
+msgid "Play all ranges"
+msgstr "連続再生"
+
+msgid "Play changed ranges in the current editor. See the comparison for older subtitles."
+msgstr "現在の編集画面で変更区間を再生します。過去の字幕は比較一覧で確認してください。"
+
+msgid "Play changes"
+msgstr "変更区間再生"
+
+msgid "Play comment range"
+msgstr "コメント区間を試聴"
+
+msgid "Play first cue"
+msgstr "最初の字幕区間を再生"
+
+msgid "Play just this range once."
+msgstr "指定範囲だけ1回再生します。"
+
+msgid "Play once"
+msgstr "1回試聴"
+
+msgid "Play one"
+msgstr "1か所再生"
+
+msgid "Play previous two seconds · F6"
+msgstr "直前2秒のみ再生 · F6"
+
+msgid "Play range"
+msgstr "区間試聴"
+
+msgid "Play selection once · F8"
+msgstr "選択範囲を1回再生 · F8"
+
+msgid "Play the open video and subtitles."
+msgstr "現在の動画と字幕で再生します。"
+
+msgid "Play the requested range. · F8"
+msgstr "依頼の区間を試聴します。· F8"
+
+msgid "Play the selection once. · F8"
+msgstr "選択区間を1回再生します。· F8"
+
+msgid "Play this range once in the current video."
+msgstr "現在の動画の該当区間を1回再生します。"
+
+msgid "Playback failed. Check the file and audio output, then retry."
+msgstr "再生失敗。ファイルと音声出力を確認して再試行してください"
+
+msgid "Playback requires the same video"
+msgstr "同じ動画でのみ再生できます"
+
+#, python-brace-format
+msgid "Playing changes · {count} left · F7 to stop"
+msgstr "変更区間再生 · 残り{count}件 · F7 停止"
+
+msgid "Practice save verified. Answers and comments remain pending until reviewed."
+msgstr "練習の保存結果を確認しました。回答とコメントはエージェントの確認まで保留されます。"
+
+msgid "Preferences"
+msgstr "設定"
+
+msgid "Preferences…"
+msgstr "設定…"
+
+msgid "Preparing video"
+msgstr "動画準備中"
+
+msgid "Press Ctrl+S to resume this save."
+msgstr "Ctrl+S で保存を再開してください。"
+
+msgid "Press Ctrl+S to save and retry"
+msgstr "Ctrl+S で保存して再試行してください"
+
+msgid "Prev    "
+msgstr "前へ    "
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "Preview adoption"
+msgstr "採用プレビュー"
+
+#, python-brace-format
+msgid "Preview changes / {name}"
+msgstr "変更プレビュー / {name}"
+
+msgid "Preview cue changes"
+msgstr "字幕の変更をプレビュー"
+
+msgid "Previous"
+msgstr "前へ"
+
+msgid "Previous comment · "
+msgstr "直前の意見 · "
+
+#, python-brace-format
+msgid "Previous comment · {text}\nDecision · {decision} · {reason}"
+msgstr "以前の意見 · {text}\n判定 · {decision} · {reason}"
+
+msgid "Previous draft preserved as a separate copy."
+msgstr "前の下書きを別のコピーとして保持しました。"
+
+#, python-brace-format
+msgid "Previous user saves · {human_before}"
+msgstr "直前のユーザー保存 {human_before}回"
+
+msgid "Previous value"
+msgstr "選択項目の以前の値"
+
+msgid "Project"
+msgstr "作品"
+
+msgid "Project ID"
+msgstr "プロジェクトID"
+
+msgid "Project and work file commits…"
+msgstr "プロジェクト・作業ファイルのコミット…"
+
+msgid "Project commit"
+msgstr "作品コミット"
+
+msgid "Project commit plan changed. Review it again."
+msgstr "作品コミット計画変更。再確認してください"
+
+#, python-brace-format
+msgid "Project limit {limit} cps"
+msgstr "作品基準 {limit}字/秒"
+
+msgid "Project or path already registered"
+msgstr "登録済みの作品またはパスです"
+
+msgid "Project path changed"
+msgstr "作品のパスが変わりました"
+
+msgid "Project saved"
+msgstr "プロジェクト保存完了"
+
+msgid "Properties"
+msgstr "属性"
+
+msgid "Proposal"
+msgstr "提案"
+
+msgid "Proposal base"
+msgstr "提案基準"
+
+#, python-brace-format
+msgid "Proposed {count} · Reviews {count2} ·  "
+msgstr "提案 {count}項目 · 審査履歴 {count2}件 ·  "
+
+msgid "Provide evidence for manual layout changes"
+msgstr "手動配置変更の根拠が必要です"
+
+msgid "Purpose"
+msgstr "用途"
+
+msgid "Put this on hold. No need to guess when unsure."
+msgstr "判定を保留します。確信がない場合は推測不要です。"
+
+msgid "Question withdrawn"
+msgstr "撤回された質問です"
+
+msgid "Quit"
+msgstr "終了"
+
+msgid "Read"
+msgstr "既読"
+
+msgid "Read canceled"
+msgstr "読み取りをキャンセルしました"
+
+msgid "Read notices"
+msgstr "既読のお知らせ"
+
+msgid "Reading speed"
+msgstr "読み速度"
+
+msgid "Ready"
+msgstr "準備完了"
+
+msgid "Reason for SRT omission"
+msgstr "SRT省略理由"
+
+msgid "Reason for display choice"
+msgstr "表示判断の根拠"
+
+msgid "Reassign speakers"
+msgstr "話者の再構成が必要です"
+
+msgid "Recent files will appear here."
+msgstr "最近の作業がここに表示されます。"
+
+#, python-brace-format
+msgid "Recent user saves · {manual}"
+msgstr "最近のユーザー保存 {manual}回"
+
+msgid "Recent work"
+msgstr "最近の作業"
+
+msgid "Recent work and handoff · Count includes pending, unsaved, held and unread items"
+msgstr "最近の作業と引き継ぎ · 要確認・未保存・保留・未読の件数"
+
+#, python-brace-format
+msgid "Recent work · Unresolved {pending} · On hold {deferred}"
+msgstr "最近の作業 · 未解決{pending}件 · 保留{deferred}件"
+
+msgid "Recheck"
+msgstr "再確認"
+
+msgid "Recheck annotation line, offset and quote"
+msgstr "注釈の行・開始位置・引用を再確認してください"
+
+msgid "Recheck targets"
+msgstr "対象を再確認してください"
+
+msgid "Record"
+msgstr "記録"
+
+msgid "Record confirmation of the current content."
+msgstr "現在の内容を確認したと記録します。"
+
+msgid "Record reply"
+msgstr "回答を記録"
+
+msgid "Record the speaker relationship to adjacent lines."
+msgstr "前後の台詞との話者関係を記録します。"
+
+msgid "Record your choice and comments. Save with Ctrl+S to share with the agent."
+msgstr "選択と意見を記録します。Ctrl+S で保存後にエージェントと共有します。"
+
+msgid "Recorded changes"
+msgstr "記録された反映"
+
+msgid "Recorded location · Review scope "
+msgstr "記録された反映位置 · 確認範囲 "
+
+#, python-brace-format
+msgid "Recorded reply · {key} · {value}"
+msgstr "記録した回答 · {key} · {value}"
+
+msgid "Recorded · Unsaved"
+msgstr "記録済み · 未保存"
+
+msgid "Recover draft"
+msgstr "下書きを復元"
+
+msgid "Recover the pending save first."
+msgstr "先に進行中の保存を復元してください。"
+
+msgid "Recover · "
+msgstr "復元 · "
+
+msgid "Recovery data is missing or damaged."
+msgstr "復元データがないか破損しています。"
+
+#, python-brace-format
+msgid "Recovery pending · {reason}\n{name} · Task {id}\nSaved version {revision_id} · Replies {count} · Comments {count6}\nParts of the interrupted save or later input may be missing. Using the saved version preserves readable drafts as copies without applying unsaved edits."
+msgstr "復元待ち · {reason}\n{name} · 作業 {id}\n保存版 {revision_id} · 回答{count}件 · コメント{count6}件\n中断した保存や後続入力の一部が欠けている可能性があります。保存版を採用すると読める下書きをコピーに残し、未保存の内容は適用しません。"
+
+msgid "Recovery pending. Cancel to keep the editing lock and original files."
+msgstr "復元待ちです。キャンセルすると編集権と原本を保持します。"
+
+msgid "Recovery pending. Reopen this episode in the editor to check the draft."
+msgstr "復元待ちです。同じ回をエディターで開いて確認してください。"
+
+msgid "Recreated review video fingerprint mismatch"
+msgstr "復元した確認動画の指紋が一致しません"
+
+msgid "Redefine the selected comment range."
+msgstr "選択したコメント区間を再指定します。"
+
+msgid "Redo subtitle edit · Ctrl+Y"
+msgstr "字幕編集をやり直す · Ctrl+Y"
+
+msgid "Ref."
+msgstr "参考"
+
+msgid "Reference"
+msgstr "参考資料"
+
+msgid "Reference height"
+msgstr "基準高さ"
+
+msgid "Reference transcript   "
+msgstr "基準の文字起こし   "
+
+msgid "Reference width"
+msgstr "基準幅"
+
+msgid "Register"
+msgstr "登録"
+
+msgid "Register and open"
+msgstr "登録して開く"
+
+msgid "Register and save"
+msgstr "登録して保存"
+
+msgid "Register follow-up"
+msgstr "再確認依頼を登録"
+
+msgid "Register one comment and save the project."
+msgstr "コメントを 1 件登録してプロジェクトを保存してください。"
+
+msgid "Register the comment · Ctrl+Enter\nSave with Ctrl+S."
+msgstr "コメントを登録 · Ctrl+Enter\nCtrl+S で保存します。"
+
+msgid "Register the comment. · Ctrl+Enter\nPress Ctrl+S to save."
+msgstr "コメントを一覧に登録します。· Ctrl+Enter\nCtrl+S で保存してください。"
+
+msgid "Register track"
+msgstr "トラック登録"
+
+msgid "Registered"
+msgstr "登録版"
+
+msgid "Registered items saved · Unfinished input remains in drafts"
+msgstr "登録内容を保存 · 入力中の内容は下書きに保持"
+
+msgid "Registering translation track…"
+msgstr "翻訳トラックを登録中…"
+
+msgid "Registration base or draft changed"
+msgstr "登録基準または下書きが変更されました"
+
+msgid "Registration reason"
+msgstr "登録理由"
+
+msgid "Reject"
+msgstr "却下"
+
+msgid "Reject remaining"
+msgstr "残りを却下"
+
+#, python-brace-format
+msgid "Related changes · {count}"
+msgstr "関連変更 {count}"
+
+msgid "Related comment · "
+msgstr "関連意見 · "
+
+msgid "Related comments"
+msgstr "関連コメント"
+
+msgid "Related cues changed later. The following is the record at decision time."
+msgstr "判定後に関連字幕が変わりました。以下は判定時の記録です。"
+
+msgid "Remove existing speech timing and use the comparison cue timing."
+msgstr "既存の発話時刻を削除し比較字幕の時刻を使用します。"
+
+msgid "Remove the unsaved comment from the list."
+msgstr "未保存のコメントを一覧から削除します。"
+
+msgid "Reopen history"
+msgstr "履歴を開き直してください"
+
+msgid "Reopen the episode"
+msgstr "エピソードを開き直してください"
+
+msgid "Reopen the episode with the original cache."
+msgstr "元のキャッシュで開き直してください。"
+
+msgid "Reopen the latest project."
+msgstr "最新のプロジェクトを開き直してください。"
+
+msgid "Reopen the project and check the current cues first."
+msgstr "プロジェクトを開き直し現在の字幕を確認してください。"
+
+msgid "Reopen this file, keeping edits and playback position."
+msgstr "編集内容と再生位置を保持して開き直します。"
+
+msgid "Reorder"
+msgstr "並べ替え"
+
+msgid "Reorder lines here without changing display times."
+msgstr "表示時刻を保ち、この区間の台詞を並べ替えます。"
+
+msgid "Replace"
+msgstr "置換"
+
+msgid "Replace ASS settings · "
+msgstr "ASS設定を置換 · "
+
+msgid "Replace selected track…"
+msgstr "選択トラックを置換…"
+
+msgid "Replace track"
+msgstr "トラック置換"
+
+msgid "Reply base changed · Check the existing draft."
+msgstr "回答基準変更 · 既存の下書きを確認してください。"
+
+msgid "Reply recorded · Unsaved"
+msgstr "回答を記録 · 未保存"
+
+msgid "Request another review"
+msgstr "再確認を依頼"
+
+msgid "Required limits"
+msgstr "必須基準"
+
+msgid "Reselect the locked target."
+msgstr "固定した対象を選び直します。"
+
+msgid "Reset"
+msgstr "リセット"
+
+msgid "Reset all"
+msgstr "すべて既定値"
+
+#, python-brace-format
+msgid "Resolved {resolutions} · Holds cleared {closed}"
+msgstr "解決 {resolutions} · 保留解除 {closed}"
+
+msgid "Response fingerprint conflict"
+msgstr "回答指紋の競合"
+
+msgid "Restore"
+msgstr "復元"
+
+msgid "Restore archived tracks before editing."
+msgstr "保管済みトラックは復元後に編集してください。"
+
+msgid "Restore entire result"
+msgstr "結果版を全復元"
+
+msgid "Restore from archive with its original status."
+msgstr "保管庫から元の状態に戻します。"
+
+msgid "Restore plan changed. Review it again."
+msgstr "復元計画変更。再確認してください"
+
+#, python-brace-format
+msgid "Restore plan {digest}"
+msgstr "復元計画 {digest}"
+
+#, python-brace-format
+msgid "Restore selection · {field}"
+msgstr "選択を復元 · {field}"
+
+msgid "Restore specification or base changed"
+msgstr "復元仕様または基準変更"
+
+msgid "Restore version"
+msgstr "版を復元"
+
+#, python-brace-format
+msgid "Restored file fingerprint mismatch · {file}"
+msgstr "復元ファイルの指紋が一致しません · {file}"
+
+msgid "Resubmit after mapping changes"
+msgstr "対応変更後に再提案が必要"
+
+msgid "Resubmit after structural changes"
+msgstr "構造変更後に再提案が必要"
+
+msgid "Result"
+msgstr "結果"
+
+msgid "Results to review"
+msgstr "未確認の結果"
+
+msgid "Resume saving"
+msgstr "保存を再開"
+
+msgid "Resume work"
+msgstr "作業を再開"
+
+msgid "Retry structural edits after saving"
+msgstr "保存後に字幕構成の変更を再試行してください"
+
+msgid "Retry when saving finishes."
+msgstr "保存完了後に再試行してください。"
+
+msgid "Return to normal visibility rules."
+msgstr "通常の表示条件に戻します。"
+
+msgid "Reveal before returning"
+msgstr "表示してから一覧へ"
+
+msgid "Reveal candidates"
+msgstr "候補を表示"
+
+msgid "Reveal candidates and apply text first"
+msgstr "候補を表示し本文を適用してください"
+
+msgid "Reveal candidates and check the comment target."
+msgstr "候補を表示してコメント対象を確認してください。"
+
+msgid "Reveal candidates and finish saving first"
+msgstr "候補を表示し保存完了後に確認してください"
+
+msgid "Reveal candidates first"
+msgstr "先に候補を表示してください"
+
+msgid "Reveal candidates first."
+msgstr "先に候補を表示してください。"
+
+msgid "Reveal candidates to check unfinished text."
+msgstr "候補を表示して入力中の本文を確認してください。"
+
+msgid "Reverse order"
+msgstr "逆順"
+
+msgid "Reversed order"
+msgstr "順序逆転"
+
+msgid "Revert"
+msgstr "取り消し"
+
+msgid "Revert commit"
+msgstr "コミットを取り消す"
+
+msgid "Review agent proposals"
+msgstr "エージェントの提案を審査"
+
+msgid "Review agent proposals…"
+msgstr "エージェントの提案を審査…"
+
+msgid "Review and decisions"
+msgstr "レビュー・判定"
+
+msgid "Review base or response changed"
+msgstr "確認用コピーの基準版または回答が変更されました"
+
+msgid "Review branch"
+msgstr "確認用分岐"
+
+msgid "Review changes"
+msgstr "変更を確認"
+
+msgid "Review changes or press Ctrl+Enter to apply · Undo to revert"
+msgstr "変更を確認または Ctrl+Enter で適用 · 元に戻すで取消"
+
+msgid "Review copy"
+msgstr "確認用コピー"
+
+msgid "Review copy or plan changed"
+msgstr "確認用コピーまたは計画が変わりました"
+
+msgid "Review copy path"
+msgstr "確認用コピーのパス"
+
+msgid "Review copy saved · "
+msgstr "確認用コピー保存 · "
+
+msgid "Review copy video changed"
+msgstr "確認用コピーの動画が変わりました"
+
+#, python-brace-format
+msgid "Review data fingerprint mismatch · {digest}"
+msgstr "確認データの指紋が一致しません · {digest}"
+
+msgid "Review decision not found."
+msgstr "レビュー判定が見つかりません。"
+
+msgid "Review edits"
+msgstr "変更内容を確認"
+
+msgid "Review interrupted edit"
+msgstr "中断した編集を確認"
+
+msgid "Review limits"
+msgstr "確認基準"
+
+msgid "Review registration"
+msgstr "登録内容を確認"
+
+msgid "Review registration and removal per track first"
+msgstr "先にトラックごとに登録と削除を確認してください"
+
+msgid "Review request"
+msgstr "確認依頼"
+
+msgid "Review requests"
+msgstr "レビュー依頼"
+
+msgid "Review response "
+msgstr "レビュー回答 "
+
+msgid "Review results"
+msgstr "処理結果の確認"
+
+msgid "Review selected text and timing.\nPress Ctrl+Enter while typing to apply immediately."
+msgstr "選択字幕の本文と時刻を確認します。\n入力中に Ctrl+Enter で直接適用します。"
+
+msgid "Review structure and all mappings"
+msgstr "構造と全対応を審査"
+
+msgid "Review the previous decision and target and add a comment. Register and save with Ctrl+S."
+msgstr "前の判定と対象を確認し追加意見を入力します。登録後 Ctrl+S で保存します。"
+
+msgid "Review the whole commit for structural changes"
+msgstr "構造変更はコミット全体を確認してください"
+
+msgid "Review video input mismatch"
+msgstr "確認動画の入力が一致しません"
+
+msgid "Right margin"
+msgstr "右余白"
+
+msgid "Role is translation. Keep existing cues and review source alignment separately."
+msgstr "翻訳として登録します。既存字幕を保持し原文との対応は別途確認します。"
+
+msgid "SRT and ASS output settings…"
+msgstr "SRT・ASS出力設定…"
+
+msgid "SRT annotation already present in dialogue"
+msgstr "SRT注釈が既に台詞にあります"
+
+#, python-brace-format
+msgid "SRT annotation {cue} · Recheck dialogue, screen text and insertion point"
+msgstr "SRT注釈 {cue} · 台詞・画面文字・挿入位置を再確認してください"
+
+msgid "SRT changed."
+msgstr "SRTが変更されました。"
+
+msgid "SRT changed. Edit and check again."
+msgstr "SRTが変わりました。修正して再確認してください。"
+
+msgid "SRT display"
+msgstr "SRT表示"
+
+msgid "SRT omission reason required · omit/"
+msgstr "SRT省略理由が必要 · omit/"
+
+msgid "SRT only"
+msgstr "SRTのみ"
+
+msgid "SRT reproduction mismatch"
+msgstr "SRT再現不一致"
+
+#, python-brace-format
+msgid "SRT {value} · Lines {lines} · {cps} cps"
+msgstr "SRT {value} · {lines}行 · {cps}字/秒"
+
+msgid "SRT · Compare source"
+msgstr "SRT · 原文対照"
+
+msgid "Same"
+msgstr "同一"
+
+msgid "Same as both"
+msgstr "前後と同じ"
+
+msgid "Same as next speaker"
+msgstr "次の話者と同じ"
+
+msgid "Same as previous speaker"
+msgstr "前の話者と同じ"
+
+msgid "Same as previous · "
+msgstr "直前と同じ · "
+
+msgid "Same property edited differently"
+msgstr "同じ属性に異なる変更"
+
+msgid "Same start time. Only list order changes, end times stay unchanged."
+msgstr "開始が同じため一覧の順序だけ変更し、終了時刻は維持します。"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Save and keep input"
+msgstr "保存して入力を保持"
+
+msgid "Save and release lock"
+msgstr "保存して編集権を返却"
+
+msgid "Save as…"
+msgstr "名前を付けて保存…"
+
+msgid "Save before changing protection"
+msgstr "保存してから保護設定を変更してください"
+
+msgid "Save before playing"
+msgstr "保存後に再生してください"
+
+msgid "Save changes?"
+msgstr "変更を保存しますか？"
+
+msgid "Save complete"
+msgstr "保存完了"
+
+msgid "Save complete · "
+msgstr "保存完了 · "
+
+msgid "Save current work to a file · Ctrl+S"
+msgstr "現在の作業をファイルに保存 · Ctrl+S"
+
+msgid "Save failed "
+msgstr "保存失敗 "
+
+msgid "Save failed · "
+msgstr "保存失敗 · "
+
+msgid "Save failed · Try again"
+msgstr "保存失敗 · 再度保存してください"
+
+msgid "Save first with Ctrl+S"
+msgstr "先に Ctrl+S で保存してください"
+
+msgid "Save interrupted"
+msgstr "保存中断"
+
+msgid "Save interrupted · Ctrl+S to resume"
+msgstr "保存中断 · Ctrl+S で再開"
+
+msgid "Save interrupted · Try again"
+msgstr "保存中断 · 再度保存してください"
+
+msgid "Save interrupted."
+msgstr "保存が中断されました。"
+
+msgid "Save lock changes with Ctrl+S."
+msgstr "Ctrl+S でロックの変更を保存します。"
+
+msgid "Save manual edits first"
+msgstr "手動編集を先に保存してください"
+
+msgid "Save on hold · Use Edit → Change target on highlighted comments to reselect cues."
+msgstr "保存保留 · 強調されたコメントの修正 → 対象変更で字幕を再指定してください。"
+
+msgid "Save project · Ctrl+S\nSave subtitles, locks, registered comments and recorded answers. Unfinished input stays in drafts."
+msgstr "プロジェクトを保存 · Ctrl+S\n字幕・ロック・登録済みコメント・記録済み回答を保存し、入力中の内容は下書きに残します。"
+
+msgid "Save registered requests with Ctrl+S before handoff."
+msgstr "登録した依頼は Ctrl+S で保存後に引き継がれます。"
+
+msgid "Save resumed. Check replies, comments and pending input."
+msgstr "保存を再開しました。回答・コメント・残りの入力を確認してください。"
+
+msgid "Save to original"
+msgstr "元ファイルに保存"
+
+msgid "Save to the work file"
+msgstr "作業ファイルに保存してください"
+
+msgid "Save work (.subwork or one .srt)"
+msgstr "作業を保存 (.subwork または単一 .srt)"
+
+#, python-brace-format
+msgid "Save {value} · {value2}"
+msgstr "保存 {value} · {value2}"
+
+msgid "Save, then check targets and name."
+msgstr "保存後に対象と名前を確認してください。"
+
+msgid "Saved"
+msgstr "保存済み"
+
+msgid "Saved  ·  "
+msgstr "保存済み ·  "
+
+msgid "Saved state changed during the check. Try again."
+msgstr "確認中に保存状態が変わりました。再試行してください。"
+
+msgid "Saved version and project review criteria checked."
+msgstr "保存版と作品の確認基準を確認しました。"
+
+msgid "Saved version changed"
+msgstr "保存版変更"
+
+msgid "Saved version changed. Reopen to check."
+msgstr "保存版が変わりました。開き直して確認してください。"
+
+#, python-brace-format
+msgid "Saved version · {revision} · Cue changes {count}"
+msgstr "保存版 · {revision} · 字幕変更{count}件"
+
+msgid "Saved work · Tags do not affect approval"
+msgstr "保存済み作業 · タグは承認に影響しません"
+
+msgid "Saved · "
+msgstr "保存済み · "
+
+msgid "Saved · Ctrl+W closes the episode and releases the lock"
+msgstr "保存完了 · Ctrl+W で閉じて編集権を返却"
+
+msgid "Saved · More changes pending"
+msgstr "保存完了 · 追加変更あり"
+
+msgid "Saved · Still editing"
+msgstr "保存済み · 編集中"
+
+msgid "Saving"
+msgstr "保存中"
+
+msgid "Saving draft"
+msgstr "下書き保存中"
+
+msgid "Screen "
+msgstr "画面 "
+
+msgid "Screen evidence ID or observed/description"
+msgstr "画面根拠ID または observed/観察内容"
+
+msgid "Screen styles (comma-separated)"
+msgstr "画面スタイル（カンマ区切り）"
+
+msgid "Screen track ID"
+msgstr "画面トラックID"
+
+msgid "Screen track IDs (comma-separated)"
+msgstr "画面トラックID（カンマ区切り）"
+
+msgid "Scroll the timeline to keep the playhead visible."
+msgstr "再生位置が見えるように時間軸を自動移動します。"
+
+msgid "Scroll to the current cue during playback, keeping selection and input."
+msgstr "再生中の字幕まで一覧をスクロールします。選択と入力は保持します。"
+
+msgid "Search current track"
+msgstr "現在のトラックを検索"
+
+msgid "Seek step · ← →"
+msgstr "移動間隔 · ← →"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "Select ASS"
+msgstr "ASSを選択"
+
+msgid "Select ASS from the same edition"
+msgstr "同じ版のASSを選択"
+
+msgid "Select SRT"
+msgstr "SRTを選択"
+
+msgid "Select a base track different from the result track"
+msgstr "結果と異なる基準トラックを選択してください"
+
+msgid "Select a body or screen track"
+msgstr "本文または画面トラックを選択してください"
+
+msgid "Select a changed item"
+msgstr "変更項目を選択してください"
+
+msgid "Select a cue at the current time"
+msgstr "現在時刻の字幕を選択してください"
+
+msgid "Select a cue first."
+msgstr "先に字幕を選択してください。"
+
+msgid "Select a cue in the list first."
+msgstr "先に一覧で字幕を選択してください。"
+
+msgid "Select a local file"
+msgstr "ローカルファイルを選択してください"
+
+msgid "Select a property and a comparison cue."
+msgstr "属性と比較字幕を選択してください。"
+
+msgid "Select an insertion point"
+msgstr "挿入位置を選択してください"
+
+msgid "Select at least two"
+msgstr "2件以上選択してください"
+
+msgid "Select changed ranges between two saved versions"
+msgstr "保存した2版の変更区間が必要です"
+
+msgid "Select combined SRT"
+msgstr "統合SRTを選択"
+
+#, python-brace-format
+msgid "Select cue {number}"
+msgstr "字幕 {number} を選択"
+
+#, python-brace-format
+msgid "Select cue {n}"
+msgstr "字幕 {n} を選択"
+
+msgid "Select dialogue"
+msgstr "台詞を選択"
+
+msgid "Select dialogue within the screen interval"
+msgstr "画面表示区間内の台詞を選択してください"
+
+msgid "Select episode · "
+msgstr "エピソードを選択 · "
+
+msgid "Select exactly one cue."
+msgstr "字幕を1つだけ選択してください。"
+
+msgid "Select one cue"
+msgstr "字幕を1件選択してください"
+
+msgid "Select one cue to edit"
+msgstr "編集する字幕を1つ選択してください"
+
+msgid "Select one or more cues in the list"
+msgstr "一覧で字幕を1件以上選択してください"
+
+msgid "Select only one cue."
+msgstr "字幕を1件だけ選択してください。"
+
+msgid "Select project.toml"
+msgstr "project.toml を選択"
+
+msgid "Select reference video"
+msgstr "基準動画を選択"
+
+msgid "Select target for another review"
+msgstr "再確認の対象を選択"
+
+msgid "Select the rain/main/demo practice project."
+msgstr "練習用プロジェクト rain/main/demo を選択してください。"
+
+msgid "Select track SRT"
+msgstr "トラックのSRTを選択"
+
+msgid "Select video"
+msgstr "動画を選択"
+
+msgid "Selected changes saved."
+msgstr "選択した変更を保存しました。"
+
+msgid "Selected cue layout and SRT text…"
+msgstr "選択字幕の配置・SRT併記…"
+
+msgid "Selected cues"
+msgstr "選択字幕"
+
+msgid "Selected range"
+msgstr "選択区間"
+
+#, python-brace-format
+msgid "Selected {count} · Both lines must start with “- ”."
+msgstr "{count}件選択 · 両行を「- 」で始めてください。"
+
+msgid "Selecting"
+msgstr "選択中"
+
+msgid "Selection changed"
+msgstr "選択変更"
+
+msgid "Selection is empty"
+msgstr "選択範囲が空です"
+
+#, python-brace-format
+msgid "Selection {name} · {value} · Drag to adjust"
+msgstr "選択範囲 {name} · {value} · ドラッグで調整"
+
+#, python-brace-format
+msgid "Selection · {detail} characters per line (limit {value})"
+msgstr "選択字幕 · 1行{detail}字（基準{value}字）"
+
+#, python-brace-format
+msgid "Selection · {detail} cps (limit {value} cps)"
+msgstr "選択字幕 · {detail}字/秒（基準{value}字/秒）"
+
+msgid "Separate"
+msgstr "単独"
+
+msgid "Set allow_cross_language=true to import another language."
+msgstr "別言語の取り込みには allow_cross_language=true を指定してください。"
+
+msgid "Set language, timeline and playback padding defaults."
+msgstr "言語・時間軸・再生前後の余白の既定値を設定します。"
+
+msgid "Set range"
+msgstr "区間指定"
+
+msgid "Shadow"
+msgstr "影"
+
+msgid "Shared format name"
+msgstr "共有書式名"
+
+#, python-brace-format
+msgid "Shared style · Used by {count} cues"
+msgstr "共有スタイル · {count}件の字幕で使用中"
+
+msgid "Shift"
+msgstr "時間移動"
+
+msgid "Shift (seconds) · Negative for earlier, positive for later"
+msgstr "移動量（秒）· 負で前へ、正で後へ"
+
+msgid "Shift selected cues equally, preserving their durations."
+msgstr "選択字幕を同じ時間だけ前後に移動し、表示時間を保ちます。"
+
+msgid "Short duration"
+msgstr "短時間表示"
+
+msgid "Short text · Blank for full text"
+msgstr "短縮文 · 空欄で全文"
+
+msgid "Show 12 s"
+msgstr "12秒表示"
+
+msgid "Show 2 s"
+msgstr "2秒表示"
+
+msgid "Show 24 s"
+msgstr "24秒表示"
+
+msgid "Show 4 s"
+msgstr "4秒表示"
+
+msgid "Show 60 s"
+msgstr "60秒表示"
+
+msgid "Show 8 s"
+msgstr "8秒表示"
+
+msgid "Show all"
+msgstr "全体表示"
+
+msgid "Show as a new notice again."
+msgstr "新しいお知らせとして再表示します。"
+
+msgid "Show candidates first"
+msgstr "先に候補を表示してください"
+
+msgid "Show keyboard shortcuts · F1"
+msgstr "ショートカットを表示 · F1"
+
+msgid "Show on timeline"
+msgstr "時間軸に表示"
+
+msgid "Show one cue from first start to last end. You can edit the merged text."
+msgstr "最初の開始から最後の終了まで1件にまとめます。結合後の本文は編集できます。"
+
+msgid "Show playback and editing shortcuts. · F1"
+msgstr "再生・字幕編集のショートカットを表示します。· F1"
+
+msgid "Show previous comment and decision"
+msgstr "以前の意見と判定を表示"
+
+msgid "Show separately"
+msgstr "単独表示"
+
+msgid "Show with dialogue"
+msgstr "台詞と併記"
+
+#, python-brace-format
+msgid "Showing {count}"
+msgstr "表示 {count}件"
+
+msgid "Simplified Chinese"
+msgstr "中国語（簡体字）"
+
+#, python-brace-format
+msgid "Size for line {i} · Blank for style default"
+msgstr "{i}行目のサイズ · 空欄はスタイル既定値"
+
+msgid "Snap"
+msgstr "吸着"
+
+msgid "Snap to playhead and nearby cue edges.\nHold Alt while dragging to disable temporarily."
+msgstr "再生位置や近くの字幕境界に吸着します。\nAlt を押しながらドラッグすると一時解除します。"
+
+msgid "Snap to playhead or adjacent cues. Hold Alt to bypass."
+msgstr "再生位置や隣の時刻に吸着します。Alt で一時解除"
+
+msgid "Some changes may have been saved. "
+msgstr "一部のみ保存された可能性があります。 "
+
+msgid "Some changes may have been saved. Resume saving or keep the draft. Later edits are kept separately."
+msgstr "一部だけ保存された可能性があります。保存を再開するか下書きを保管してください。追加入力は別に残ります。"
+
+#, python-brace-format
+msgid "Some cues are shorter than {kind} {value}."
+msgstr "表示時間が{kind} {value}未満の字幕があります。"
+
+#, python-brace-format
+msgid "Some cues exceed {speed_cps} characters per second."
+msgstr "毎秒{speed_cps}文字を超える字幕があります。"
+
+msgid "Sort regardless of save state. Track and project comments appear last."
+msgstr "保存状態に関係なく並べます。トラック・作品全体のコメントは末尾に表示します。"
+
+msgid "Source language"
+msgstr "原文の言語"
+
+msgid "Source link"
+msgstr "原文リンク"
+
+msgid "Source links"
+msgstr "リンク原文"
+
+#, python-brace-format
+msgid "Source links · Added {added} · Removed {removed}"
+msgstr "原文リンク · 追加{added}件 · 解除{removed}件"
+
+msgid "Speaker"
+msgstr "話者"
+
+msgid "Speaker identification"
+msgstr "話者判定"
+
+msgid "Speaker · "
+msgstr "話者 · "
+
+msgid "Specify a new .subwork file"
+msgstr "新しい .subwork を指定してください"
+
+msgid "Specify at least one line size for shared formats"
+msgstr "共有書式には1行以上のサイズを入力してください"
+
+msgid "Specify both screen track and style"
+msgstr "画面トラックとスタイルを両方指定してください"
+
+msgid "Specify each track's role"
+msgstr "各トラックの役割を指定してください"
+
+msgid "Specify mapping or choose structural changes."
+msgstr "対応を指定するか構造変更を選択してください。"
+
+msgid "Specify only a title for standalone files"
+msgstr "単独ファイルはタイトルだけ指定してください"
+
+msgid "Specify start and end times"
+msgstr "開始と終了の時刻を指定してください"
+
+msgid "Spectrum audio · mono mixes channels, c0 and c1 select the first and second."
+msgstr "スペクトル音声 · mono は混合、c0・c1 は第1・第2チャンネルです。"
+
+msgid "Spectrum height"
+msgstr "スペクトルの高さ"
+
+msgid "Spectrum unavailable · "
+msgstr "スペクトル解析不可 · "
+
+msgid "Speech time"
+msgstr "発話時刻"
+
+#, python-brace-format
+msgid "Speech {value} – {value2}\n"
+msgstr "発話 {value} – {value2}\n"
+
+msgid "Speed"
+msgstr "再生速度"
+
+msgid "Split"
+msgstr "分割"
+
+#, python-brace-format
+msgid "Split at {value} · Before {value2} / After {value3}"
+msgstr "分割時刻 {value} · 前 {value2} / 後 {value3}"
+
+msgid "Split event"
+msgstr "分割"
+
+msgid "Split into two cues"
+msgstr "2つの字幕に分割"
+
+msgid "Split one cue into two.\nIn the preview, set the text break and the second cue's start time."
+msgstr "字幕を2つに分けます。\nプレビューで本文の分割位置と後半の開始時刻を指定します。"
+
+msgid "Standalone"
+msgstr "単独版"
+
+msgid "Standalone copy from selected result"
+msgstr "選択した結果コミットの単独作業版"
+
+msgid "Standalone video or audio differs from registered edition"
+msgstr "単独版の動画または音声が登録版と一致しません"
+
+msgid "Standalone work in episode"
+msgstr "該当エピソードの単独作業版"
+
+msgid "Standard workspace required"
+msgstr "標準の作業環境が必要です"
+
+msgid "Start"
+msgstr "開始"
+
+msgid "Start (s)"
+msgstr "開始（秒）"
+
+msgid "Start and end are in seconds. Check duration and text below."
+msgstr "開始と終了の単位は秒です。下で表示時間と本文を確認してください。"
+
+msgid "Start before end, within the video."
+msgstr "動画内で開始を終了より前にしてください。"
+
+msgid "Start of selected commit"
+msgstr "選択コミットの開始版"
+
+msgid "Start with blank subtitles. Add video and tracks later. · Ctrl+N"
+msgstr "空の字幕で開始します。動画やトラックは後から追加できます。· Ctrl+N"
+
+msgid "Start,end (ms) · Blank for default timing"
+msgstr "開始,終了 (ms) · 空欄で既定時刻"
+
+msgid "Stop"
+msgstr "停止"
+
+msgid "Stop checking and keep the current work. You cannot cancel once draft recovery begins."
+msgstr "確認を中止して現在の作業を保持します。下書きの復元開始後はキャンセルできません。"
+
+msgid "Stop loop"
+msgstr "ループ停止"
+
+msgid "Structural changes remove speech timing and require allow_drop_speech=true."
+msgstr "構造変更で発話時刻が消えます。allow_drop_speech=true が必要です。"
+
+msgid "Structure"
+msgstr "構造"
+
+msgid "Style alignment"
+msgstr "スタイル配置"
+
+msgid "Subtitle edit"
+msgstr "字幕編集"
+
+msgid "Subtitle fingerprint mismatch"
+msgstr "字幕の指紋不一致"
+
+msgid "Subtitles are hidden during the first listen"
+msgstr "初回の試聴中は字幕を隠します"
+
+msgid "Suggest wording"
+msgstr "自分で提案"
+
+msgid "Supply --media and --role for each track"
+msgstr "--media と各トラックの --role が必要です"
+
+msgid "Swap the display times of both lines."
+msgstr "2つの台詞の表示時刻を交換します。"
+
+msgid "Swap the two cues?"
+msgstr "2つの字幕を入れ替えますか？"
+
+msgid "Swap with a neighboring cue. Preview affected lines and times first."
+msgstr "隣の字幕と交換します。先に変更される台詞と時刻を表示します。"
+
+msgid "Switched editing language. Drag again to adjust timing."
+msgstr "編集言語を切り替えました。再度ドラッグして時刻を調整します。"
+
+#, python-brace-format
+msgid "Symbolic link in diagnostics · {file}"
+msgstr "診断データにシンボリックリンクがあります · {file}"
+
+msgid "Sync check"
+msgstr "同期確認"
+
+msgid "System default"
+msgstr "システム設定に従う"
+
+msgid "Tag  "
+msgstr "タグ  "
+
+msgid "Tag already exists"
+msgstr "既存のタグです"
+
+msgid "Tag result"
+msgstr "結果にタグ付け"
+
+msgid "Target"
+msgstr "対象"
+
+msgid "Target changed · Reselect cues and change the comment target"
+msgstr "対象変更 · 字幕を選び直しコメント対象を変更してください"
+
+msgid "Target changed. Cancel and save again."
+msgstr "対象が変わりました。キャンセルして再度保存してください。"
+
+msgid "Target language"
+msgstr "翻訳先の言語"
+
+msgid "Target track missing. Choose again."
+msgstr "対象トラックがありません。再指定してください"
+
+msgid "Text"
+msgstr "本文"
+
+msgid "Text collision"
+msgstr "文字の衝突"
+
+msgid "Text differs"
+msgstr "文面の差"
+
+msgid "Text must match to import only line breaks."
+msgstr "改行のみ取り込むには本文の一致が必要です。"
+
+msgid "Text to find"
+msgstr "検索する文"
+
+msgid "Text to insert"
+msgstr "挿入する文"
+
+msgid "The diagnostics folder changed"
+msgstr "診断フォルダーが変更されました"
+
+msgid "The shift goes before zero or past the end of the video."
+msgstr "移動後の字幕が動画の範囲を超えます。"
+
+msgid "The working copy will include another language. Confirm before previewing."
+msgstr "別言語の本文が作業版に入ります。同意後にプレビューしてください。"
+
+msgid "These changes directly relate to this comment."
+msgstr "この意見に直接関連付けられた変更です。"
+
+msgid "This comment is being saved"
+msgstr "このコメントは保存中です"
+
+msgid "This item only"
+msgstr "この項目のみ"
+
+msgid "This notice was written for an earlier base."
+msgstr "以前の基準版で作成されたお知らせです。"
+
+msgid "This request refers to an earlier subtitle version. Check the original range."
+msgstr "以前の字幕版への依頼です。元の質問の区間を確認してください。"
+
+msgid "Time"
+msgstr "時間"
+
+msgid "Time interval"
+msgstr "時間区間"
+
+msgid "Time range"
+msgstr "時間範囲"
+
+msgid "Timeline pixels per second"
+msgstr "タイムラインのピクセル数/秒"
+
+msgid "Timing"
+msgstr "時刻"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Toggle bookmark here"
+msgstr "現在位置のブックマークを切り替え"
+
+msgid "Track ID already registered."
+msgstr "登録済みのトラックIDです。"
+
+msgid "Track and project comments"
+msgstr "トラック・作品全体の意見"
+
+msgid "Track registered · "
+msgstr "トラック登録完了 · "
+
+msgid "Track roles in order, e.g. transcript, translation:t0, other"
+msgstr "トラック順に transcript, translation:t0, other など"
+
+#, python-brace-format
+msgid "Track {visibility} · {verb}. Keep history and locks."
+msgstr "トラック{visibility}を{verb}します。履歴とロックは保持します。"
+
+msgid "Traditional Chinese"
+msgstr "中国語（繁体字）"
+
+msgid "Transcript draft"
+msgstr "文字起こし作業版"
+
+msgid "Translation draft"
+msgstr "翻訳作業版"
+
+msgid "Translation review"
+msgstr "翻訳確認"
+
+msgid "Try again after saving finishes"
+msgstr "保存完了後に再試行してください"
+
+msgid "Two speakers"
+msgstr "二人の会話"
+
+msgid "Unapplied text · "
+msgstr "未適用の本文 · "
+
+msgid "Uncertain match"
+msgstr "対応不明"
+
+msgid "Undo addition"
+msgstr "追加取消"
+
+msgid "Undo check"
+msgstr "確認取消"
+
+msgid "Undo subtitle edit · Ctrl+Z"
+msgstr "字幕編集を元に戻す · Ctrl+Z"
+
+msgid "Unfinished comment · "
+msgstr "入力中のコメント · "
+
+msgid "Unlink"
+msgstr "解除"
+
+msgid "Unlink shared format first"
+msgstr "先に共有書式のリンクを解除してください"
+
+#, python-brace-format
+msgid "Unlink {n} cues and delete format. Each cue retains its sizes."
+msgstr "字幕{n}件のリンクを解除し書式を削除します。各字幕のサイズは維持します。"
+
+msgid "Unlock required"
+msgstr "ロック解除が必要"
+
+msgid "Unmatched"
+msgstr "対応なし"
+
+msgid "Unpin"
+msgstr "固定解除"
+
+msgid "Unregistered comments, review drafts and unfinished replies are not shared. Keeping them reserves the episode for recovery until reopened."
+msgstr "未登録のコメント、再確認の下書き、入力中の回答は共有されません。保管すると再度開くまで復元待ちになります。"
+
+msgid "Unsaved"
+msgstr "未保存"
+
+#, python-brace-format
+msgid "Unsupported ASS · {issues}"
+msgstr "未対応の ASS · {issues}"
+
+msgid "Unsupported filter"
+msgstr "未対応のフィルター"
+
+msgid "Unsupported restore manifest"
+msgstr "未対応の復元マニフェスト"
+
+msgid "Unsupported work file"
+msgstr "未対応の作業ファイル"
+
+msgid "Unused selection"
+msgstr "未使用の選択"
+
+#, python-brace-format
+msgid "Update times for {count} comment and save?\n"
+msgid_plural "Update times for {count} comments and save?\n"
+msgstr[0] "時刻が変わったコメント{count}件を更新して保存しますか？\n"
+
+msgid "Use .subwork for video, notes or multiple tracks"
+msgstr "動画・メモ・複数トラックは .subwork で保存してください"
+
+msgid "Use a path relative to the episode"
+msgstr "エピソードからの相対パスで指定してください"
+
+msgid "Use a standalone work file."
+msgstr "単独の作業ファイルを使ってください。"
+
+msgid "Use a unique ID with letters, numbers, hyphens and underscores."
+msgstr "英数字・ハイフン・下線で重複しないIDを指定してください。"
+
+msgid "Use backup JSON export for standalone notes"
+msgstr "単独メモは予備JSON書き出しを使用してください"
+
+msgid "Use lowercase Latin letters, digits and hyphens in IDs"
+msgstr "IDは英小文字・数字・ハイフンで指定してください"
+
+msgid "Use one line without tags for inline SRT annotations"
+msgstr "SRT挿入注釈はタグなしの1行にしてください"
+
+#, python-brace-format
+msgid "Use playhead as {caption} time"
+msgstr "再生位置を{caption}時刻に設定"
+
+msgid "Use project save"
+msgstr "プロジェクト保存を使ってください"
+
+msgid "Use the playhead as the end of the comment range."
+msgstr "再生位置をコメント区間の終了に設定します。"
+
+msgid "Use the playhead as the start of the comment range."
+msgstr "再生位置をコメント区間の開始に設定します。"
+
+msgid "Use the selection as the comment target."
+msgstr "選択範囲をコメントの対象にします。"
+
+msgid "Use the selection as the start and end of a new cue."
+msgstr "選択区間を新しい字幕の開始・終了に使います。"
+
+msgid "Use this order?"
+msgstr "この順序にしますか？"
+
+msgid "Use time format 00:02.320"
+msgstr "時刻は 00:02.320 形式で入力してください"
+
+msgid "Use unique format names of 1–64 characters"
+msgstr "書式名は重複なく1～64文字で指定してください"
+
+msgid "User edits"
+msgstr "ユーザーの編集"
+
+msgid "User edits and review"
+msgstr "ユーザーの編集と確認"
+
+msgid "User review"
+msgstr "ユーザーの確認"
+
+msgid "Using saved version · Remaining data kept as a copy."
+msgstr "保存版を採用 · 残りのデータはコピーに保持しました。"
+
+#, python-brace-format
+msgid "Verifying history · {current}/{total}"
+msgstr "履歴を確認中 · {current}/{total}"
+
+msgid "Version  "
+msgstr "保存版  "
+
+msgid "Version changed during save. Keep the draft and reopen."
+msgstr "保存中に版変更。下書きを保持して開き直してください。"
+
+msgid "Version changed externally."
+msgstr "外部で版が変更されました。"
+
+msgid "Version changed. Inspect the interrupted save."
+msgstr "版変更。中断した保存を確認してください。"
+
+msgid "Version changed. Reopen it."
+msgstr "版が変わりました。開き直してください。"
+
+msgid "Version or review changed during lock check. Retry."
+msgstr "編集権確認中に版かレビューが変更されました。再確認してください"
+
+msgid "Version or reviews changed while reading. Refresh."
+msgstr "読み込み中に版かレビューが変わりました。再読込してください"
+
+msgid "Vertical margin"
+msgstr "縦余白"
+
+msgid "Video missing or fingerprint mismatch. Relink from File."
+msgstr "動画がないか指紋が一致しません。ファイルから再指定してください"
+
+#, python-brace-format
+msgid "Video or audio fingerprint mismatch · {file}"
+msgstr "映像または音声の指紋が一致しません · {file}"
+
+msgid "Video order"
+msgstr "時刻順"
+
+msgid "Video subtitles"
+msgstr "動画の字幕"
+
+msgid "Video with notes can only be relinked to the same edition"
+msgstr "メモ付き動画は同じ版にのみ再接続できます"
+
+msgid "View changes"
+msgstr "変更内容を表示"
+
+msgid "View comments and results."
+msgstr "コメントと処理結果を確認します。"
+
+msgid "View comments for a project or language as a whole."
+msgstr "作品または言語全体へのコメントを確認します。"
+
+msgid "View copy"
+msgstr "コピーを表示"
+
+msgid "View copy · Copy what you need"
+msgstr "コピーを表示 · 必要な内容をコピーしてください"
+
+msgid "View shortcuts and timeline controls."
+msgstr "ショートカットと時間軸の操作方法を表示します。"
+
+msgid "View the next spectrum range without seeking."
+msgstr "再生位置を保ちスペクトルの次の区間を表示します。"
+
+msgid "View the preceding spectrum range without seeking."
+msgstr "再生位置を保ちスペクトルの前の区間を表示します。"
+
+msgid "Wait for saving to finish before adding, deleting, splitting or merging cues"
+msgstr "保存完了後に字幕の追加・削除・分割・結合ができます"
+
+msgid "Wait for saving to finish before using Save as"
+msgstr "保存完了後に名前を付けて保存してください"
+
+msgid "Waiting for another task"
+msgstr "他の作業の完了待ち"
+
+msgid "When should the cues appear?"
+msgstr "字幕をいつ表示しますか？"
+
+msgid "Where should the cue split?"
+msgstr "どこで分割しますか？"
+
+msgid "Withdrawn"
+msgstr "撤回"
+
+msgid "Withdrawn · "
+msgstr "撤回 · "
+
+msgid "Work already open"
+msgstr "既に開いている作業です"
+
+msgid "Work file changed"
+msgstr "作業ファイル変更"
+
+msgid "Work file commit"
+msgstr "作業ファイルコミット"
+
+msgid "Work file fingerprint mismatch"
+msgstr "作業ファイルの指紋不一致"
+
+msgid "Work file for another video"
+msgstr "別動画の作業ファイル"
+
+msgid "Work fingerprint mismatch"
+msgstr "作業の指紋不一致"
+
+msgid "Work name"
+msgstr "作業名"
+
+msgid "Work.subwork"
+msgstr "作業.subwork"
+
+msgid "Working copy   "
+msgstr "作業版   "
+
+msgid "Working copy changed"
+msgstr "作業版変更"
+
+msgid "Working copy changed externally. Reopen it."
+msgstr "作業版が外部で変更されました。開き直してください。"
+
+#, python-brace-format
+msgid "Working copy {name} · Cues {count} · Warnings {count3}"
+msgstr "作業版 {name} · {count}件 · 警告{count3}件"
+
+msgid "Write only what you heard in the notes."
+msgstr "聞き取れた部分だけを補足に記入してください。"
+
+msgid "You can manually edit the selected text."
+msgstr "選択項目の本文を直接修正できます。"
+
+msgid "You can undo after applying"
+msgstr "適用後に取消可能"
+
+msgid "ZIP verification failed"
+msgstr "ZIP の検証に失敗しました"
+
+msgid "Zoom 1–4000, loop padding 0–60000 ms"
+msgstr "倍率1～4000、ループ余白0～60000ms"
+
+msgid "Zoom in for finer timing."
+msgstr "時間軸を拡大し境界を詳しく見ます。"
+
+msgid "Zoom out to show twice the duration."
+msgstr "時間軸を縮小して2倍の範囲を表示します。"
+
+msgid "[Previous decision]"
+msgstr "[前回の判定記録]"
+
+#, python-brace-format
+msgid "rain/main · Notices {notices} · Answers {answers} · Unanswered {pending} · Comments {comments} · Manual patches {patches}"
+msgstr "rain/main · 通知 {notices} 件 · 回答 {answers} 件 · 未回答 {pending} 件 · コメント {comments} 件 · 手動変更 {patches} 件"
+
+msgid "s"
+msgstr "秒"
+
+#, python-brace-format
+msgid "{action} and save"
+msgstr "{action}して保存"
+
+#, python-brace-format
+msgid "{k} · Registered {revision_id}"
+msgstr "{k} 登録版 {revision_id}"
+
+#, python-brace-format
+msgid "{k} · {v}"
+msgstr "{k} {v}件"
+
+#, python-brace-format
+msgid "{lang} · Cue {number} · {value} cps"
+msgstr "{lang} 字幕{number}を選択 · {value}字/秒"
+
+#, python-brace-format
+msgid "{lang} · Selected {count}"
+msgstr "{lang} {count}件選択"
+
+#, python-brace-format
+msgid "{name} {value} → {value3} {delta} ms · Duration {value5} s"
+msgstr "{name} {value} → {value3} {delta}ms · 表示{value5}秒"
+
+#, python-brace-format
+msgid "{name} · All {count} tracks ({langs})"
+msgstr "{name} · 全{count}トラック ({langs})"
+
+#, python-brace-format
+msgid "{observation} · {start}–{end} ms · {speed} chars/s"
+msgstr "{observation} · {start}–{end} ms · {speed} 文字/秒"
+
+#, python-brace-format
+msgid "{reason}\nBase {revision}\nResponse {response_id}"
+msgstr "{reason}\n基準版 {revision}\n回答 {response_id}"
+
+#, python-brace-format
+msgid "{time} earlier"
+msgstr "{time}早める"
+
+#, python-brace-format
+msgid "{time} later"
+msgstr "{time}遅らせる"
+
+#, python-brace-format
+msgid "{title} · All {value} cues"
+msgstr "{title} · 全{value}件の字幕"
+
+#, python-brace-format
+msgid "{title} · Approvals {count}"
+msgstr "{title} {count}件の承認記録"
+
+#, python-brace-format
+msgid "{title} · Cues {count}"
+msgstr "{title} · 字幕{count}件"
+
+#, python-brace-format
+msgid "{title} · Episodes {count} · Standalone files {count3} · {value}"
+msgstr "{title} · 登録版{count}回 · 単独版{count3}件 · {value}"
+
+#, python-brace-format
+msgid "{track_id} · {language} role"
+msgstr "{track_id} · {language} の役割"
+
+#, python-brace-format
+msgid "{track} · {cue_id} · Version {value}\n{reason} · Evidence {evidence}"
+msgstr "{track} · {cue_id} · 版 {value}\n{reason} · 根拠 {evidence}"
+
+#, python-brace-format
+msgid "{value} / {count} · Ranges {count3}"
+msgstr "{value} / {count}件 · {count3}区間"
+
+#, python-brace-format
+msgid "{value} and {value2} · {value3}"
+msgstr "{value}番と{value2}番 · {value3}"
+
+#, python-brace-format
+msgid "{value} cps · "
+msgstr "{value}字/秒 · "
+
+#, python-brace-format
+msgid "{value} s"
+msgstr "{value}秒"
+
+#, python-brace-format
+msgid "{value} {value2}\n{value3} → {value4} · Saves {count} · Responses {count6} · Track details {count7}"
+msgstr "{value} {value2}\n{value3} → {value4} 保存{count}回 · 回答{count6}件 · トラック情報{count7}件"
+
+#, python-brace-format
+msgid "{value} · Base {value2} · Reason  "
+msgstr "{value} · 基準 {value2} · 提案理由  "
+
+#, python-brace-format
+msgid "{value} · {count} · Total warnings {count3}"
+msgstr "{value} {count}件 · 警告計{count3}件"
+
+#, python-brace-format
+msgid "{value} · {language} ({track_id}) / Base · {value4}\nCues {count} · New pending items {count6} · No automatic alignment\nReason · {reason}\nRegistration saves a new project version."
+msgstr "{value} · {language} ({track_id}) / 基準 · {value4}\n字幕{count}件 · 新規未処理{count6}件 · 自動対応なし\n理由 · {reason}\n登録すると新版が保存されます。"
+
+#, python-brace-format
+msgid "{value} – {value2} s · 0–8 kHz"
+msgstr "{value} – {value2}秒 · 0–8 kHz"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s"
+msgstr "{value} – {value2} · {value3}秒"
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s · {title}"
+msgstr "{value} – {value2} · {value3}秒 · {title}"
+
+msgid "· 1 track, 1 cue, 2 lines · ASS 48/36 · SRT text matches"
+msgstr "· 1 トラック、字幕 1 件、2 行 · ASS 48/36 · SRT 本文一致"
+
+msgid "· 2 linked notes · 4 ASS cues · 2 SRT dialogue cues"
+msgstr "· 注釈 2 件をリンク · ASS 字幕 4 件 · SRT 台詞 2 件"
+
+#, python-brace-format
+msgid "“{value}” shortens from {value2} to {value3}."
+msgstr "「{value}」の表示時間が{value2}から{value3}に短縮されます。"
+
+msgid "← List"
+msgstr "← 一覧"
+
+msgid "← Previous"
+msgstr "← 前へ"
+
+msgid "← → Seek by step · Shift 0.1 s · Ctrl 5 s\n, . Step one frame · Space / F7 Play or pause\nF6 Previous 2 s · F8 Play once · F9 Loop or stop\n\n↑ ↓ Previous / next cue · C Comment\nCtrl+Enter Apply text / add comment\nUse F6–F9 when editing text.\nShortcuts pause during IME composition.\n\nTime ↑ ↓ 10 ms · Shift 100 ms · Ctrl 1 ms · Alt 1 frame\nDrag to select · Space+drag to pan · Esc to clear\nF5 Check saved version · Ctrl+W Close · Ctrl+S Save\nCtrl+E Export subtitles · Ctrl+Z / Y Undo / redo"
+msgstr "← → 間隔移動 · Shift 0.1秒 · Ctrl 5秒\n, . 1フレーム移動 · Space / F7 再生・一時停止\nF6 直前2秒 · F8 1回再生 · F9 ループ・停止\n\n↑ ↓ 前後の字幕 · C コメント\nCtrl+Enter 本文適用・コメント追加\n本文入力中は F6～F9 を使用します。\n文字変換中はショートカットが無効です。\n\n時刻 ↑ ↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1フレーム\nドラッグで選択 · Space+ドラッグで移動 · Esc 解除\nF5 保存版確認 · Ctrl+W 閉じる · Ctrl+S 保存\nCtrl+E 字幕書き出し · Ctrl+Z / Y 元に戻す・やり直す"
+
+msgid "↑ Swap with previous"
+msgstr "↑ 上の字幕と交換"
+
+msgid "↓ Swap with next"
+msgstr "↓ 下の字幕と交換"
+
+msgid "↳ Go to playhead"
+msgstr "↳ 再生位置へ"
+
+msgid "− Auto"
+msgstr "− 自動"
+
+msgid "▶ At decision time"
+msgstr "▶ 判定時の時刻"
+
+msgid "▶ Play range"
+msgstr "▶ 区間試聴"
+
+msgid "✓ Follow playback"
+msgstr "✓ 再生に追従"
+
+msgid "＋ Cue"
+msgstr "＋ 字幕"
+
+msgid "＋ New cue"
+msgstr "＋ 新規字幕"
+
+msgid "＋ New cue or Ctrl+Enter to add"
+msgstr "＋ 新規字幕または Ctrl+Enter で追加"

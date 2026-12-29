@@ -1,0 +1,21 @@
+{
+  "schema": "subwork.request.v3",
+  "identity": {
+    "project_id": "harbour",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "request_id": "q1",
+  "base": {
+    "revision_id": "r00",
+    "snapshot_sha256": "a315996247069115f1e467aa0b1f4f32d35accdf2d65af193099f64c3758e3a2"
+  },
+  "mode": "playback",
+  "padding": {
+    "before_ms": 1000,
+    "after_ms": 1000
+  },
+  "items": []
+}

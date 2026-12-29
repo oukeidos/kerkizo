@@ -1,0 +1,48 @@
+{
+  "schema": "subwork.patch.v3",
+  "identity": {
+    "project_id": "harbour",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "base": {
+    "revision_id": "r1",
+    "snapshot_sha256": "3b92ff6b5ddd975ad505a58a581998e71fa61547e3e51f11740dbece33126a1c"
+  },
+  "patch_id": "p2",
+  "next_revision_id": "r2",
+  "issues": [
+    {
+      "issue_id": "case",
+      "decision": "keep",
+      "reason": "Synthetic example. Confirmed that the omission of Go. was intentional.",
+      "certainty": "confirmed",
+      "evidence": [
+        {
+          "kind": "agent",
+          "locator": "test-2"
+        }
+      ]
+    }
+  ],
+  "edits": [],
+  "link_changes": {
+    "remove": [],
+    "add": [],
+    "issue_ids": []
+  },
+  "resolutions": [
+    {
+      "track_id": "ko",
+      "cue_id": "e",
+      "flags": [
+        "coverage_changed"
+      ],
+      "issue_id": "case",
+      "action": "omit"
+    }
+  ],
+  "close": []
+}

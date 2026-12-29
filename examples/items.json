@@ -1,0 +1,10 @@
+[
+  {
+    "item_id": "rain", "kind": "translation", "prompt": "Should the first line say “It’s raining” instead of “Rain”?",
+    "cue_ids": [], "window": {"start_ms": 500, "end_ms": 1700}
+  },
+  {
+    "item_id": "tone", "kind": "translation", "prompt": "Should the second line sound casual?",
+    "cue_ids": [], "window": {"start_ms": 2000, "end_ms": 3700}
+  }
+]

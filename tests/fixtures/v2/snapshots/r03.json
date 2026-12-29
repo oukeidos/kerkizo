@@ -1,0 +1,199 @@
+{
+  "schema": "subwork.snapshot.v2",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "duration_ms": 10000,
+  "revision_id": "r03",
+  "tracks": [
+    {
+      "track_id": "ja",
+      "role": "transcript",
+      "language": "ja",
+      "cues": [
+        {
+          "cue_id": "jt1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 1900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "桃"
+            }
+          ]
+        },
+        {
+          "cue_id": "js1",
+          "display": {
+            "start_ms": 2000,
+            "end_ms": 3000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "梨"
+            }
+          ]
+        },
+        {
+          "cue_id": "j2",
+          "display": {
+            "start_ms": 3100,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "買って帰るよ。"
+            }
+          ]
+        },
+        {
+          "cue_id": "j9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "またね。"
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "srt_sha256": "a4e3d0cf9aec6e82aafd1b9b657322a67e79f3c2e61c49e75f0e387db4c11ce8"
+    },
+    {
+      "track_id": "ko",
+      "role": "translation",
+      "language": "ko",
+      "cues": [
+        {
+          "cue_id": "ks1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 1900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "배"
+            }
+          ]
+        },
+        {
+          "cue_id": "kt1",
+          "display": {
+            "start_ms": 2000,
+            "end_ms": 3000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "복숭아"
+            }
+          ]
+        },
+        {
+          "cue_id": "k2",
+          "display": {
+            "start_ms": 3100,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "사서 갈게."
+            }
+          ]
+        },
+        {
+          "cue_id": "k9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "또 봐."
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "source_track_id": "ja",
+      "srt_sha256": "4bc4388c4ac9975fac15caaaf7a9e4d8c4ebbe1a64dc1d5f6222943ac3331b97"
+    }
+  ],
+  "links": [
+    {
+      "source_ids": [
+        "j2"
+      ],
+      "target_ids": [
+        "k2"
+      ]
+    },
+    {
+      "source_ids": [
+        "j9"
+      ],
+      "target_ids": [
+        "k9"
+      ]
+    },
+    {
+      "source_ids": [
+        "js1"
+      ],
+      "target_ids": [
+        "ks1"
+      ]
+    },
+    {
+      "source_ids": [
+        "jt1"
+      ],
+      "target_ids": [
+        "kt1"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "track_id": "ko",
+      "cue_id": "ks1",
+      "flags": [
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ]
+    },
+    {
+      "track_id": "ko",
+      "cue_id": "kt1",
+      "flags": [
+        "review_required",
+        "source_changed",
+        "timing_changed"
+      ]
+    }
+  ]
+}

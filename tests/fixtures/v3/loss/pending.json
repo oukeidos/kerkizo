@@ -1,0 +1,129 @@
+{
+  "schema": "subwork.snapshot.v3",
+  "identity": {
+    "project_id": "harbour",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "duration_ms": 10000,
+  "revision_id": "r1",
+  "tracks": [
+    {
+      "track_id": "en",
+      "role": "transcript",
+      "language": "en",
+      "cues": [
+        {
+          "cue_id": "e",
+          "display": {
+            "start_ms": 0,
+            "end_ms": 3000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "Stay. Go."
+            }
+          ]
+        },
+        {
+          "cue_id": "f",
+          "display": {
+            "start_ms": 4000,
+            "end_ms": 5000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "No."
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "srt_sha256": "c4f5ca126682cfdc290f210b9dca766b51c2e1adec98c5c53a90e16d10b6506c"
+    },
+    {
+      "track_id": "ko",
+      "role": "translation",
+      "language": "ko",
+      "cues": [
+        {
+          "cue_id": "a",
+          "display": {
+            "start_ms": 0,
+            "end_ms": 1000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "있어."
+            }
+          ]
+        },
+        {
+          "cue_id": "c",
+          "display": {
+            "start_ms": 4000,
+            "end_ms": 5000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "아니."
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "source_track_id": "en",
+      "srt_sha256": "468aa25fa0f9477989b66c9e4bc94f038ed3f5e449bf6d8b59a4da4c8df87da8"
+    }
+  ],
+  "links": [
+    {
+      "source_ids": [
+        "e"
+      ],
+      "target_ids": [
+        "a"
+      ],
+      "spans": [
+        {
+          "cue_id": "e",
+          "start": 0,
+          "end": 5,
+          "quote": "Stay."
+        }
+      ]
+    },
+    {
+      "source_ids": [
+        "f"
+      ],
+      "target_ids": [
+        "c"
+      ]
+    }
+  ],
+  "pending": [
+    {
+      "track_id": "ko",
+      "cue_id": "e",
+      "flags": [
+        "coverage_changed"
+      ]
+    }
+  ],
+  "deferred": []
+}

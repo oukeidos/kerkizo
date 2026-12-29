@@ -1,0 +1,4 @@
+# The request, response, snapshot and SRT hashes cover exact file bytes.
+*.json -text
+*.srt -text
+qa.txt -text

@@ -1,0 +1,21 @@
+{
+  "schema": "subwork.receipt.v3",
+  "identity": {
+    "project_id": "harbour",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "patch_id": "p1",
+  "patch_sha256": "d6d5fd6daa0bbe66fcbd01de0f750bc6e6658e09cd710f3b74bf41c0c7a0b45b",
+  "base": {
+    "revision_id": "r00",
+    "snapshot_sha256": "a315996247069115f1e467aa0b1f4f32d35accdf2d65af193099f64c3758e3a2"
+  },
+  "result": {
+    "revision_id": "r1",
+    "snapshot_sha256": "89ea4a5a7a7f4424f1d0bf26b2507d17262a9e1d92932a83514971ea44e826ff"
+  },
+  "qa_sha256": "afdbef18d73ee8b22d021515f3172b2201710f17356404683eaec5e29583c7ec"
+}

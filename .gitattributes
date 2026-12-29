@@ -1,0 +1,3 @@
+* text=auto eol=lf
+# Fingerprints are computed from exact fixture bytes.
+tests/fixtures/** -text !eol

@@ -1,0 +1,146 @@
+{
+  "schema": "subwork.snapshot.v2",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44",
+    "audio_index": 0
+  },
+  "duration_ms": 10000,
+  "revision_id": "r07",
+  "tracks": [
+    {
+      "track_id": "ja",
+      "role": "transcript",
+      "language": "ja",
+      "cues": [
+        {
+          "cue_id": "jm1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 3000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "桃、梨"
+            }
+          ]
+        },
+        {
+          "cue_id": "j2",
+          "display": {
+            "start_ms": 3100,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "買って帰るよ。"
+            }
+          ]
+        },
+        {
+          "cue_id": "j9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "またね。"
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "srt_sha256": "3f63992569057c41fe060a80bb11f9937776a28a3c4e89a335c48e505e4e181d"
+    },
+    {
+      "track_id": "ko",
+      "role": "translation",
+      "language": "ko",
+      "cues": [
+        {
+          "cue_id": "km1",
+          "display": {
+            "start_ms": 1000,
+            "end_ms": 3000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "복숭아, 배"
+            }
+          ]
+        },
+        {
+          "cue_id": "k2",
+          "display": {
+            "start_ms": 3100,
+            "end_ms": 4900
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "사서 갈게."
+            }
+          ]
+        },
+        {
+          "cue_id": "k9",
+          "display": {
+            "start_ms": 8000,
+            "end_ms": 9000
+          },
+          "layout": "plain",
+          "lines": [
+            {
+              "text": "또 봐."
+            }
+          ]
+        }
+      ],
+      "serialization": {
+        "bom": false,
+        "newline": "lf",
+        "trailing_newlines": 1
+      },
+      "source_track_id": "ja",
+      "srt_sha256": "88d4f1708c301dad179735d29705ac12431f884d80611532609c18f8c84ee4bd"
+    }
+  ],
+  "links": [
+    {
+      "source_ids": [
+        "j2"
+      ],
+      "target_ids": [
+        "k2"
+      ]
+    },
+    {
+      "source_ids": [
+        "j9"
+      ],
+      "target_ids": [
+        "k9"
+      ]
+    },
+    {
+      "source_ids": [
+        "jm1"
+      ],
+      "target_ids": [
+        "km1"
+      ]
+    }
+  ],
+  "pending": []
+}

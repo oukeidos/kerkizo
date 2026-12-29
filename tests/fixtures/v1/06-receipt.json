@@ -1,0 +1,21 @@
+{
+  "schema": "subwork.receipt.v1",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "audio_index": 0,
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44"
+  },
+  "patch_id": "edit1",
+  "patch_sha256": "10a0f4e0d7a1d233130705af5daffceb0537420a0fc832ae71af81f62f0e404d",
+  "base": {
+    "revision_id": "rev1",
+    "snapshot_sha256": "8df559528be4b361c99039bee68643cb9b964236fb88cad1413b46264d51ad93"
+  },
+  "result": {
+    "revision_id": "rev2",
+    "snapshot_sha256": "770ead4de4cbfa1522bf3aceb368698aa8a9a95a85706926de08bba5afd6731e"
+  },
+  "qa_sha256": "dd6e344b10d2a58a1cf1ba1fa641a777df24a72941fdf3e39bbbb65eb770e9ed"
+}

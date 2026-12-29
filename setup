@@ -1,0 +1,24 @@
+#!/bin/sh
+# uv sync installs the project editable by default. GTK uses the distro Python ABI.
+set -eu
+dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+export UV_PROJECT_ENVIRONMENT="$dir/.venv"
+export PYTHONDONTWRITEBYTECODE=1
+if [ ! -e "$UV_PROJECT_ENVIRONMENT/pyvenv.cfg" ]; then
+    uv venv --python /usr/bin/python3 --system-site-packages "$UV_PROJECT_ENVIRONMENT"
+fi
+uv sync --project "$dir" --python /usr/bin/python3 --locked --inexact "$@"
+"$UV_PROJECT_ENVIRONMENT/bin/python" -B - <<'PY'
+from importlib.metadata import distribution
+from pathlib import Path
+import json
+import gi
+gi.require_version("Gtk","4.0")
+from gi.repository import Gtk
+import cairo
+import kerkizo
+info = json.loads(distribution("kerkizo").read_text("direct_url.json"))
+if not info.get("dir_info", {}).get("editable"):
+    raise SystemExit("editable install required")
+print("Kerkizo editable", Path(kerkizo.__file__).resolve(), "GTK",Gtk.get_major_version(),Gtk.get_minor_version())
+PY

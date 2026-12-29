@@ -1,0 +1,75 @@
+{
+  "schema": "subwork.response.v1",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "audio_index": 0,
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44"
+  },
+  "request_id": "ask1",
+  "request_sha256": "5fc8b810e9e05ce6c0778c3d4e99a8c05078f69082392e543ded4d634ab4cb2e",
+  "response_id": "reply1",
+  "status": "submitted",
+  "answers": [
+    {
+      "answer_id": "a1",
+      "item_id": "color",
+      "outcome": "select",
+      "option_id": "blue"
+    },
+    {
+      "answer_id": "a2",
+      "item_id": "voice",
+      "outcome": "speaker",
+      "relation": "previous"
+    },
+    {
+      "answer_id": "a3",
+      "item_id": "name",
+      "outcome": "partial",
+      "heard": "소코",
+      "memo": "The last syllable is unclear"
+    }
+  ],
+  "notes": [
+    {
+      "note_id": "n1",
+      "at_ms": 5450,
+      "cue_ids": [],
+      "category": "Omission",
+      "memo": "Short interjection",
+      "proposals": [
+        {
+          "track_id": "ko",
+          "display": {
+            "start_ms": 5100,
+            "end_ms": 5800
+          },
+          "text": "앗!"
+        }
+      ],
+      "check_tracks": [
+        "ja"
+      ]
+    },
+    {
+      "note_id": "n2",
+      "at_ms": 3410,
+      "cue_ids": [
+        "k2"
+      ],
+      "category": "Speaker",
+      "memo": "Two speakers take turns."
+    },
+    {
+      "note_id": "n3",
+      "at_ms": 3480,
+      "cue_ids": [
+        "k2"
+      ],
+      "category": "Translation",
+      "memo": "Please keep the tone."
+    }
+  ]
+}

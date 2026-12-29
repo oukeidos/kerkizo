@@ -1,0 +1,4492 @@
+msgid ""
+msgstr "Content-Type: text/plain; charset=UTF-8\n"
+
+#, python-brace-format
+msgid "\nMappings {count}\n"
+msgstr ""
+
+msgid "   Below minimum duration"
+msgstr ""
+
+#, python-brace-format
+msgid "   Cues {value} · Responses {value2}"
+msgstr ""
+
+msgid "   Short"
+msgstr ""
+
+msgid "   Too fast"
+msgstr ""
+
+msgid "   · Linked cues"
+msgstr ""
+
+msgid "  No current linked cues"
+msgstr ""
+
+msgid "  · Registered"
+msgstr ""
+
+#, python-brace-format
+msgid " and {value} more"
+msgstr ""
+
+msgid " back · ←"
+msgstr ""
+
+msgid " comparison · No automatic changes"
+msgstr ""
+
+msgid " forward · →"
+msgstr ""
+
+msgid " locked"
+msgstr ""
+
+msgid " time · 00:02.320"
+msgstr ""
+
+#, python-brace-format
+msgid " · Comments {notes}"
+msgstr ""
+
+#, python-brace-format
+msgid " · New results {unseen}"
+msgstr ""
+
+msgid " · New subtitle version"
+msgstr ""
+
+msgid " · Notes changed"
+msgstr ""
+
+msgid " · Output settings changed"
+msgstr ""
+
+msgid " · Record again after editing."
+msgstr ""
+
+msgid " · Shortened "
+msgstr ""
+
+msgid " · Unfinished input kept in drafts"
+msgstr ""
+
+#, python-brace-format
+msgid " · Unsaved {count}"
+msgstr ""
+
+msgid "--episode requires --project"
+msgstr ""
+
+msgid "0.1 s"
+msgstr ""
+
+msgid "0.5 s"
+msgstr ""
+
+msgid "0–8 kHz · Drag edges or move cues"
+msgstr ""
+
+msgid "1 frame"
+msgstr ""
+
+msgid "1 s"
+msgstr ""
+
+msgid "10 s"
+msgstr ""
+
+msgid "2 s"
+msgstr ""
+
+msgid "5 s"
+msgstr ""
+
+msgid "A command is required"
+msgstr ""
+
+msgid "ASS 5+1 · SRT 5 · 1 introduction · Original fingerprint matches"
+msgstr ""
+
+msgid "ASS bounds check failed · "
+msgstr ""
+
+msgid "ASS exceeds the 4 MiB limit"
+msgstr ""
+
+msgid "ASS font size  "
+msgstr ""
+
+msgid "ASS layout and style"
+msgstr ""
+
+msgid "ASS only"
+msgstr ""
+
+msgid "ASS position · "
+msgstr ""
+
+msgid "ASS positioning · Show collisions"
+msgstr ""
+
+msgid "ASS sizes and line count differ · "
+msgstr ""
+
+msgid "ASS · Compare source"
+msgstr ""
+
+msgid "Accept"
+msgstr ""
+
+msgid "Accept remaining"
+msgstr ""
+
+msgid "Accept structure"
+msgstr ""
+
+msgid "Accepting another language requires consent."
+msgstr ""
+
+msgid "Action"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active comments"
+msgstr ""
+
+msgid "Add"
+msgstr ""
+
+msgid "Add and manage tracks"
+msgstr ""
+
+msgid "Add another track to compare first."
+msgstr ""
+
+msgid "Add cue"
+msgstr ""
+
+msgid "Add empty track"
+msgstr ""
+
+msgid "Add or cancel the unfinished comment first"
+msgstr ""
+
+msgid "Add the new cue or undo"
+msgstr ""
+
+msgid "Add track"
+msgstr ""
+
+#, python-brace-format
+msgid "Add {step} ms to the shift."
+msgstr ""
+
+msgid "Add, duplicate or archive tracks…"
+msgstr ""
+
+msgid "Additional comment"
+msgstr ""
+
+msgid "Adjust playback padding and spectrum height."
+msgstr ""
+
+msgid "Adjust touching cue edges together.\nMoving one end moves the next start too."
+msgstr ""
+
+msgid "Adjust touching edges of adjacent cues together"
+msgstr ""
+
+#, python-brace-format
+msgid "Adjust {name} · Current {value}\nDrag to adjust · Shift for new range · Alt disables snapping"
+msgstr ""
+
+msgid "Adopt copy"
+msgstr ""
+
+msgid "Adopt review copy"
+msgstr ""
+
+msgid "Adopt selected properties from the comparison"
+msgstr ""
+
+msgid "Advanced · Export registered drafts (JSON)…"
+msgstr ""
+
+msgid "After"
+msgstr ""
+
+msgid "After a manual edit, apply and save it, then check with --edited."
+msgstr ""
+
+msgid "After adding"
+msgstr ""
+
+msgid "After change"
+msgstr ""
+
+msgid "After editing"
+msgstr ""
+
+msgid "After merge"
+msgstr ""
+
+msgid "After merging"
+msgstr ""
+
+msgid "After saving"
+msgstr ""
+
+msgid "After shifting"
+msgstr ""
+
+msgid "After split"
+msgstr ""
+
+msgid "After splitting"
+msgstr ""
+
+msgid "Afterwards"
+msgstr ""
+
+msgid "Agent"
+msgstr ""
+
+msgid "Agent decision ·   "
+msgstr ""
+
+#, python-brace-format
+msgid "Agent saves {count} · Latest {value}"
+msgstr ""
+
+msgid "Agent ·  "
+msgstr ""
+
+#, python-brace-format
+msgid "Agent · Pending {pending}"
+msgstr ""
+
+msgid "Alignment 1–9 · Blank for style"
+msgstr ""
+
+msgid "All changes"
+msgstr ""
+
+#, python-brace-format
+msgid "All changes saved together · {count}"
+msgstr ""
+
+msgid "All choices take effect only with Apply and save in the confirmation window."
+msgstr ""
+
+msgid "All records"
+msgstr ""
+
+msgid "All subtitle changes in that save."
+msgstr ""
+
+msgid "All targets"
+msgstr ""
+
+msgid "All tracks"
+msgstr ""
+
+msgid "Allow changes to a manually edited cue?"
+msgstr ""
+
+msgid "Allow speech time removal or choose Display only."
+msgstr ""
+
+#, python-brace-format
+msgid "Allow text from another language · {b} → {a} (not needed for timing only)"
+msgstr ""
+
+msgid "Already applied"
+msgstr ""
+
+msgid "An ASS replay record is required"
+msgstr ""
+
+msgid "Annotation position or cue timing changed"
+msgstr ""
+
+msgid "Another editor holds the lock. Save and close the episode or run finish."
+msgstr ""
+
+msgid "Another item has a draft. Register or cancel it in Follow-up draft."
+msgstr ""
+
+msgid "Another operation is running. Try again shortly."
+msgstr ""
+
+msgid "Another response arrived. Check the review first."
+msgstr ""
+
+msgid "Answer only the first question and save the project."
+msgstr ""
+
+msgid "Answered"
+msgstr ""
+
+#, python-brace-format
+msgid "Applied at · {tid} · Count {count} · {value}"
+msgstr ""
+
+msgid "Applied · "
+msgstr ""
+
+msgid "Apply"
+msgstr ""
+
+msgid "Apply and save"
+msgstr ""
+
+msgid "Apply edits"
+msgstr ""
+
+msgid "Apply or undo pending changes first."
+msgstr ""
+
+msgid "Apply or undo text and timing edits"
+msgstr ""
+
+msgid "Apply or undo the cue changes first."
+msgstr ""
+
+msgid "Apply or undo the cue in progress."
+msgstr ""
+
+msgid "Apply or undo the text draft"
+msgstr ""
+
+msgid "Apply or undo the text draft first"
+msgstr ""
+
+msgid "Apply settings"
+msgstr ""
+
+msgid "Apply text and choose an empty folder"
+msgstr ""
+
+msgid "Apply text or save, then retry"
+msgstr ""
+
+msgid "Apply the changes shown."
+msgstr ""
+
+msgid "Apply the text and specify a language in standalone mode"
+msgstr ""
+
+msgid "Apply the text draft"
+msgstr ""
+
+msgid "Apply the text in standalone mode first"
+msgstr ""
+
+msgid "Apply this preview. Undo with Ctrl+Z."
+msgstr ""
+
+msgid "Apply verified mapping"
+msgstr ""
+
+msgid "Archive"
+msgstr ""
+
+msgid "Archive folder"
+msgstr ""
+
+msgid "Archive on this computer. Pending decisions are kept."
+msgstr ""
+
+msgid "Archived track"
+msgstr ""
+
+msgid "Archived · "
+msgstr ""
+
+msgid "Archiving keeps review history and locks."
+msgstr ""
+
+msgid "At screen edge, outside screen or invisible"
+msgstr ""
+
+msgid "Attach a video first"
+msgstr ""
+
+msgid "Attach the reference video from the File menu first"
+msgstr ""
+
+msgid "Attach video"
+msgstr ""
+
+msgid "Audio index (from 0)"
+msgstr ""
+
+#, python-brace-format
+msgid "Audio {index}"
+msgstr ""
+
+msgid "Auto-format selected two-line dialogue"
+msgstr ""
+
+msgid "Auto-locked"
+msgstr ""
+
+msgid "Automatic base starts at opening this episode or the last manual commit."
+msgstr ""
+
+msgid "Awaiting review"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Back to list"
+msgstr ""
+
+msgid "Base"
+msgstr ""
+
+msgid "Base changed"
+msgstr ""
+
+msgid "Base changed · Previous draft kept "
+msgstr ""
+
+msgid "Base changed. Compare the draft."
+msgstr ""
+
+msgid "Base changed. Draft kept. Open the latest version to check the copy."
+msgstr ""
+
+msgid "Base mismatch"
+msgstr ""
+
+msgid "Base transcript"
+msgstr ""
+
+msgid "Base version "
+msgstr ""
+
+msgid "Base version changed"
+msgstr ""
+
+#, python-brace-format
+msgid "Batch {count} / {count2} recorded · Ctrl+S saves recorded replies only."
+msgstr ""
+
+msgid "Before"
+msgstr ""
+
+msgid "Before change"
+msgstr ""
+
+msgid "Before correction"
+msgstr ""
+
+msgid "Before correction · "
+msgstr ""
+
+msgid "Before merge"
+msgstr ""
+
+msgid "Before split"
+msgstr ""
+
+msgid "Blank lines can only be saved in drafts"
+msgstr ""
+
+msgid "Blind listening"
+msgstr ""
+
+msgid "Blind listening active. Reveal candidates before adjusting cues."
+msgstr ""
+
+msgid "Blind listening · Listen to the original audio first"
+msgstr ""
+
+msgid "Blind listening · Reveal candidates to edit or compare."
+msgstr ""
+
+msgid "Body track ID"
+msgstr ""
+
+#, python-brace-format
+msgid "Body {body} · Screen {screen} · SRT matches {merged}"
+msgstr ""
+
+msgid "Bold (-1 or 0)"
+msgstr ""
+
+#, python-brace-format
+msgid "Bookmarks · {count}"
+msgstr ""
+
+msgid "Both"
+msgstr ""
+
+msgid "Both languages"
+msgstr ""
+
+msgid "Busy. Keep the draft and save again."
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Cancel input"
+msgstr ""
+
+msgid "Cancel target changes and restore the previous target."
+msgstr ""
+
+msgid "Cancel the comment in progress. · Esc"
+msgstr ""
+
+msgid "Cancel without applying changes."
+msgstr ""
+
+msgid "Canceled draft input for this item only."
+msgstr ""
+
+msgid "Canceling check…"
+msgstr ""
+
+msgid "Candidate"
+msgstr ""
+
+#, python-brace-format
+msgid "Candidate {value}"
+msgstr ""
+
+msgid "Cannot combine --unit with standalone input"
+msgstr ""
+
+msgid "Cannot combine a path with input options"
+msgstr ""
+
+msgid "Cannot combine project and standalone input"
+msgstr ""
+
+msgid "Cannot determine frame rate."
+msgstr ""
+
+msgid "Cannot isolate changes for this target. Check all changes."
+msgstr ""
+
+msgid "Cannot load ASS bounds checker · "
+msgstr ""
+
+msgid "Cannot read copy · "
+msgstr ""
+
+msgid "Cannot read notices · "
+msgstr ""
+
+msgid "Cannot read the unit. Check the path printed at the start of the exercise."
+msgstr ""
+
+msgid "Cannot save to a symbolic link"
+msgstr ""
+
+msgid "Cannot verify unfinished input from the older version."
+msgstr ""
+
+msgid "Change"
+msgstr ""
+
+msgid "Change target"
+msgstr ""
+
+msgid "Change the comment target or register the comment first."
+msgstr ""
+
+msgid "Changed"
+msgstr ""
+
+msgid "Changed during project commit"
+msgstr ""
+
+msgid "Changes by save"
+msgstr ""
+
+#, python-brace-format
+msgid "Changes {count} · Ranges {count2}"
+msgstr ""
+
+msgid "Changing"
+msgstr ""
+
+msgid "Check"
+msgstr ""
+
+msgid "Check again"
+msgstr ""
+
+msgid "Check and next"
+msgstr ""
+
+msgid "Check audio index"
+msgstr ""
+
+msgid "Check changes to line formats or inline text"
+msgstr ""
+
+msgid "Check comment time"
+msgstr ""
+
+msgid "Check commit revert scope"
+msgstr ""
+
+msgid "Check comparison base order"
+msgstr ""
+
+msgid "Check comparison order"
+msgstr ""
+
+msgid "Check complete"
+msgstr ""
+
+msgid "Check complete · Finishing up"
+msgstr ""
+
+msgid "Check conversion choice "
+msgstr ""
+
+#, python-brace-format
+msgid "Check conversion mapping · {field} · {options}"
+msgstr ""
+
+msgid "Check conversion tracks"
+msgstr ""
+
+msgid "Check current edits and comments and press Ctrl+S. Unfinished notes are kept."
+msgstr ""
+
+msgid "Check differences for each line"
+msgstr ""
+
+msgid "Check display and reading speed. Convert two-line dashes only if output stays identical."
+msgstr ""
+
+msgid "Check editable ASS range"
+msgstr ""
+
+msgid "Check format links and individual sizes"
+msgstr ""
+
+msgid "Check how deletion affects selected cues and links before deleting."
+msgstr ""
+
+msgid "Check inline SRT annotation target and evidence"
+msgstr ""
+
+msgid "Check later order changes"
+msgstr ""
+
+msgid "Check line format"
+msgstr ""
+
+msgid "Check line format changes"
+msgstr ""
+
+msgid "Check line format name"
+msgstr ""
+
+msgid "Check lock target"
+msgstr ""
+
+msgid "Check mapping"
+msgstr ""
+
+msgid "Check new files from the interrupted older save. Inspect history before recovery."
+msgstr ""
+
+msgid "Check or Ctrl+click at least two cues."
+msgstr ""
+
+msgid "Check or change line, language and range"
+msgstr ""
+
+msgid "Check order and timing after the swap."
+msgstr ""
+
+msgid "Check output removal with reverse on the last edit"
+msgstr ""
+
+msgid "Check output settings again"
+msgstr ""
+
+msgid "Check playback state"
+msgstr ""
+
+msgid "Check project and episode"
+msgstr ""
+
+msgid "Check range"
+msgstr ""
+
+msgid "Check restore target or property"
+msgstr ""
+
+msgid "Check result"
+msgstr ""
+
+msgid "Check save status and blind listening, then retry."
+msgstr ""
+
+msgid "Check saved version and review base"
+msgstr ""
+
+msgid "Check screen track"
+msgstr ""
+
+msgid "Check settings or two-track copy"
+msgstr ""
+
+msgid "Check speaker layout first."
+msgstr ""
+
+msgid "Check standalone file"
+msgstr ""
+
+msgid "Check start < end ≤ video length"
+msgstr ""
+
+msgid "Check targets"
+msgstr ""
+
+#, python-brace-format
+msgid "Check targets of {notes} linked comments. Their contents are kept."
+msgstr ""
+
+msgid "Check template links"
+msgstr ""
+
+msgid "Check text cursor and split time"
+msgstr ""
+
+msgid "Check that only the second cue on the en track was edited as instructed."
+msgstr ""
+
+msgid "Check the comparison track ID"
+msgstr ""
+
+msgid "Check the dialogue or range referenced by this comment."
+msgstr ""
+
+msgid "Check the interrupted save first."
+msgstr ""
+
+msgid "Check the list before committing. Current episode versions are kept."
+msgstr ""
+
+msgid "Check the new format name"
+msgstr ""
+
+msgid "Check the path printed at the start of the exercise."
+msgstr ""
+
+msgid "Check the review request again."
+msgstr ""
+
+msgid "Check the selection and compare again. To revert, select a commit as the result."
+msgstr ""
+
+msgid "Check the text"
+msgstr ""
+
+msgid "Check the working copy"
+msgstr ""
+
+msgid "Check this result and move to the next unchecked comment. Find it again in All records."
+msgstr ""
+
+msgid "Check time · Example 00:02.320"
+msgstr ""
+
+msgid "Check timing"
+msgstr ""
+
+msgid "Check track restoration in the CLI first"
+msgstr ""
+
+msgid "Check work name"
+msgstr ""
+
+msgid "Check your selection"
+msgstr ""
+
+msgid "Checked decisions"
+msgstr ""
+
+msgid "Checked · "
+msgstr ""
+
+msgid "Checked · View again in All records."
+msgstr ""
+
+msgid "Checking current version and cues"
+msgstr ""
+
+msgid "Checking files"
+msgstr ""
+
+#, python-brace-format
+msgid "Checking fingerprint · {percent}%"
+msgstr ""
+
+msgid "Checking for version and review changes"
+msgstr ""
+
+#, python-brace-format
+msgid "Checking history · Checked {count}"
+msgstr ""
+
+msgid "Checking input files"
+msgstr ""
+
+msgid "Checking media duration and audio tracks"
+msgstr ""
+
+msgid "Checking project and input"
+msgstr ""
+
+msgid "Checking received proposals."
+msgstr ""
+
+msgid "Checking recent work…"
+msgstr ""
+
+msgid "Checking requests and replies"
+msgstr ""
+
+#, python-brace-format
+msgid "Checking reviews · Checked {count}"
+msgstr ""
+
+msgid "Checking versions and fingerprints…"
+msgstr ""
+
+msgid "Chinese"
+msgstr ""
+
+msgid "Choose SRT and ASS output settings in File first"
+msgstr ""
+
+msgid "Choose a .subwork file inside this episode"
+msgstr ""
+
+msgid "Choose a candidate"
+msgstr ""
+
+msgid "Choose a candidate and select Find differences."
+msgstr ""
+
+msgid "Choose a comment target"
+msgstr ""
+
+msgid "Choose a comparison track and select Find differences."
+msgstr ""
+
+msgid "Choose a cue"
+msgstr ""
+
+msgid "Choose a file outside the episode. Use exports for renders inside it."
+msgstr ""
+
+msgid "Choose a language track"
+msgstr ""
+
+msgid "Choose a new .subwork path"
+msgstr ""
+
+msgid "Choose a new path for standalone v2"
+msgstr ""
+
+msgid "Choose a project.toml file"
+msgstr ""
+
+msgid "Choose a reference video to register a new project."
+msgstr ""
+
+msgid "Choose a split with text on both sides."
+msgstr ""
+
+msgid "Choose an SRT or ASS file"
+msgstr ""
+
+msgid "Choose an answer or put it on hold"
+msgstr ""
+
+msgid "Choose an empty folder"
+msgstr ""
+
+#, python-brace-format
+msgid "Choose an interface language · {options}"
+msgstr ""
+
+msgid "Choose dialogue contained in the on-screen interval."
+msgstr ""
+
+msgid "Choose display to retain speech timing. Removal requires allow_drop_speech=true."
+msgstr ""
+
+msgid "Choose from the revealed candidates."
+msgstr ""
+
+msgid "Choose if no candidate fits."
+msgstr ""
+
+msgid "Choose insertion point"
+msgstr ""
+
+msgid "Choose language"
+msgstr ""
+
+msgid "Choose plain cues with both lines starting with “- ”."
+msgstr ""
+
+msgid "Choose the duration shown in the spectrum."
+msgstr ""
+
+msgid "Choose the project's project.toml, then an episode."
+msgstr ""
+
+msgid "Choose the version manually after structural changes"
+msgstr ""
+
+msgid "Choose two tracks to compare"
+msgstr ""
+
+msgid "Choose workspace.toml"
+msgstr ""
+
+msgid "Choose workspace.toml for registration"
+msgstr ""
+
+msgid "Circular reference"
+msgstr ""
+
+msgid "Clear only this item's draft selection and notes and return to its last record."
+msgstr ""
+
+msgid "Clear range · Esc"
+msgstr ""
+
+msgid "Clear scope · Show all rounds"
+msgstr ""
+
+msgid "Click list or timeline · Ctrl to add, Shift for range"
+msgstr ""
+
+msgid "Click or drag to seek."
+msgstr ""
+
+msgid "Click or use arrow keys to split the text. Adjust the time with the slider."
+msgstr ""
+
+msgid "Click to seek · Drag to select · Shift for new range · Middle button or Space to pan · Wheel to zoom"
+msgstr ""
+
+msgid "Click to switch editing language, then drag to adjust."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Close after saving finishes"
+msgstr ""
+
+msgid "Close draft"
+msgstr ""
+
+msgid "Close episode and release lock"
+msgstr ""
+
+msgid "Close the change preview first"
+msgstr ""
+
+msgid "Close this window."
+msgstr ""
+
+msgid "Close work"
+msgstr ""
+
+msgid "Color &HAABBGGRR"
+msgstr ""
+
+msgid "Combined"
+msgstr ""
+
+msgid "Combined SRT and split text differ · "
+msgstr ""
+
+msgid "Comment and review markers on spectrum and timeline"
+msgstr ""
+
+msgid "Comment target · Selected dialogue, range, position, language or entire project"
+msgstr ""
+
+msgid "Comments"
+msgstr ""
+
+msgid "Comments outside filter"
+msgstr ""
+
+#, python-brace-format
+msgid "Comments {count} · "
+msgstr ""
+
+#, python-brace-format
+msgid "Comments · {count}"
+msgstr ""
+
+msgid "Commit"
+msgstr ""
+
+#, python-brace-format
+msgid "Commit failed. Saved work is safe. Close again to skip the commit. {exc}"
+msgstr ""
+
+msgid "Commit history and review"
+msgstr ""
+
+msgid "Commit history and review…"
+msgstr ""
+
+msgid "Commit through current version"
+msgstr ""
+
+msgid "Compare ASS lines"
+msgstr ""
+
+msgid "Compare a conflict copy with current cues, comments and replies."
+msgstr ""
+
+msgid "Compare again"
+msgstr ""
+
+msgid "Compare changes"
+msgstr ""
+
+msgid "Compare combined SRT and split copy"
+msgstr ""
+
+msgid "Compare same track"
+msgstr ""
+
+msgid "Compare this target first. See other edits from the same save under All changes."
+msgstr ""
+
+msgid "Compare tracks"
+msgstr ""
+
+msgid "Compare tracks…"
+msgstr ""
+
+#, python-brace-format
+msgid "Comparing edits · {current}/{total}"
+msgstr ""
+
+msgid "Comparing file metadata and fingerprint samples"
+msgstr ""
+
+msgid "Comparing registered version and specification"
+msgstr ""
+
+msgid "Comparison candidate"
+msgstr ""
+
+msgid "Comparison cue"
+msgstr ""
+
+msgid "Comparison track ID (linked source first)"
+msgstr ""
+
+msgid "Concurrent source"
+msgstr ""
+
+msgid "Confirm"
+msgstr ""
+
+msgid "Confirm as is"
+msgstr ""
+
+msgid "Confirm changes"
+msgstr ""
+
+msgid "Confirm target"
+msgstr ""
+
+msgid "Confirm the target change first"
+msgstr ""
+
+msgid "Conflict copy "
+msgstr ""
+
+msgid "Conflicts with a manual edit. Provide verified evidence and a reason. ask UNIT --conflicts PATCH"
+msgstr ""
+
+msgid "Conflicts with later changes"
+msgstr ""
+
+msgid "Consecutive saves by one editor. This may differ from the number of handoffs."
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Conversion stopped because output changed"
+msgstr ""
+
+msgid "Convert to new project…"
+msgstr ""
+
+msgid "Copy comments kept separately"
+msgstr ""
+
+msgid "Copy only sizes from a cue with the same line count"
+msgstr ""
+
+msgid "Copy original unchanged…"
+msgstr ""
+
+msgid "Copy to new file"
+msgstr ""
+
+msgid "Correct"
+msgstr ""
+
+msgid "Correct manually"
+msgstr ""
+
+msgid "Could not log additional input for recovery"
+msgstr ""
+
+msgid "Could not refresh video subtitles · "
+msgstr ""
+
+msgid "Could not release lock · "
+msgstr ""
+
+#, python-brace-format
+msgid "Could not save diagnostics. Temporary folder retained · {path}"
+msgstr ""
+
+msgid "Could not save position"
+msgstr ""
+
+msgid "Could not save recent work · "
+msgstr ""
+
+msgid "Create a cue"
+msgstr ""
+
+msgid "Create a cue at the playhead and review its timing and text."
+msgstr ""
+
+msgid "Create a new workspace for subtitle projects."
+msgstr ""
+
+msgid "Criteria changed. Select Compare again."
+msgstr ""
+
+msgid "Ctrl+Enter Apply · Ctrl+S Save · mm:ss.mmm · ↑↓ 10ms · Shift 100ms · Ctrl 1ms · Alt 1 frame"
+msgstr ""
+
+msgid "Ctrl+Enter applies the text. Select Review changes to preview."
+msgstr ""
+
+msgid "Ctrl+Enter to register · Esc to cancel"
+msgstr ""
+
+msgid "Ctrl+S only saves. Check unfinished input and close with Ctrl+W to release the lock."
+msgstr ""
+
+msgid "Ctrl+click toggles · Shift+click selects range · Drag to move together"
+msgstr ""
+
+msgid "Cue changed · Draft saved · Undo available"
+msgstr ""
+
+msgid "Cue changed · Undo available"
+msgstr ""
+
+msgid "Cue deleted later"
+msgstr ""
+
+msgid "Cue lock changed"
+msgstr ""
+
+msgid "Cue outside video"
+msgstr ""
+
+msgid "Cue playback padding (ms)"
+msgstr ""
+
+msgid "Cue protection"
+msgstr ""
+
+#, python-brace-format
+msgid "Cue {value} → {i}"
+msgstr ""
+
+msgid "Cues"
+msgstr ""
+
+msgid "Cues to delete"
+msgstr ""
+
+#, python-brace-format
+msgid "Cues · {count}"
+msgstr ""
+
+#, python-brace-format
+msgid "Cues · {cues} · Changes in plan · {changes}"
+msgstr ""
+
+msgid "Current"
+msgstr ""
+
+#, python-brace-format
+msgid "Current candidate {i}"
+msgstr ""
+
+msgid "Current cue"
+msgstr ""
+
+msgid "Current line"
+msgstr ""
+
+msgid "Current location"
+msgstr ""
+
+msgid "Current order"
+msgstr ""
+
+msgid "Current position"
+msgstr ""
+
+msgid "Current saved version"
+msgstr ""
+
+msgid "Current target · "
+msgstr ""
+
+msgid "Current work"
+msgstr ""
+
+#, python-brace-format
+msgid "Current {current}\nProposed {proposed}"
+msgstr ""
+
+msgid "Current · "
+msgstr ""
+
+msgid "Decision"
+msgstr ""
+
+msgid "Decision and changes"
+msgstr ""
+
+msgid "Decision patch · "
+msgstr ""
+
+msgid "Decision record missing. Reopen the episode."
+msgstr ""
+
+msgid "Decision · "
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Default style size"
+msgstr ""
+
+msgid "Default subtitle language"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Delete only the cues below in this track. Keep other tracks and video."
+msgstr ""
+
+msgid "Delete shared format"
+msgstr ""
+
+msgid "Delete this comment?\n"
+msgstr ""
+
+#, python-brace-format
+msgid "Delete {n}"
+msgstr ""
+
+#, python-brace-format
+msgid "Delete {n} cue?"
+msgid_plural "Delete {n} cues?"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Deleted or split"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Detected version or review changes outside the interrupted save."
+msgstr ""
+
+msgid "Dialogue"
+msgstr ""
+
+msgid "Dialogue format (same display)"
+msgstr ""
+
+msgid "Dialogue or screen text changed. Check the dialogue and insertion point."
+msgstr ""
+
+msgid "Dialogue requires two lines"
+msgstr ""
+
+msgid "Diff summary"
+msgstr ""
+
+msgid "Different edition, links or combined SRT"
+msgstr ""
+
+msgid "Different editions"
+msgstr ""
+
+msgid "Different segmentation. Choose Structure or specify individual mappings."
+msgstr ""
+
+msgid "Different speaker"
+msgstr ""
+
+msgid "Different video"
+msgstr ""
+
+msgid "Discard additional comments. Closing the window keeps a follow-up draft."
+msgstr ""
+
+msgid "Discard current draft"
+msgstr ""
+
+msgid "Discard unsaved input"
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Display and speech"
+msgstr ""
+
+msgid "Display duration"
+msgstr ""
+
+msgid "Display name (optional)"
+msgstr ""
+
+msgid "Display only"
+msgstr ""
+
+msgid "Display order also changes. "
+msgstr ""
+
+msgid "Display time"
+msgstr ""
+
+msgid "Don't save"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "Draft and local recovery record differ."
+msgstr ""
+
+msgid "Draft autosaved"
+msgstr ""
+
+msgid "Draft base differs from current saved version."
+msgstr ""
+
+msgid "Draft changed in another window · Copy "
+msgstr ""
+
+#, python-brace-format
+msgid "Draft reply · {key} · {value}"
+msgstr ""
+
+msgid "Draft restored"
+msgstr ""
+
+msgid "Draft save failed"
+msgstr ""
+
+msgid "Draft save failed · Project save stopped"
+msgstr ""
+
+msgid "Drafting"
+msgstr ""
+
+msgid "Drag horizontally to pan."
+msgstr ""
+
+msgid "Drag on the spectrum or mark start and end."
+msgstr ""
+
+msgid "Drag selected cue to reposition"
+msgstr ""
+
+msgid "Drop a video with SRT or ASS subtitles, or a saved work file."
+msgstr ""
+
+msgid "Drop one video with SRT or ASS files, or a single work file"
+msgstr ""
+
+msgid "Duplicate ID"
+msgstr ""
+
+msgid "Duplicate SRT annotation · "
+msgstr ""
+
+msgid "Duplicate body text"
+msgstr ""
+
+msgid "Duplicate screen text"
+msgstr ""
+
+msgid "Duplicate track"
+msgstr ""
+
+#, python-brace-format
+msgid "Earlier work · {value}"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Edit an unsaved comment in the input field."
+msgstr ""
+
+msgid "Edit at playhead"
+msgstr ""
+
+msgid "Edit cue text"
+msgstr ""
+
+msgid "Edit shared format"
+msgstr ""
+
+msgid "Edit text"
+msgstr ""
+
+msgid "Edit text or display time."
+msgstr ""
+
+msgid "Edit the old two-speaker format and save again."
+msgstr ""
+
+msgid "Edit this text manually. Keep the original line count and speakers."
+msgstr ""
+
+msgid "Edited manually"
+msgstr ""
+
+msgid "Editing"
+msgstr ""
+
+msgid "Editing language"
+msgstr ""
+
+msgid "Editing lock changed. Check the latest version and lock."
+msgstr ""
+
+msgid "Edition ID"
+msgstr ""
+
+msgid "Edition mismatch"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Edits changed. Cancel and reopen."
+msgstr ""
+
+msgid "Empty Spanish track added. Both original outputs and fingerprints match."
+msgstr ""
+
+msgid "Empty range · Enter text and add"
+msgstr ""
+
+msgid "Empty screen text track required"
+msgstr ""
+
+msgid "Empty work file"
+msgstr ""
+
+msgid "End"
+msgstr ""
+
+msgid "End (s)"
+msgstr ""
+
+msgid "End must be later than start."
+msgstr ""
+
+msgid "English"
+msgstr ""
+
+msgid "English SRT registered, reviewed and finalized"
+msgstr ""
+
+msgid "Enlarge video"
+msgstr ""
+
+msgid "Ensure the entire cue fits within the annotation interval"
+msgstr ""
+
+msgid "Enter a comment and check the target.\n"
+msgstr ""
+
+msgid "Enter a comment below the video and press Ctrl+Enter."
+msgstr ""
+
+msgid "Enter a note"
+msgstr ""
+
+msgid "Enter a review reason"
+msgstr ""
+
+msgid "Enter a review reason first."
+msgstr ""
+
+msgid "Enter a shift, e.g. −0.300 to move 0.3 seconds earlier"
+msgstr ""
+
+msgid "Enter a time within the video · Example 00:02.320"
+msgstr ""
+
+msgid "Enter a title and languages"
+msgstr ""
+
+msgid "Enter seconds with up to three decimal places, e.g. 0.300"
+msgstr ""
+
+msgid "Enter text without blank lines."
+msgstr ""
+
+msgid "Enter track ID, language code and reason."
+msgstr ""
+
+msgid "Enter two lines for two speakers."
+msgstr ""
+
+msgid "Enter two lines to prefix each with a dash."
+msgstr ""
+
+msgid "Enter verbatim from dialogue"
+msgstr ""
+
+msgid "Enter what you heard or suggest"
+msgstr ""
+
+msgid "Enter your suggestion in the notes."
+msgstr ""
+
+msgid "Entire episode"
+msgstr ""
+
+msgid "Entire language track"
+msgstr ""
+
+msgid "Entire project"
+msgstr ""
+
+msgid "Entire track"
+msgstr ""
+
+msgid "Episode ID"
+msgstr ""
+
+msgid "Episode details"
+msgstr ""
+
+msgid "Episode not found"
+msgstr ""
+
+msgid "Episode or work file required"
+msgstr ""
+
+msgid "Example · Note"
+msgstr ""
+
+msgid "Exclude the speaker mark from the quote"
+msgstr ""
+
+msgid "Excluded"
+msgstr ""
+
+msgid "Existing cue mapping JSON (line → ID)"
+msgstr ""
+
+msgid "Existing response conflict"
+msgstr ""
+
+msgid "Export all tracks…"
+msgstr ""
+
+msgid "Export outside the episode or to its runs or exports folder."
+msgstr ""
+
+msgid "Export review copy"
+msgstr ""
+
+msgid "Export subtitles…"
+msgstr ""
+
+#, python-brace-format
+msgid "Export {format} using output settings…"
+msgstr ""
+
+msgid "External change detected. Use Save as."
+msgstr ""
+
+msgid "External change or check failed · Stop saving and check the copy. "
+msgstr ""
+
+msgid "External change. Check the latest version."
+msgstr ""
+
+msgid "External change. Keep the draft and reopen."
+msgstr ""
+
+msgid "External changes detected. Keep the draft and reopen to check what was saved."
+msgstr ""
+
+msgid "External changes detected. Keep the draft and reopen."
+msgstr ""
+
+#, python-brace-format
+msgid "Extracted audio fingerprint mismatch · {file}"
+msgstr ""
+
+msgid "File"
+msgstr ""
+
+msgid "File changed during media check. Retry."
+msgstr ""
+
+msgid "File check canceled."
+msgstr ""
+
+#, python-brace-format
+msgid "File not found · {details}"
+msgstr ""
+
+msgid "Filter active work, completed records and archives."
+msgstr ""
+
+msgid "Find comments"
+msgstr ""
+
+msgid "Find comments by cue, range, position, track or project."
+msgstr ""
+
+msgid "Find cues in the editing language and edit text and timing."
+msgstr ""
+
+msgid "Find differences"
+msgstr ""
+
+msgid "Find requests and notices"
+msgstr ""
+
+msgid "Find requests and notices by status."
+msgstr ""
+
+msgid "Find text"
+msgstr ""
+
+msgid "Finish blind listening before adding cues."
+msgstr ""
+
+msgid "Finish composing text before closing"
+msgstr ""
+
+msgid "Finish input and save first."
+msgstr ""
+
+msgid "Finish input and saving, then try again."
+msgstr ""
+
+msgid "Finish the first listen and reveal subtitles and possible answers."
+msgstr ""
+
+msgid "First listen · Subtitles and candidates are hidden. Listen before revealing them."
+msgstr ""
+
+msgid "Fixed position x,y · Blank for auto"
+msgstr ""
+
+msgid "Follow cues"
+msgstr ""
+
+msgid "Follow-up draft"
+msgstr ""
+
+msgid "Follow-up draft · "
+msgstr ""
+
+msgid "Follow-up registered · Not yet saved. Press Ctrl+S."
+msgstr ""
+
+#, python-brace-format
+msgid "Follow-up · {text}"
+msgstr ""
+
+msgid "Font"
+msgstr ""
+
+msgid "Font size per line"
+msgstr ""
+
+#, python-brace-format
+msgid "Font {font} → {actual}"
+msgstr ""
+
+msgid "For many-to-many structures specify each parent and mapping in adopt."
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Format and combined text"
+msgstr ""
+
+msgid "Format and properties (same display)"
+msgstr ""
+
+msgid "Format · "
+msgstr ""
+
+#, python-brace-format
+msgid "Found {value} matches. Choose where to insert."
+msgstr ""
+
+msgid "Full screen"
+msgstr ""
+
+msgid "Further edits affect this location. Review it again."
+msgstr ""
+
+msgid "Gap"
+msgstr ""
+
+msgid "Gap (ms)  "
+msgstr ""
+
+msgid "Get started"
+msgstr ""
+
+msgid "Go to comparison track"
+msgstr ""
+
+#, python-brace-format
+msgid "Handoff base · {checkpoint} ({value})"
+msgstr ""
+
+msgid "Help"
+msgstr ""
+
+msgid "Hidden"
+msgstr ""
+
+msgid "Hide editing controls to enlarge video or return to editing."
+msgstr ""
+
+msgid "Hold recorded · Unsaved"
+msgstr ""
+
+msgid "Hold resolved"
+msgstr ""
+
+msgid "Hold resolved · "
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "Import SRT"
+msgstr ""
+
+msgid "Import SRT into track…"
+msgstr ""
+
+msgid "Import linked work as a new track"
+msgstr ""
+
+msgid "Import subtitles…"
+msgstr ""
+
+msgid "Import tracks with notes as new tracks"
+msgstr ""
+
+msgid "In standalone mode, leave comments below the video and save them in the work file."
+msgstr ""
+
+msgid "Include parentheses, e.g. (lighthouse)"
+msgstr ""
+
+msgid "Independent change"
+msgstr ""
+
+msgid "Individual sizes · Unlink"
+msgstr ""
+
+msgid "Initial snapshot registered. Check the tracks and review targets next."
+msgstr ""
+
+msgid "Initial version"
+msgstr ""
+
+msgid "Inline SRT annotations allow up to two lines"
+msgstr ""
+
+msgid "Input video"
+msgstr ""
+
+msgid "Insert in dialogue"
+msgstr ""
+
+msgid "Inspect and import ASS…"
+msgstr ""
+
+msgid "Integer 1–999 · Blank for style default"
+msgstr ""
+
+msgid "Interface language"
+msgstr ""
+
+msgid "Interface language changes take effect the next time you start Kerkizo."
+msgstr ""
+
+msgid "Interface language for this session"
+msgstr ""
+
+msgid "Interrupted edit recovered. Check remaining input."
+msgstr ""
+
+msgid "Invalid FFmpeg settings"
+msgstr ""
+
+msgid "Invalid bookmark time"
+msgstr ""
+
+msgid "Invalid comparison view"
+msgstr ""
+
+msgid "Invalid note format"
+msgstr ""
+
+msgid "Invalid note interval"
+msgstr ""
+
+msgid "Invalid note or bookmark"
+msgstr ""
+
+msgid "Invalid note quote"
+msgstr ""
+
+msgid "Invalid note range"
+msgstr ""
+
+msgid "Invalid note target"
+msgstr ""
+
+msgid "Invalid restore manifest version"
+msgstr ""
+
+msgid "Invalid review interval"
+msgstr ""
+
+msgid "Invalid selection or note"
+msgstr ""
+
+msgid "Invalid split position"
+msgstr ""
+
+msgid "Invalid text draft"
+msgstr ""
+
+msgid "Invalid time range"
+msgstr ""
+
+msgid "Invalid track or zoom"
+msgstr ""
+
+msgid "Invalid video details"
+msgstr ""
+
+msgid "Invalid video list"
+msgstr ""
+
+msgid "Invalid view data"
+msgstr ""
+
+msgid "Invalid view settings"
+msgstr ""
+
+msgid "Italic (-1 or 0)"
+msgstr ""
+
+msgid "Items were handled together. Only related changes are shown. Individual reasons cannot be separated."
+msgstr ""
+
+msgid "Japanese"
+msgstr ""
+
+msgid "Japanese source overlay · Review only"
+msgstr ""
+
+msgid "Japanese transcript registered, corrected and finalized"
+msgstr ""
+
+msgid "KERKIZO_TURN and SUBWORK_TURN differ."
+msgstr ""
+
+msgid "Keep"
+msgstr ""
+
+msgid "Keep a copy and close"
+msgstr ""
+
+msgid "Keep a copy and open latest"
+msgstr ""
+
+msgid "Keep a copy and use saved version"
+msgstr ""
+
+msgid "Keep comment target and time while navigating."
+msgstr ""
+
+msgid "Keep draft and close"
+msgstr ""
+
+msgid "Keep existing cues and review source alignment separately."
+msgstr ""
+
+#, python-brace-format
+msgid "Keep links to {count} other cues."
+msgstr ""
+
+msgid "Keep personal settings out of the diagnostics folder"
+msgstr ""
+
+msgid "Keep showing this item in the list and timeline after processing."
+msgstr ""
+
+msgid "Keep this target and time when navigating."
+msgstr ""
+
+msgid "Keep your draft reply and return to the review list."
+msgstr ""
+
+msgid "Kerkizo subtitle editor"
+msgstr ""
+
+msgid "Keyboard shortcuts"
+msgstr ""
+
+msgid "Korean"
+msgstr ""
+
+msgid "Language code"
+msgstr ""
+
+msgid "Language codes include ko, ja and en"
+msgstr ""
+
+msgid "Language to edit"
+msgstr ""
+
+msgid "Last 2 s"
+msgstr ""
+
+msgid "Last check undone."
+msgstr ""
+
+msgid "Later    "
+msgstr ""
+
+msgid "Latest results"
+msgstr ""
+
+msgid "Layer"
+msgstr ""
+
+msgid "Layout"
+msgstr ""
+
+msgid "Layout and SRT display"
+msgstr ""
+
+msgid "Layout locked "
+msgstr ""
+
+msgid "Left margin"
+msgstr ""
+
+msgid "Line breaks"
+msgstr ""
+
+msgid "Line counts differ. Select line breaks too."
+msgstr ""
+
+#, python-brace-format
+msgid "Line {i} size must be blank or an integer from 1 to 999"
+msgstr ""
+
+#, python-brace-format
+msgid "Line {i} · {text}"
+msgstr ""
+
+#, python-brace-format
+msgid "Line {line} · "
+msgstr ""
+
+#, python-brace-format
+msgid "Line {line} · {style} · {text}"
+msgstr ""
+
+#, python-brace-format
+msgid "Line {value}, character {value2} · {context}"
+msgstr ""
+
+msgid "Link"
+msgstr ""
+
+msgid "Link SRT and ASS to a two-track copy…"
+msgstr ""
+
+msgid "Link edges"
+msgstr ""
+
+msgid "Link working copy"
+msgstr ""
+
+#, python-brace-format
+msgid "Linked comments {count} · {summary}"
+msgstr ""
+
+msgid "Linked deletion target. Check links first."
+msgstr ""
+
+#, python-brace-format
+msgid "Linked now {n} · After applying {count}. Choose individual sizes to change this cue only."
+msgstr ""
+
+msgid "Linked source"
+msgstr ""
+
+#, python-brace-format
+msgid "Links removed {count} · Unresolved after changes {count2} · Warnings {count3}"
+msgstr ""
+
+#, python-brace-format
+msgid "Links to {count} other cues will be removed. Other tracks keep their cues."
+msgstr ""
+
+msgid "List or timeline · Ctrl to add, Shift for range"
+msgstr ""
+
+msgid "Listen"
+msgstr ""
+
+msgid "Listen on loop"
+msgstr ""
+
+msgid "Listen to the selection or use it for a cue or comment."
+msgstr ""
+
+msgid "Listening check"
+msgstr ""
+
+msgid "Load sizes"
+msgstr ""
+
+msgid "Location differs from the original draft."
+msgstr ""
+
+msgid "Lock acquisition, write protection, reads, notices and release verified"
+msgstr ""
+
+#, python-brace-format
+msgid "Lock change · {key} · {fields}"
+msgstr ""
+
+msgid "Lock layout"
+msgstr ""
+
+msgid "Lock target"
+msgstr ""
+
+msgid "Lock text"
+msgstr ""
+
+msgid "Lock text, timing and layout separately. Save to the project with Ctrl+S."
+msgstr ""
+
+msgid "Lock timing"
+msgstr ""
+
+msgid "Locked cue. Unlock it under Cue protection first. "
+msgstr ""
+
+msgid "Locked target · "
+msgstr ""
+
+msgid "Loop"
+msgstr ""
+
+msgid "Loop / Stop"
+msgstr ""
+
+msgid "Loop / Stop · F9"
+msgstr ""
+
+msgid "Loop only the selection. Stop with F9."
+msgstr ""
+
+msgid "Loop or stop the selected range. · F9"
+msgstr ""
+
+msgid "Loop padding (ms)"
+msgstr ""
+
+msgid "Loop range"
+msgstr ""
+
+msgid "Loop the requested range. · F9"
+msgstr ""
+
+msgid "Lyrics"
+msgstr ""
+
+msgid "Manage tracks"
+msgstr ""
+
+msgid "Manually locked"
+msgstr ""
+
+msgid "Margins · left,right,vertical"
+msgstr ""
+
+msgid "Mark checked on this device without changing the decision."
+msgstr ""
+
+msgid "Mark end"
+msgstr ""
+
+msgid "Mark read"
+msgstr ""
+
+msgid "Mark start"
+msgstr ""
+
+msgid "Mark the last result as unchecked again."
+msgstr ""
+
+msgid "Mark this notice as read on this computer."
+msgstr ""
+
+msgid "Mark unread"
+msgstr ""
+
+msgid "Media changed during analysis"
+msgstr ""
+
+msgid "Media changed · Save and reopen"
+msgstr ""
+
+msgid "Media changed. Relink it."
+msgstr ""
+
+msgid "Media changed. Reopen the file."
+msgstr ""
+
+msgid "Merge"
+msgstr ""
+
+msgid "Merge checked cues.\nCheck text and start and end times in the preview."
+msgstr ""
+
+msgid "Merge event"
+msgstr ""
+
+#, python-brace-format
+msgid "Merge {n}"
+msgstr ""
+
+#, python-brace-format
+msgid "Merge {n} cues into one?"
+msgstr ""
+
+msgid "Missing body text"
+msgstr ""
+
+#, python-brace-format
+msgid "Missing fonts · {missing}  "
+msgstr ""
+
+#, python-brace-format
+msgid "Missing from restore manifest · {file}"
+msgstr ""
+
+msgid "Move both edges, preserving durations and gaps between selected cues."
+msgstr ""
+
+msgid "Move range"
+msgstr ""
+
+msgid "Move standalone work to an empty registered episode"
+msgstr ""
+
+msgid "Move the slider between cue start and end."
+msgstr ""
+
+msgid "Move to an empty episode in a project…"
+msgstr ""
+
+msgid "Move to empty episode · "
+msgstr ""
+
+msgid "Move, merge or delete selected cues together."
+msgstr ""
+
+msgid "Multiple candidates"
+msgstr ""
+
+msgid "My comment"
+msgstr ""
+
+msgid "Name a saved version ·  "
+msgstr ""
+
+#, python-brace-format
+msgid "Name and size changes apply to the {count} cues below."
+msgstr ""
+
+msgid "Name for duplicated style"
+msgstr ""
+
+msgid "Name these sizes to share within this copy."
+msgstr ""
+
+msgid "Needs review"
+msgstr ""
+
+msgid "New"
+msgstr ""
+
+msgid "New commit or tag name"
+msgstr ""
+
+msgid "New decisions"
+msgstr ""
+
+msgid "New file"
+msgstr ""
+
+msgid "New file saved · "
+msgstr ""
+
+msgid "New notices"
+msgstr ""
+
+msgid "New project from video…"
+msgstr ""
+
+msgid "New project · transcript / translation:t0 / other"
+msgstr ""
+
+msgid "New proposal"
+msgstr ""
+
+msgid "New result · "
+msgstr ""
+
+msgid "New review copy"
+msgstr ""
+
+msgid "New shared format"
+msgstr ""
+
+msgid "New subtitle track…"
+msgstr ""
+
+msgid "New track ID"
+msgstr ""
+
+msgid "New work"
+msgstr ""
+
+msgid "New work file"
+msgstr ""
+
+msgid "New workspace directory"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "Next bookmark"
+msgstr ""
+
+msgid "Next ›"
+msgstr ""
+
+msgid "Next →"
+msgstr ""
+
+msgid "No adjacent cue to swap."
+msgstr ""
+
+msgid "No agent saves recorded yet."
+msgstr ""
+
+msgid "No archived items."
+msgstr ""
+
+msgid "No base transcript. Add a transcript first."
+msgstr ""
+
+msgid "No changed ranges to play"
+msgstr ""
+
+msgid "No comments match the filters."
+msgstr ""
+
+msgid "No cue"
+msgstr ""
+
+msgid "No cues were edited by this decision."
+msgstr ""
+
+msgid "No current cue"
+msgstr ""
+
+msgid "No differences to display."
+msgstr ""
+
+msgid "No edges to link"
+msgstr ""
+
+msgid "No episodes to compare"
+msgstr ""
+
+msgid "No line format link to remove"
+msgstr ""
+
+msgid "No line format to delete"
+msgstr ""
+
+msgid "No linked comments now · See Review and decisions for earlier records"
+msgstr ""
+
+msgid "No matches.  "
+msgstr ""
+
+msgid "No matching cue"
+msgstr ""
+
+msgid "No matching notices."
+msgstr ""
+
+msgid "No matching requests."
+msgstr ""
+
+msgid "No messages"
+msgstr ""
+
+msgid "No neighboring cue in this direction."
+msgstr ""
+
+msgid "No neighboring cue to swap with."
+msgstr ""
+
+msgid "No new changes"
+msgstr ""
+
+msgid "No notes"
+msgstr ""
+
+msgid "No overlap"
+msgstr ""
+
+msgid "No proposals. Import one using the CLI offer command."
+msgstr ""
+
+msgid "No related review records"
+msgstr ""
+
+msgid "No results to check. See All records for earlier comments."
+msgstr ""
+
+msgid "No saved copies"
+msgstr ""
+
+msgid "No saved differences"
+msgstr ""
+
+msgid "No standalone copy stored for this episode"
+msgstr ""
+
+msgid "No subtitles"
+msgstr ""
+
+msgid "No tracks"
+msgstr ""
+
+msgid "No video · Visual check skipped"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "None of these"
+msgstr ""
+
+#, python-brace-format
+msgid "Not a regular file · {file}"
+msgstr ""
+
+msgid "Not selected"
+msgstr ""
+
+msgid "Note · "
+msgstr ""
+
+msgid "Notes · Heard text or suggestion"
+msgstr ""
+
+msgid "Notes · What you heard or propose"
+msgstr ""
+
+msgid "Notices"
+msgstr ""
+
+msgid "Omit"
+msgstr ""
+
+msgid "On hold"
+msgstr ""
+
+msgid "On-screen text"
+msgstr ""
+
+msgid "One side only"
+msgstr ""
+
+msgid "Only this cue changes. Create a shared format or choose one with the same line count."
+msgstr ""
+
+msgid "Open"
+msgstr ""
+
+msgid "Open a project to see agent requests and notices."
+msgstr ""
+
+msgid "Open a saved .subwork file or a registered episode first"
+msgstr ""
+
+msgid "Open a standalone .subwork file, video or SRT."
+msgstr ""
+
+msgid "Open a standalone copy with separate body and screen tracks"
+msgstr ""
+
+msgid "Open a work file, video, SRT or ASS"
+msgstr ""
+
+msgid "Open and read the notice."
+msgstr ""
+
+msgid "Open cue list and return to selection"
+msgstr ""
+
+msgid "Open one ASS file at a time"
+msgstr ""
+
+msgid "Open or replace video…"
+msgstr ""
+
+msgid "Open project…"
+msgstr ""
+
+msgid "Open request and jump to its range."
+msgstr ""
+
+#, python-brace-format
+msgid "Open subtitles and review history for {name}."
+msgstr ""
+
+msgid "Open the next item matching the current filter."
+msgstr ""
+
+msgid "Open work, video or subtitles…"
+msgstr ""
+
+msgid "Open, save, export subtitles and set preferences"
+msgstr ""
+
+msgid "Open…"
+msgstr ""
+
+#, python-brace-format
+msgid "Operation failed · {details}"
+msgstr ""
+
+msgid "Order"
+msgstr ""
+
+msgid "Original comment target"
+msgstr ""
+
+msgid "Original copy"
+msgstr ""
+
+msgid "Original cue changed. Requesting a time range instead."
+msgstr ""
+
+msgid "Original cue removed. Select a range manually."
+msgstr ""
+
+#, python-brace-format
+msgid "Original item {parent} · Decision record {patch}"
+msgstr ""
+
+msgid "Original target · "
+msgstr ""
+
+msgid "Original video and an applied standalone copy required"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "Other draft"
+msgstr ""
+
+msgid "Outline"
+msgstr ""
+
+msgid "Output"
+msgstr ""
+
+msgid "Output path mismatch"
+msgstr ""
+
+msgid "Output settings changed"
+msgstr ""
+
+msgid "Output settings · "
+msgstr ""
+
+#, python-brace-format
+msgid "Overlap reduced from {value} ms · Remaining {value2}"
+msgstr ""
+
+#, python-brace-format
+msgid "Overlap {value} ms · From {start} ms"
+msgstr ""
+
+msgid "Overlap · After change "
+msgstr ""
+
+msgid "Overlapping speech"
+msgstr ""
+
+msgid "Overview · Click to seek, drag to pan"
+msgstr ""
+
+msgid "Overwrite original SRT · "
+msgstr ""
+
+msgid "Padding and gaps must be 0–60000 ms"
+msgstr ""
+
+msgid "Padding ms"
+msgstr ""
+
+msgid "Padding must be at least 0 ms"
+msgstr ""
+
+msgid "Partial quote would change. Check links first."
+msgstr ""
+
+#, python-brace-format
+msgid "Partial quotes carried over · {moved}"
+msgstr ""
+
+#, python-brace-format
+msgid "Partial quotes restored · {value}"
+msgstr ""
+
+#, python-brace-format
+msgid "Partial quotes unlinked {value} “{value2}” · Check pending translations"
+msgstr ""
+
+msgid "Partially heard"
+msgstr ""
+
+msgid "Partly applied"
+msgstr ""
+
+msgid "Pause and apply the text"
+msgstr ""
+
+msgid "Pause and edit the cue at the playhead"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Per-line sizes set. Check line breaks and layout together in the editor."
+msgstr ""
+
+#, python-brace-format
+msgid "Permission denied · {details}"
+msgstr ""
+
+msgid "Pin"
+msgstr ""
+
+msgid "Pinned"
+msgstr ""
+
+msgid "Pinned items are always shown."
+msgstr ""
+
+msgid "Plain cue"
+msgstr ""
+
+msgid "Play / Pause · Space or F7"
+msgstr ""
+
+msgid "Play all ranges"
+msgstr ""
+
+msgid "Play changed ranges in the current editor. See the comparison for older subtitles."
+msgstr ""
+
+msgid "Play changes"
+msgstr ""
+
+msgid "Play comment range"
+msgstr ""
+
+msgid "Play first cue"
+msgstr ""
+
+msgid "Play just this range once."
+msgstr ""
+
+msgid "Play once"
+msgstr ""
+
+msgid "Play one"
+msgstr ""
+
+msgid "Play previous two seconds · F6"
+msgstr ""
+
+msgid "Play range"
+msgstr ""
+
+msgid "Play selection once · F8"
+msgstr ""
+
+msgid "Play the open video and subtitles."
+msgstr ""
+
+msgid "Play the requested range. · F8"
+msgstr ""
+
+msgid "Play the selection once. · F8"
+msgstr ""
+
+msgid "Play this range once in the current video."
+msgstr ""
+
+msgid "Playback failed. Check the file and audio output, then retry."
+msgstr ""
+
+msgid "Playback requires the same video"
+msgstr ""
+
+#, python-brace-format
+msgid "Playing changes · {count} left · F7 to stop"
+msgstr ""
+
+msgid "Practice save verified. Answers and comments remain pending until reviewed."
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Preferences…"
+msgstr ""
+
+msgid "Preparing video"
+msgstr ""
+
+msgid "Press Ctrl+S to resume this save."
+msgstr ""
+
+msgid "Press Ctrl+S to save and retry"
+msgstr ""
+
+msgid "Prev    "
+msgstr ""
+
+msgid "Preview"
+msgstr ""
+
+msgid "Preview adoption"
+msgstr ""
+
+#, python-brace-format
+msgid "Preview changes / {name}"
+msgstr ""
+
+msgid "Preview cue changes"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Previous comment · "
+msgstr ""
+
+#, python-brace-format
+msgid "Previous comment · {text}\nDecision · {decision} · {reason}"
+msgstr ""
+
+msgid "Previous draft preserved as a separate copy."
+msgstr ""
+
+#, python-brace-format
+msgid "Previous user saves · {human_before}"
+msgstr ""
+
+msgid "Previous value"
+msgstr ""
+
+msgid "Project"
+msgstr ""
+
+msgid "Project ID"
+msgstr ""
+
+msgid "Project and work file commits…"
+msgstr ""
+
+msgid "Project commit"
+msgstr ""
+
+msgid "Project commit plan changed. Review it again."
+msgstr ""
+
+#, python-brace-format
+msgid "Project limit {limit} cps"
+msgstr ""
+
+msgid "Project or path already registered"
+msgstr ""
+
+msgid "Project path changed"
+msgstr ""
+
+msgid "Project saved"
+msgstr ""
+
+msgid "Properties"
+msgstr ""
+
+msgid "Proposal"
+msgstr ""
+
+msgid "Proposal base"
+msgstr ""
+
+#, python-brace-format
+msgid "Proposed {count} · Reviews {count2} ·  "
+msgstr ""
+
+msgid "Provide evidence for manual layout changes"
+msgstr ""
+
+msgid "Purpose"
+msgstr ""
+
+msgid "Put this on hold. No need to guess when unsure."
+msgstr ""
+
+msgid "Question withdrawn"
+msgstr ""
+
+msgid "Quit"
+msgstr ""
+
+msgid "Read"
+msgstr ""
+
+msgid "Read canceled"
+msgstr ""
+
+msgid "Read notices"
+msgstr ""
+
+msgid "Reading speed"
+msgstr ""
+
+msgid "Ready"
+msgstr ""
+
+msgid "Reason for SRT omission"
+msgstr ""
+
+msgid "Reason for display choice"
+msgstr ""
+
+msgid "Reassign speakers"
+msgstr ""
+
+msgid "Recent files will appear here."
+msgstr ""
+
+#, python-brace-format
+msgid "Recent user saves · {manual}"
+msgstr ""
+
+msgid "Recent work"
+msgstr ""
+
+msgid "Recent work and handoff · Count includes pending, unsaved, held and unread items"
+msgstr ""
+
+#, python-brace-format
+msgid "Recent work · Unresolved {pending} · On hold {deferred}"
+msgstr ""
+
+msgid "Recheck"
+msgstr ""
+
+msgid "Recheck annotation line, offset and quote"
+msgstr ""
+
+msgid "Recheck targets"
+msgstr ""
+
+msgid "Record"
+msgstr ""
+
+msgid "Record confirmation of the current content."
+msgstr ""
+
+msgid "Record reply"
+msgstr ""
+
+msgid "Record the speaker relationship to adjacent lines."
+msgstr ""
+
+msgid "Record your choice and comments. Save with Ctrl+S to share with the agent."
+msgstr ""
+
+msgid "Recorded changes"
+msgstr ""
+
+msgid "Recorded location · Review scope "
+msgstr ""
+
+#, python-brace-format
+msgid "Recorded reply · {key} · {value}"
+msgstr ""
+
+msgid "Recorded · Unsaved"
+msgstr ""
+
+msgid "Recover draft"
+msgstr ""
+
+msgid "Recover the pending save first."
+msgstr ""
+
+msgid "Recover · "
+msgstr ""
+
+msgid "Recovery data is missing or damaged."
+msgstr ""
+
+#, python-brace-format
+msgid "Recovery pending · {reason}\n{name} · Task {id}\nSaved version {revision_id} · Replies {count} · Comments {count6}\nParts of the interrupted save or later input may be missing. Using the saved version preserves readable drafts as copies without applying unsaved edits."
+msgstr ""
+
+msgid "Recovery pending. Cancel to keep the editing lock and original files."
+msgstr ""
+
+msgid "Recovery pending. Reopen this episode in the editor to check the draft."
+msgstr ""
+
+msgid "Recreated review video fingerprint mismatch"
+msgstr ""
+
+msgid "Redefine the selected comment range."
+msgstr ""
+
+msgid "Redo subtitle edit · Ctrl+Y"
+msgstr ""
+
+msgid "Ref."
+msgstr ""
+
+msgid "Reference"
+msgstr ""
+
+msgid "Reference height"
+msgstr ""
+
+msgid "Reference transcript   "
+msgstr ""
+
+msgid "Reference width"
+msgstr ""
+
+msgid "Register"
+msgstr ""
+
+msgid "Register and open"
+msgstr ""
+
+msgid "Register and save"
+msgstr ""
+
+msgid "Register follow-up"
+msgstr ""
+
+msgid "Register one comment and save the project."
+msgstr ""
+
+msgid "Register the comment · Ctrl+Enter\nSave with Ctrl+S."
+msgstr ""
+
+msgid "Register the comment. · Ctrl+Enter\nPress Ctrl+S to save."
+msgstr ""
+
+msgid "Register track"
+msgstr ""
+
+msgid "Registered"
+msgstr ""
+
+msgid "Registered items saved · Unfinished input remains in drafts"
+msgstr ""
+
+msgid "Registering translation track…"
+msgstr ""
+
+msgid "Registration base or draft changed"
+msgstr ""
+
+msgid "Registration reason"
+msgstr ""
+
+msgid "Reject"
+msgstr ""
+
+msgid "Reject remaining"
+msgstr ""
+
+#, python-brace-format
+msgid "Related changes · {count}"
+msgstr ""
+
+msgid "Related comment · "
+msgstr ""
+
+msgid "Related comments"
+msgstr ""
+
+msgid "Related cues changed later. The following is the record at decision time."
+msgstr ""
+
+msgid "Remove existing speech timing and use the comparison cue timing."
+msgstr ""
+
+msgid "Remove the unsaved comment from the list."
+msgstr ""
+
+msgid "Reopen history"
+msgstr ""
+
+msgid "Reopen the episode"
+msgstr ""
+
+msgid "Reopen the episode with the original cache."
+msgstr ""
+
+msgid "Reopen the latest project."
+msgstr ""
+
+msgid "Reopen the project and check the current cues first."
+msgstr ""
+
+msgid "Reopen this file, keeping edits and playback position."
+msgstr ""
+
+msgid "Reorder"
+msgstr ""
+
+msgid "Reorder lines here without changing display times."
+msgstr ""
+
+msgid "Replace"
+msgstr ""
+
+msgid "Replace ASS settings · "
+msgstr ""
+
+msgid "Replace selected track…"
+msgstr ""
+
+msgid "Replace track"
+msgstr ""
+
+msgid "Reply base changed · Check the existing draft."
+msgstr ""
+
+msgid "Reply recorded · Unsaved"
+msgstr ""
+
+msgid "Request another review"
+msgstr ""
+
+msgid "Required limits"
+msgstr ""
+
+msgid "Reselect the locked target."
+msgstr ""
+
+msgid "Reset"
+msgstr ""
+
+msgid "Reset all"
+msgstr ""
+
+#, python-brace-format
+msgid "Resolved {resolutions} · Holds cleared {closed}"
+msgstr ""
+
+msgid "Response fingerprint conflict"
+msgstr ""
+
+msgid "Restore"
+msgstr ""
+
+msgid "Restore archived tracks before editing."
+msgstr ""
+
+msgid "Restore entire result"
+msgstr ""
+
+msgid "Restore from archive with its original status."
+msgstr ""
+
+msgid "Restore plan changed. Review it again."
+msgstr ""
+
+#, python-brace-format
+msgid "Restore plan {digest}"
+msgstr ""
+
+#, python-brace-format
+msgid "Restore selection · {field}"
+msgstr ""
+
+msgid "Restore specification or base changed"
+msgstr ""
+
+msgid "Restore version"
+msgstr ""
+
+#, python-brace-format
+msgid "Restored file fingerprint mismatch · {file}"
+msgstr ""
+
+msgid "Resubmit after mapping changes"
+msgstr ""
+
+msgid "Resubmit after structural changes"
+msgstr ""
+
+msgid "Result"
+msgstr ""
+
+msgid "Results to review"
+msgstr ""
+
+msgid "Resume saving"
+msgstr ""
+
+msgid "Resume work"
+msgstr ""
+
+msgid "Retry structural edits after saving"
+msgstr ""
+
+msgid "Retry when saving finishes."
+msgstr ""
+
+msgid "Return to normal visibility rules."
+msgstr ""
+
+msgid "Reveal before returning"
+msgstr ""
+
+msgid "Reveal candidates"
+msgstr ""
+
+msgid "Reveal candidates and apply text first"
+msgstr ""
+
+msgid "Reveal candidates and check the comment target."
+msgstr ""
+
+msgid "Reveal candidates and finish saving first"
+msgstr ""
+
+msgid "Reveal candidates first"
+msgstr ""
+
+msgid "Reveal candidates first."
+msgstr ""
+
+msgid "Reveal candidates to check unfinished text."
+msgstr ""
+
+msgid "Reverse order"
+msgstr ""
+
+msgid "Reversed order"
+msgstr ""
+
+msgid "Revert"
+msgstr ""
+
+msgid "Revert commit"
+msgstr ""
+
+msgid "Review agent proposals"
+msgstr ""
+
+msgid "Review agent proposals…"
+msgstr ""
+
+msgid "Review and decisions"
+msgstr ""
+
+msgid "Review base or response changed"
+msgstr ""
+
+msgid "Review branch"
+msgstr ""
+
+msgid "Review changes"
+msgstr ""
+
+msgid "Review changes or press Ctrl+Enter to apply · Undo to revert"
+msgstr ""
+
+msgid "Review copy"
+msgstr ""
+
+msgid "Review copy or plan changed"
+msgstr ""
+
+msgid "Review copy path"
+msgstr ""
+
+msgid "Review copy saved · "
+msgstr ""
+
+msgid "Review copy video changed"
+msgstr ""
+
+#, python-brace-format
+msgid "Review data fingerprint mismatch · {digest}"
+msgstr ""
+
+msgid "Review decision not found."
+msgstr ""
+
+msgid "Review edits"
+msgstr ""
+
+msgid "Review interrupted edit"
+msgstr ""
+
+msgid "Review limits"
+msgstr ""
+
+msgid "Review registration"
+msgstr ""
+
+msgid "Review registration and removal per track first"
+msgstr ""
+
+msgid "Review request"
+msgstr ""
+
+msgid "Review requests"
+msgstr ""
+
+msgid "Review response "
+msgstr ""
+
+msgid "Review results"
+msgstr ""
+
+msgid "Review selected text and timing.\nPress Ctrl+Enter while typing to apply immediately."
+msgstr ""
+
+msgid "Review structure and all mappings"
+msgstr ""
+
+msgid "Review the previous decision and target and add a comment. Register and save with Ctrl+S."
+msgstr ""
+
+msgid "Review the whole commit for structural changes"
+msgstr ""
+
+msgid "Review video input mismatch"
+msgstr ""
+
+msgid "Right margin"
+msgstr ""
+
+msgid "Role is translation. Keep existing cues and review source alignment separately."
+msgstr ""
+
+msgid "SRT and ASS output settings…"
+msgstr ""
+
+msgid "SRT annotation already present in dialogue"
+msgstr ""
+
+#, python-brace-format
+msgid "SRT annotation {cue} · Recheck dialogue, screen text and insertion point"
+msgstr ""
+
+msgid "SRT changed."
+msgstr ""
+
+msgid "SRT changed. Edit and check again."
+msgstr ""
+
+msgid "SRT display"
+msgstr ""
+
+msgid "SRT omission reason required · omit/"
+msgstr ""
+
+msgid "SRT only"
+msgstr ""
+
+msgid "SRT reproduction mismatch"
+msgstr ""
+
+#, python-brace-format
+msgid "SRT {value} · Lines {lines} · {cps} cps"
+msgstr ""
+
+msgid "SRT · Compare source"
+msgstr ""
+
+msgid "Same"
+msgstr ""
+
+msgid "Same as both"
+msgstr ""
+
+msgid "Same as next speaker"
+msgstr ""
+
+msgid "Same as previous speaker"
+msgstr ""
+
+msgid "Same as previous · "
+msgstr ""
+
+msgid "Same property edited differently"
+msgstr ""
+
+msgid "Same start time. Only list order changes, end times stay unchanged."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save and keep input"
+msgstr ""
+
+msgid "Save and release lock"
+msgstr ""
+
+msgid "Save as…"
+msgstr ""
+
+msgid "Save before changing protection"
+msgstr ""
+
+msgid "Save before playing"
+msgstr ""
+
+msgid "Save changes?"
+msgstr ""
+
+msgid "Save complete"
+msgstr ""
+
+msgid "Save complete · "
+msgstr ""
+
+msgid "Save current work to a file · Ctrl+S"
+msgstr ""
+
+msgid "Save failed "
+msgstr ""
+
+msgid "Save failed · "
+msgstr ""
+
+msgid "Save failed · Try again"
+msgstr ""
+
+msgid "Save first with Ctrl+S"
+msgstr ""
+
+msgid "Save interrupted"
+msgstr ""
+
+msgid "Save interrupted · Ctrl+S to resume"
+msgstr ""
+
+msgid "Save interrupted · Try again"
+msgstr ""
+
+msgid "Save interrupted."
+msgstr ""
+
+msgid "Save lock changes with Ctrl+S."
+msgstr ""
+
+msgid "Save manual edits first"
+msgstr ""
+
+msgid "Save on hold · Use Edit → Change target on highlighted comments to reselect cues."
+msgstr ""
+
+msgid "Save project · Ctrl+S\nSave subtitles, locks, registered comments and recorded answers. Unfinished input stays in drafts."
+msgstr ""
+
+msgid "Save registered requests with Ctrl+S before handoff."
+msgstr ""
+
+msgid "Save resumed. Check replies, comments and pending input."
+msgstr ""
+
+msgid "Save to original"
+msgstr ""
+
+msgid "Save to the work file"
+msgstr ""
+
+msgid "Save work (.subwork or one .srt)"
+msgstr ""
+
+#, python-brace-format
+msgid "Save {value} · {value2}"
+msgstr ""
+
+msgid "Save, then check targets and name."
+msgstr ""
+
+msgid "Saved"
+msgstr ""
+
+msgid "Saved  ·  "
+msgstr ""
+
+msgid "Saved state changed during the check. Try again."
+msgstr ""
+
+msgid "Saved version and project review criteria checked."
+msgstr ""
+
+msgid "Saved version changed"
+msgstr ""
+
+msgid "Saved version changed. Reopen to check."
+msgstr ""
+
+#, python-brace-format
+msgid "Saved version · {revision} · Cue changes {count}"
+msgstr ""
+
+msgid "Saved work · Tags do not affect approval"
+msgstr ""
+
+msgid "Saved · "
+msgstr ""
+
+msgid "Saved · Ctrl+W closes the episode and releases the lock"
+msgstr ""
+
+msgid "Saved · More changes pending"
+msgstr ""
+
+msgid "Saved · Still editing"
+msgstr ""
+
+msgid "Saving"
+msgstr ""
+
+msgid "Saving draft"
+msgstr ""
+
+msgid "Screen "
+msgstr ""
+
+msgid "Screen evidence ID or observed/description"
+msgstr ""
+
+msgid "Screen styles (comma-separated)"
+msgstr ""
+
+msgid "Screen track ID"
+msgstr ""
+
+msgid "Screen track IDs (comma-separated)"
+msgstr ""
+
+msgid "Scroll the timeline to keep the playhead visible."
+msgstr ""
+
+msgid "Scroll to the current cue during playback, keeping selection and input."
+msgstr ""
+
+msgid "Search current track"
+msgstr ""
+
+msgid "Seek step · ← →"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Select ASS"
+msgstr ""
+
+msgid "Select ASS from the same edition"
+msgstr ""
+
+msgid "Select SRT"
+msgstr ""
+
+msgid "Select a base track different from the result track"
+msgstr ""
+
+msgid "Select a body or screen track"
+msgstr ""
+
+msgid "Select a changed item"
+msgstr ""
+
+msgid "Select a cue at the current time"
+msgstr ""
+
+msgid "Select a cue first."
+msgstr ""
+
+msgid "Select a cue in the list first."
+msgstr ""
+
+msgid "Select a local file"
+msgstr ""
+
+msgid "Select a property and a comparison cue."
+msgstr ""
+
+msgid "Select an insertion point"
+msgstr ""
+
+msgid "Select at least two"
+msgstr ""
+
+msgid "Select changed ranges between two saved versions"
+msgstr ""
+
+msgid "Select combined SRT"
+msgstr ""
+
+#, python-brace-format
+msgid "Select cue {number}"
+msgstr ""
+
+#, python-brace-format
+msgid "Select cue {n}"
+msgstr ""
+
+msgid "Select dialogue"
+msgstr ""
+
+msgid "Select dialogue within the screen interval"
+msgstr ""
+
+msgid "Select episode · "
+msgstr ""
+
+msgid "Select exactly one cue."
+msgstr ""
+
+msgid "Select one cue"
+msgstr ""
+
+msgid "Select one cue to edit"
+msgstr ""
+
+msgid "Select one or more cues in the list"
+msgstr ""
+
+msgid "Select only one cue."
+msgstr ""
+
+msgid "Select project.toml"
+msgstr ""
+
+msgid "Select reference video"
+msgstr ""
+
+msgid "Select target for another review"
+msgstr ""
+
+msgid "Select the rain/main/demo practice project."
+msgstr ""
+
+msgid "Select track SRT"
+msgstr ""
+
+msgid "Select video"
+msgstr ""
+
+msgid "Selected changes saved."
+msgstr ""
+
+msgid "Selected cue layout and SRT text…"
+msgstr ""
+
+msgid "Selected cues"
+msgstr ""
+
+msgid "Selected range"
+msgstr ""
+
+#, python-brace-format
+msgid "Selected {count} · Both lines must start with “- ”."
+msgstr ""
+
+msgid "Selecting"
+msgstr ""
+
+msgid "Selection changed"
+msgstr ""
+
+msgid "Selection is empty"
+msgstr ""
+
+#, python-brace-format
+msgid "Selection {name} · {value} · Drag to adjust"
+msgstr ""
+
+#, python-brace-format
+msgid "Selection · {detail} characters per line (limit {value})"
+msgstr ""
+
+#, python-brace-format
+msgid "Selection · {detail} cps (limit {value} cps)"
+msgstr ""
+
+msgid "Separate"
+msgstr ""
+
+msgid "Set allow_cross_language=true to import another language."
+msgstr ""
+
+msgid "Set language, timeline and playback padding defaults."
+msgstr ""
+
+msgid "Set range"
+msgstr ""
+
+msgid "Shadow"
+msgstr ""
+
+msgid "Shared format name"
+msgstr ""
+
+#, python-brace-format
+msgid "Shared style · Used by {count} cues"
+msgstr ""
+
+msgid "Shift"
+msgstr ""
+
+msgid "Shift (seconds) · Negative for earlier, positive for later"
+msgstr ""
+
+msgid "Shift selected cues equally, preserving their durations."
+msgstr ""
+
+msgid "Short duration"
+msgstr ""
+
+msgid "Short text · Blank for full text"
+msgstr ""
+
+msgid "Show 12 s"
+msgstr ""
+
+msgid "Show 2 s"
+msgstr ""
+
+msgid "Show 24 s"
+msgstr ""
+
+msgid "Show 4 s"
+msgstr ""
+
+msgid "Show 60 s"
+msgstr ""
+
+msgid "Show 8 s"
+msgstr ""
+
+msgid "Show all"
+msgstr ""
+
+msgid "Show as a new notice again."
+msgstr ""
+
+msgid "Show candidates first"
+msgstr ""
+
+msgid "Show keyboard shortcuts · F1"
+msgstr ""
+
+msgid "Show on timeline"
+msgstr ""
+
+msgid "Show one cue from first start to last end. You can edit the merged text."
+msgstr ""
+
+msgid "Show playback and editing shortcuts. · F1"
+msgstr ""
+
+msgid "Show previous comment and decision"
+msgstr ""
+
+msgid "Show separately"
+msgstr ""
+
+msgid "Show with dialogue"
+msgstr ""
+
+#, python-brace-format
+msgid "Showing {count}"
+msgstr ""
+
+msgid "Simplified Chinese"
+msgstr ""
+
+#, python-brace-format
+msgid "Size for line {i} · Blank for style default"
+msgstr ""
+
+msgid "Snap"
+msgstr ""
+
+msgid "Snap to playhead and nearby cue edges.\nHold Alt while dragging to disable temporarily."
+msgstr ""
+
+msgid "Snap to playhead or adjacent cues. Hold Alt to bypass."
+msgstr ""
+
+msgid "Some changes may have been saved. "
+msgstr ""
+
+msgid "Some changes may have been saved. Resume saving or keep the draft. Later edits are kept separately."
+msgstr ""
+
+#, python-brace-format
+msgid "Some cues are shorter than {kind} {value}."
+msgstr ""
+
+#, python-brace-format
+msgid "Some cues exceed {speed_cps} characters per second."
+msgstr ""
+
+msgid "Sort regardless of save state. Track and project comments appear last."
+msgstr ""
+
+msgid "Source language"
+msgstr ""
+
+msgid "Source link"
+msgstr ""
+
+msgid "Source links"
+msgstr ""
+
+#, python-brace-format
+msgid "Source links · Added {added} · Removed {removed}"
+msgstr ""
+
+msgid "Speaker"
+msgstr ""
+
+msgid "Speaker identification"
+msgstr ""
+
+msgid "Speaker · "
+msgstr ""
+
+msgid "Specify a new .subwork file"
+msgstr ""
+
+msgid "Specify at least one line size for shared formats"
+msgstr ""
+
+msgid "Specify both screen track and style"
+msgstr ""
+
+msgid "Specify each track's role"
+msgstr ""
+
+msgid "Specify mapping or choose structural changes."
+msgstr ""
+
+msgid "Specify only a title for standalone files"
+msgstr ""
+
+msgid "Specify start and end times"
+msgstr ""
+
+msgid "Spectrum audio · mono mixes channels, c0 and c1 select the first and second."
+msgstr ""
+
+msgid "Spectrum height"
+msgstr ""
+
+msgid "Spectrum unavailable · "
+msgstr ""
+
+msgid "Speech time"
+msgstr ""
+
+#, python-brace-format
+msgid "Speech {value} – {value2}\n"
+msgstr ""
+
+msgid "Speed"
+msgstr ""
+
+msgid "Split"
+msgstr ""
+
+#, python-brace-format
+msgid "Split at {value} · Before {value2} / After {value3}"
+msgstr ""
+
+msgid "Split event"
+msgstr ""
+
+msgid "Split into two cues"
+msgstr ""
+
+msgid "Split one cue into two.\nIn the preview, set the text break and the second cue's start time."
+msgstr ""
+
+msgid "Standalone"
+msgstr ""
+
+msgid "Standalone copy from selected result"
+msgstr ""
+
+msgid "Standalone video or audio differs from registered edition"
+msgstr ""
+
+msgid "Standalone work in episode"
+msgstr ""
+
+msgid "Standard workspace required"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Start (s)"
+msgstr ""
+
+msgid "Start and end are in seconds. Check duration and text below."
+msgstr ""
+
+msgid "Start before end, within the video."
+msgstr ""
+
+msgid "Start of selected commit"
+msgstr ""
+
+msgid "Start with blank subtitles. Add video and tracks later. · Ctrl+N"
+msgstr ""
+
+msgid "Start,end (ms) · Blank for default timing"
+msgstr ""
+
+msgid "Stop"
+msgstr ""
+
+msgid "Stop checking and keep the current work. You cannot cancel once draft recovery begins."
+msgstr ""
+
+msgid "Stop loop"
+msgstr ""
+
+msgid "Structural changes remove speech timing and require allow_drop_speech=true."
+msgstr ""
+
+msgid "Structure"
+msgstr ""
+
+msgid "Style alignment"
+msgstr ""
+
+msgid "Subtitle edit"
+msgstr ""
+
+msgid "Subtitle fingerprint mismatch"
+msgstr ""
+
+msgid "Subtitles are hidden during the first listen"
+msgstr ""
+
+msgid "Suggest wording"
+msgstr ""
+
+msgid "Supply --media and --role for each track"
+msgstr ""
+
+msgid "Swap the display times of both lines."
+msgstr ""
+
+msgid "Swap the two cues?"
+msgstr ""
+
+msgid "Swap with a neighboring cue. Preview affected lines and times first."
+msgstr ""
+
+msgid "Switched editing language. Drag again to adjust timing."
+msgstr ""
+
+#, python-brace-format
+msgid "Symbolic link in diagnostics · {file}"
+msgstr ""
+
+msgid "Sync check"
+msgstr ""
+
+msgid "System default"
+msgstr ""
+
+msgid "Tag  "
+msgstr ""
+
+msgid "Tag already exists"
+msgstr ""
+
+msgid "Tag result"
+msgstr ""
+
+msgid "Target"
+msgstr ""
+
+msgid "Target changed · Reselect cues and change the comment target"
+msgstr ""
+
+msgid "Target changed. Cancel and save again."
+msgstr ""
+
+msgid "Target language"
+msgstr ""
+
+msgid "Target track missing. Choose again."
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "Text collision"
+msgstr ""
+
+msgid "Text differs"
+msgstr ""
+
+msgid "Text must match to import only line breaks."
+msgstr ""
+
+msgid "Text to find"
+msgstr ""
+
+msgid "Text to insert"
+msgstr ""
+
+msgid "The diagnostics folder changed"
+msgstr ""
+
+msgid "The shift goes before zero or past the end of the video."
+msgstr ""
+
+msgid "The working copy will include another language. Confirm before previewing."
+msgstr ""
+
+msgid "These changes directly relate to this comment."
+msgstr ""
+
+msgid "This comment is being saved"
+msgstr ""
+
+msgid "This item only"
+msgstr ""
+
+msgid "This notice was written for an earlier base."
+msgstr ""
+
+msgid "This request refers to an earlier subtitle version. Check the original range."
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Time interval"
+msgstr ""
+
+msgid "Time range"
+msgstr ""
+
+msgid "Timeline pixels per second"
+msgstr ""
+
+msgid "Timing"
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "Toggle bookmark here"
+msgstr ""
+
+msgid "Track ID already registered."
+msgstr ""
+
+msgid "Track and project comments"
+msgstr ""
+
+msgid "Track registered · "
+msgstr ""
+
+msgid "Track roles in order, e.g. transcript, translation:t0, other"
+msgstr ""
+
+#, python-brace-format
+msgid "Track {visibility} · {verb}. Keep history and locks."
+msgstr ""
+
+msgid "Traditional Chinese"
+msgstr ""
+
+msgid "Transcript draft"
+msgstr ""
+
+msgid "Translation draft"
+msgstr ""
+
+msgid "Translation review"
+msgstr ""
+
+msgid "Try again after saving finishes"
+msgstr ""
+
+msgid "Two speakers"
+msgstr ""
+
+msgid "Unapplied text · "
+msgstr ""
+
+msgid "Uncertain match"
+msgstr ""
+
+msgid "Undo addition"
+msgstr ""
+
+msgid "Undo check"
+msgstr ""
+
+msgid "Undo subtitle edit · Ctrl+Z"
+msgstr ""
+
+msgid "Unfinished comment · "
+msgstr ""
+
+msgid "Unlink"
+msgstr ""
+
+msgid "Unlink shared format first"
+msgstr ""
+
+#, python-brace-format
+msgid "Unlink {n} cues and delete format. Each cue retains its sizes."
+msgstr ""
+
+msgid "Unlock required"
+msgstr ""
+
+msgid "Unmatched"
+msgstr ""
+
+msgid "Unpin"
+msgstr ""
+
+msgid "Unregistered comments, review drafts and unfinished replies are not shared. Keeping them reserves the episode for recovery until reopened."
+msgstr ""
+
+msgid "Unsaved"
+msgstr ""
+
+#, python-brace-format
+msgid "Unsupported ASS · {issues}"
+msgstr ""
+
+msgid "Unsupported filter"
+msgstr ""
+
+msgid "Unsupported restore manifest"
+msgstr ""
+
+msgid "Unsupported work file"
+msgstr ""
+
+msgid "Unused selection"
+msgstr ""
+
+#, python-brace-format
+msgid "Update times for {count} comment and save?\n"
+msgid_plural "Update times for {count} comments and save?\n"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Use .subwork for video, notes or multiple tracks"
+msgstr ""
+
+msgid "Use a path relative to the episode"
+msgstr ""
+
+msgid "Use a standalone work file."
+msgstr ""
+
+msgid "Use a unique ID with letters, numbers, hyphens and underscores."
+msgstr ""
+
+msgid "Use backup JSON export for standalone notes"
+msgstr ""
+
+msgid "Use lowercase Latin letters, digits and hyphens in IDs"
+msgstr ""
+
+msgid "Use one line without tags for inline SRT annotations"
+msgstr ""
+
+#, python-brace-format
+msgid "Use playhead as {caption} time"
+msgstr ""
+
+msgid "Use project save"
+msgstr ""
+
+msgid "Use the playhead as the end of the comment range."
+msgstr ""
+
+msgid "Use the playhead as the start of the comment range."
+msgstr ""
+
+msgid "Use the selection as the comment target."
+msgstr ""
+
+msgid "Use the selection as the start and end of a new cue."
+msgstr ""
+
+msgid "Use this order?"
+msgstr ""
+
+msgid "Use time format 00:02.320"
+msgstr ""
+
+msgid "Use unique format names of 1–64 characters"
+msgstr ""
+
+msgid "User edits"
+msgstr ""
+
+msgid "User edits and review"
+msgstr ""
+
+msgid "User review"
+msgstr ""
+
+msgid "Using saved version · Remaining data kept as a copy."
+msgstr ""
+
+#, python-brace-format
+msgid "Verifying history · {current}/{total}"
+msgstr ""
+
+msgid "Version  "
+msgstr ""
+
+msgid "Version changed during save. Keep the draft and reopen."
+msgstr ""
+
+msgid "Version changed externally."
+msgstr ""
+
+msgid "Version changed. Inspect the interrupted save."
+msgstr ""
+
+msgid "Version changed. Reopen it."
+msgstr ""
+
+msgid "Version or review changed during lock check. Retry."
+msgstr ""
+
+msgid "Version or reviews changed while reading. Refresh."
+msgstr ""
+
+msgid "Vertical margin"
+msgstr ""
+
+msgid "Video missing or fingerprint mismatch. Relink from File."
+msgstr ""
+
+#, python-brace-format
+msgid "Video or audio fingerprint mismatch · {file}"
+msgstr ""
+
+msgid "Video order"
+msgstr ""
+
+msgid "Video subtitles"
+msgstr ""
+
+msgid "Video with notes can only be relinked to the same edition"
+msgstr ""
+
+msgid "View changes"
+msgstr ""
+
+msgid "View comments and results."
+msgstr ""
+
+msgid "View comments for a project or language as a whole."
+msgstr ""
+
+msgid "View copy"
+msgstr ""
+
+msgid "View copy · Copy what you need"
+msgstr ""
+
+msgid "View shortcuts and timeline controls."
+msgstr ""
+
+msgid "View the next spectrum range without seeking."
+msgstr ""
+
+msgid "View the preceding spectrum range without seeking."
+msgstr ""
+
+msgid "Wait for saving to finish before adding, deleting, splitting or merging cues"
+msgstr ""
+
+msgid "Wait for saving to finish before using Save as"
+msgstr ""
+
+msgid "Waiting for another task"
+msgstr ""
+
+msgid "When should the cues appear?"
+msgstr ""
+
+msgid "Where should the cue split?"
+msgstr ""
+
+msgid "Withdrawn"
+msgstr ""
+
+msgid "Withdrawn · "
+msgstr ""
+
+msgid "Work already open"
+msgstr ""
+
+msgid "Work file changed"
+msgstr ""
+
+msgid "Work file commit"
+msgstr ""
+
+msgid "Work file fingerprint mismatch"
+msgstr ""
+
+msgid "Work file for another video"
+msgstr ""
+
+msgid "Work fingerprint mismatch"
+msgstr ""
+
+msgid "Work name"
+msgstr ""
+
+msgid "Work.subwork"
+msgstr ""
+
+msgid "Working copy   "
+msgstr ""
+
+msgid "Working copy changed"
+msgstr ""
+
+msgid "Working copy changed externally. Reopen it."
+msgstr ""
+
+#, python-brace-format
+msgid "Working copy {name} · Cues {count} · Warnings {count3}"
+msgstr ""
+
+msgid "Write only what you heard in the notes."
+msgstr ""
+
+msgid "You can manually edit the selected text."
+msgstr ""
+
+msgid "You can undo after applying"
+msgstr ""
+
+msgid "ZIP verification failed"
+msgstr ""
+
+msgid "Zoom 1–4000, loop padding 0–60000 ms"
+msgstr ""
+
+msgid "Zoom in for finer timing."
+msgstr ""
+
+msgid "Zoom out to show twice the duration."
+msgstr ""
+
+msgid "[Previous decision]"
+msgstr ""
+
+#, python-brace-format
+msgid "rain/main · Notices {notices} · Answers {answers} · Unanswered {pending} · Comments {comments} · Manual patches {patches}"
+msgstr ""
+
+msgid "s"
+msgstr ""
+
+#, python-brace-format
+msgid "{action} and save"
+msgstr ""
+
+#, python-brace-format
+msgid "{k} · Registered {revision_id}"
+msgstr ""
+
+#, python-brace-format
+msgid "{k} · {v}"
+msgstr ""
+
+#, python-brace-format
+msgid "{lang} · Cue {number} · {value} cps"
+msgstr ""
+
+#, python-brace-format
+msgid "{lang} · Selected {count}"
+msgstr ""
+
+#, python-brace-format
+msgid "{name} {value} → {value3} {delta} ms · Duration {value5} s"
+msgstr ""
+
+#, python-brace-format
+msgid "{name} · All {count} tracks ({langs})"
+msgstr ""
+
+#, python-brace-format
+msgid "{observation} · {start}–{end} ms · {speed} chars/s"
+msgstr ""
+
+#, python-brace-format
+msgid "{reason}\nBase {revision}\nResponse {response_id}"
+msgstr ""
+
+#, python-brace-format
+msgid "{time} earlier"
+msgstr ""
+
+#, python-brace-format
+msgid "{time} later"
+msgstr ""
+
+#, python-brace-format
+msgid "{title} · All {value} cues"
+msgstr ""
+
+#, python-brace-format
+msgid "{title} · Approvals {count}"
+msgstr ""
+
+#, python-brace-format
+msgid "{title} · Cues {count}"
+msgstr ""
+
+#, python-brace-format
+msgid "{title} · Episodes {count} · Standalone files {count3} · {value}"
+msgstr ""
+
+#, python-brace-format
+msgid "{track_id} · {language} role"
+msgstr ""
+
+#, python-brace-format
+msgid "{track} · {cue_id} · Version {value}\n{reason} · Evidence {evidence}"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} / {count} · Ranges {count3}"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} and {value2} · {value3}"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} cps · "
+msgstr ""
+
+#, python-brace-format
+msgid "{value} s"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} {value2}\n{value3} → {value4} · Saves {count} · Responses {count6} · Track details {count7}"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} · Base {value2} · Reason  "
+msgstr ""
+
+#, python-brace-format
+msgid "{value} · {count} · Total warnings {count3}"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} · {language} ({track_id}) / Base · {value4}\nCues {count} · New pending items {count6} · No automatic alignment\nReason · {reason}\nRegistration saves a new project version."
+msgstr ""
+
+#, python-brace-format
+msgid "{value} – {value2} s · 0–8 kHz"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s"
+msgstr ""
+
+#, python-brace-format
+msgid "{value} – {value2} · {value3} s · {title}"
+msgstr ""
+
+msgid "· 1 track, 1 cue, 2 lines · ASS 48/36 · SRT text matches"
+msgstr ""
+
+msgid "· 2 linked notes · 4 ASS cues · 2 SRT dialogue cues"
+msgstr ""
+
+#, python-brace-format
+msgid "“{value}” shortens from {value2} to {value3}."
+msgstr ""
+
+msgid "← List"
+msgstr ""
+
+msgid "← Previous"
+msgstr ""
+
+msgid "← → Seek by step · Shift 0.1 s · Ctrl 5 s\n, . Step one frame · Space / F7 Play or pause\nF6 Previous 2 s · F8 Play once · F9 Loop or stop\n\n↑ ↓ Previous / next cue · C Comment\nCtrl+Enter Apply text / add comment\nUse F6–F9 when editing text.\nShortcuts pause during IME composition.\n\nTime ↑ ↓ 10 ms · Shift 100 ms · Ctrl 1 ms · Alt 1 frame\nDrag to select · Space+drag to pan · Esc to clear\nF5 Check saved version · Ctrl+W Close · Ctrl+S Save\nCtrl+E Export subtitles · Ctrl+Z / Y Undo / redo"
+msgstr ""
+
+msgid "↑ Swap with previous"
+msgstr ""
+
+msgid "↓ Swap with next"
+msgstr ""
+
+msgid "↳ Go to playhead"
+msgstr ""
+
+msgid "− Auto"
+msgstr ""
+
+msgid "▶ At decision time"
+msgstr ""
+
+msgid "▶ Play range"
+msgstr ""
+
+msgid "✓ Follow playback"
+msgstr ""
+
+msgid "＋ Cue"
+msgstr ""
+
+msgid "＋ New cue"
+msgstr ""
+
+msgid "＋ New cue or Ctrl+Enter to add"
+msgstr ""

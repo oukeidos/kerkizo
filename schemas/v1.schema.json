@@ -1,0 +1,1278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://subwork.invalid/schemas/v1.json",
+  "title": "Subtitle workspace v1",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/snapshot"
+    },
+    {
+      "$ref": "#/$defs/request"
+    },
+    {
+      "$ref": "#/$defs/response"
+    },
+    {
+      "$ref": "#/$defs/patch"
+    },
+    {
+      "$ref": "#/$defs/receipt"
+    }
+  ],
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,95}$",
+      "not": {
+        "type": "string",
+        "pattern": "[\\r\\n]"
+      }
+    },
+    "text": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "digest": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$",
+      "maxLength": 64
+    },
+    "ms": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "range": {
+      "type": "object",
+      "properties": {
+        "start_ms": {
+          "$ref": "#/$defs/ms"
+        },
+        "end_ms": {
+          "$ref": "#/$defs/ms"
+        }
+      },
+      "required": [
+        "start_ms",
+        "end_ms"
+      ],
+      "additionalProperties": false
+    },
+    "identity": {
+      "type": "object",
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,95}$",
+          "not": {
+            "type": "string",
+            "pattern": "[\\r\\n]"
+          }
+        },
+        "unit_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,95}$",
+          "not": {
+            "type": "string",
+            "pattern": "[\\r\\n]"
+          }
+        },
+        "edition_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,95}$",
+          "not": {
+            "type": "string",
+            "pattern": "[\\r\\n]"
+          }
+        },
+        "media_sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "audio_index": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "project_id",
+        "unit_id",
+        "edition_id",
+        "media_sha256",
+        "audio_index"
+      ],
+      "additionalProperties": false
+    },
+    "line": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "type": "string",
+          "pattern": "^[^\\r\\n]*[^\\s\\r\\n][^\\r\\n]*$",
+          "not": {
+            "type": "string",
+            "pattern": "[\\r\\n]"
+          }
+        },
+        "speaker_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "cue": {
+      "type": "object",
+      "properties": {
+        "cue_id": {
+          "$ref": "#/$defs/id"
+        },
+        "display": {
+          "$ref": "#/$defs/range"
+        },
+        "speech": {
+          "$ref": "#/$defs/range"
+        },
+        "layout": {
+          "enum": [
+            "plain",
+            "dialogue"
+          ]
+        },
+        "lines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/line"
+          },
+          "minItems": 1
+        },
+        "origin": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_sha256": {
+                "$ref": "#/$defs/digest"
+              },
+              "locator": {
+                "$ref": "#/$defs/text"
+              }
+            },
+            "required": [
+              "source_sha256",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "cue_id",
+        "display",
+        "layout",
+        "lines"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "layout": {
+                "const": "dialogue"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "lines": {
+                "minItems": 2,
+                "maxItems": 2
+              }
+            }
+          }
+        }
+      ]
+    },
+    "format": {
+      "type": "object",
+      "properties": {
+        "bom": {
+          "type": "boolean"
+        },
+        "newline": {
+          "enum": [
+            "lf",
+            "crlf"
+          ]
+        },
+        "trailing_newlines": {
+          "enum": [
+            0,
+            1,
+            2
+          ]
+        }
+      },
+      "required": [
+        "bom",
+        "newline",
+        "trailing_newlines"
+      ],
+      "additionalProperties": false
+    },
+    "track": {
+      "type": "object",
+      "properties": {
+        "track_id": {
+          "$ref": "#/$defs/id"
+        },
+        "language": {
+          "$ref": "#/$defs/text"
+        },
+        "role": {
+          "enum": [
+            "transcript",
+            "translation",
+            "candidate",
+            "other"
+          ]
+        },
+        "srt_sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "serialization": {
+          "$ref": "#/$defs/format"
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/cue"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "track_id",
+        "language",
+        "role",
+        "srt_sha256",
+        "serialization",
+        "cues"
+      ],
+      "additionalProperties": false
+    },
+    "link": {
+      "type": "object",
+      "properties": {
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "target_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "source_ids",
+        "target_ids"
+      ],
+      "additionalProperties": false
+    },
+    "snapshot": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "subwork.snapshot.v1"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "revision_id": {
+          "$ref": "#/$defs/id"
+        },
+        "duration_ms": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9007199254740991
+        },
+        "tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/track"
+          },
+          "minItems": 0
+        },
+        "links": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/link"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema",
+        "identity",
+        "revision_id",
+        "duration_ms",
+        "tracks",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "base": {
+      "type": "object",
+      "properties": {
+        "revision_id": {
+          "$ref": "#/$defs/id"
+        },
+        "snapshot_sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      },
+      "required": [
+        "revision_id",
+        "snapshot_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "option": {
+      "type": "object",
+      "properties": {
+        "option_id": {
+          "$ref": "#/$defs/id"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "pronunciation": {
+          "$ref": "#/$defs/text"
+        }
+      },
+      "required": [
+        "option_id",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    "item": {
+      "type": "object",
+      "properties": {
+        "item_id": {
+          "$ref": "#/$defs/id"
+        },
+        "kind": {
+          "enum": [
+            "listening",
+            "speaker",
+            "timing",
+            "gap",
+            "translation",
+            "other"
+          ]
+        },
+        "window": {
+          "$ref": "#/$defs/range"
+        },
+        "cue_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "prompt": {
+          "$ref": "#/$defs/text"
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/option"
+          },
+          "minItems": 1
+        },
+        "context": {
+          "$ref": "#/$defs/text"
+        },
+        "blind_first": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "item_id",
+        "kind",
+        "window",
+        "cue_ids",
+        "prompt"
+      ],
+      "additionalProperties": false
+    },
+    "request": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "subwork.request.v1"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "base": {
+          "$ref": "#/$defs/base"
+        },
+        "mode": {
+          "enum": [
+            "queue",
+            "playback",
+            "mixed"
+          ]
+        },
+        "padding": {
+          "type": "object",
+          "properties": {
+            "before_ms": {
+              "$ref": "#/$defs/ms"
+            },
+            "after_ms": {
+              "$ref": "#/$defs/ms"
+            }
+          },
+          "required": [
+            "before_ms",
+            "after_ms"
+          ],
+          "additionalProperties": false
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/item"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "schema",
+        "identity",
+        "request_id",
+        "base",
+        "mode",
+        "padding",
+        "items"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "playback"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "items": {
+                "maxItems": 0
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "items": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "proposal": {
+      "type": "object",
+      "properties": {
+        "track_id": {
+          "$ref": "#/$defs/id"
+        },
+        "text": {
+          "$ref": "#/$defs/text"
+        },
+        "display": {
+          "$ref": "#/$defs/range"
+        }
+      },
+      "required": [
+        "track_id"
+      ],
+      "additionalProperties": false,
+      "anyOf": [
+        {
+          "required": [
+            "text"
+          ]
+        },
+        {
+          "required": [
+            "display"
+          ]
+        }
+      ]
+    },
+    "answer": {
+      "type": "object",
+      "properties": {
+        "answer_id": {
+          "$ref": "#/$defs/id"
+        },
+        "item_id": {
+          "$ref": "#/$defs/id"
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "outcome": {
+          "enum": [
+            "select",
+            "speaker",
+            "none",
+            "partial",
+            "hold",
+            "confirm",
+            "suggest"
+          ]
+        },
+        "option_id": {
+          "$ref": "#/$defs/id"
+        },
+        "relation": {
+          "enum": [
+            "previous",
+            "next",
+            "both",
+            "distinct",
+            "overlap"
+          ]
+        },
+        "heard": {
+          "$ref": "#/$defs/text"
+        },
+        "memo": {
+          "$ref": "#/$defs/text"
+        },
+        "proposals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/proposal"
+          },
+          "minItems": 1
+        },
+        "check_tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "answer_id",
+        "item_id",
+        "outcome"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "select"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "option_id"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "option_id"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "const": "speaker"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "relation"
+            ]
+          },
+          "else": {
+            "not": {
+              "required": [
+                "relation"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "outcome": {
+                "enum": [
+                  "partial",
+                  "suggest"
+                ]
+              }
+            }
+          },
+          "then": {
+            "anyOf": [
+              {
+                "required": [
+                  "memo"
+                ]
+              },
+              {
+                "required": [
+                  "heard"
+                ]
+              },
+              {
+                "required": [
+                  "proposals"
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "note": {
+      "type": "object",
+      "properties": {
+        "note_id": {
+          "$ref": "#/$defs/id"
+        },
+        "at_ms": {
+          "$ref": "#/$defs/ms"
+        },
+        "cue_ids": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "category": {
+          "$ref": "#/$defs/text"
+        },
+        "memo": {
+          "$ref": "#/$defs/text"
+        },
+        "window": {
+          "$ref": "#/$defs/range"
+        },
+        "proposals": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/proposal"
+          },
+          "minItems": 1
+        },
+        "check_tracks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/id"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "note_id",
+        "at_ms",
+        "cue_ids",
+        "category",
+        "memo"
+      ],
+      "additionalProperties": false
+    },
+    "response": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "subwork.response.v1"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "request_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "response_id": {
+          "$ref": "#/$defs/id"
+        },
+        "status": {
+          "enum": [
+            "draft",
+            "submitted"
+          ]
+        },
+        "answers": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/answer"
+          },
+          "minItems": 0
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/note"
+          },
+          "minItems": 0
+        },
+        "resume_ms": {
+          "$ref": "#/$defs/ms"
+        },
+        "supersedes": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "schema",
+        "identity",
+        "request_id",
+        "request_sha256",
+        "response_id",
+        "status",
+        "answers",
+        "notes"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "review"
+            },
+            "response_id": {
+              "$ref": "#/$defs/id"
+            },
+            "response_sha256": {
+              "$ref": "#/$defs/digest"
+            },
+            "entry_id": {
+              "$ref": "#/$defs/id"
+            }
+          },
+          "required": [
+            "kind",
+            "response_id",
+            "response_sha256",
+            "entry_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "external_srt",
+                "source",
+                "agent",
+                "user"
+              ]
+            },
+            "locator": {
+              "$ref": "#/$defs/text"
+            },
+            "sha256": {
+              "$ref": "#/$defs/digest"
+            }
+          },
+          "required": [
+            "kind",
+            "locator"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "issue": {
+      "type": "object",
+      "properties": {
+        "issue_id": {
+          "$ref": "#/$defs/id"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        },
+        "decision": {
+          "enum": [
+            "change",
+            "keep",
+            "defer"
+          ]
+        },
+        "reason": {
+          "$ref": "#/$defs/text"
+        },
+        "certainty": {
+          "enum": [
+            "confirmed",
+            "tentative",
+            "unresolved"
+          ]
+        }
+      },
+      "required": [
+        "issue_id",
+        "evidence",
+        "decision",
+        "reason"
+      ],
+      "additionalProperties": false
+    },
+    "operation": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "update"
+            },
+            "before": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1,
+              "maxItems": 1
+            },
+            "after": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1,
+              "maxItems": 1
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "insert"
+            },
+            "before": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 0,
+              "maxItems": 0
+            },
+            "after": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1
+            },
+            "left_id": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "right_id": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/id"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after",
+            "left_id",
+            "right_id"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "delete"
+            },
+            "before": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1,
+              "maxItems": 1
+            },
+            "after": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 0,
+              "maxItems": 0
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "merge"
+            },
+            "before": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 2
+            },
+            "after": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1,
+              "maxItems": 1
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "split"
+            },
+            "before": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 1,
+              "maxItems": 1
+            },
+            "after": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/cue"
+              },
+              "minItems": 2
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op_id": {
+              "$ref": "#/$defs/id"
+            },
+            "issue_ids": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/id"
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "track_id": {
+              "$ref": "#/$defs/id"
+            },
+            "op": {
+              "const": "format"
+            },
+            "before": {
+              "$ref": "#/$defs/format"
+            },
+            "after": {
+              "$ref": "#/$defs/format"
+            }
+          },
+          "required": [
+            "op_id",
+            "issue_ids",
+            "track_id",
+            "op",
+            "before",
+            "after"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "patch": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "subwork.patch.v1"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "patch_id": {
+          "$ref": "#/$defs/id"
+        },
+        "base": {
+          "$ref": "#/$defs/base"
+        },
+        "next_revision_id": {
+          "$ref": "#/$defs/id"
+        },
+        "issues": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/issue"
+          },
+          "minItems": 1
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/operation"
+          },
+          "minItems": 0
+        },
+        "link_changes": {
+          "type": "object",
+          "properties": {
+            "remove": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/link"
+              },
+              "minItems": 0
+            },
+            "add": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/link"
+              },
+              "minItems": 0
+            }
+          },
+          "required": [
+            "remove",
+            "add"
+          ],
+          "additionalProperties": false
+        },
+        "reverts_patch_id": {
+          "$ref": "#/$defs/id"
+        }
+      },
+      "required": [
+        "schema",
+        "identity",
+        "patch_id",
+        "base",
+        "next_revision_id",
+        "issues",
+        "operations",
+        "link_changes"
+      ],
+      "additionalProperties": false
+    },
+    "receipt": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "subwork.receipt.v1"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "patch_id": {
+          "$ref": "#/$defs/id"
+        },
+        "patch_sha256": {
+          "$ref": "#/$defs/digest"
+        },
+        "base": {
+          "$ref": "#/$defs/base"
+        },
+        "result": {
+          "$ref": "#/$defs/base"
+        },
+        "qa_sha256": {
+          "$ref": "#/$defs/digest"
+        }
+      },
+      "required": [
+        "schema",
+        "identity",
+        "patch_id",
+        "patch_sha256",
+        "base",
+        "result",
+        "qa_sha256"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

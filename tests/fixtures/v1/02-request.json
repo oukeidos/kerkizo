@@ -1,0 +1,73 @@
+{
+  "schema": "subwork.request.v1",
+  "identity": {
+    "project_id": "demo",
+    "unit_id": "main",
+    "edition_id": "cut-a",
+    "audio_index": 0,
+    "media_sha256": "767c65e1ef642dd32747defbadcf91ead72f111d6980e282d9f2a3f03705fd44"
+  },
+  "request_id": "ask1",
+  "base": {
+    "revision_id": "rev1",
+    "snapshot_sha256": "8df559528be4b361c99039bee68643cb9b964236fb88cad1413b46264d51ad93"
+  },
+  "mode": "mixed",
+  "padding": {
+    "before_ms": 1000,
+    "after_ms": 1000
+  },
+  "items": [
+    {
+      "item_id": "color",
+      "kind": "listening",
+      "window": {
+        "start_ms": 1000,
+        "end_ms": 2100
+      },
+      "cue_ids": [
+        "j1",
+        "j2",
+        "k1"
+      ],
+      "prompt": "Which color do you hear?",
+      "blind_first": true,
+      "options": [
+        {
+          "option_id": "blue",
+          "text": "青い",
+          "pronunciation": "아오이"
+        },
+        {
+          "option_id": "red",
+          "text": "赤い",
+          "pronunciation": "아카이"
+        }
+      ]
+    },
+    {
+      "item_id": "voice",
+      "kind": "speaker",
+      "window": {
+        "start_ms": 1610,
+        "end_ms": 2100
+      },
+      "cue_ids": [
+        "j2"
+      ],
+      "prompt": "Is this the same speaker as before?"
+    },
+    {
+      "item_id": "name",
+      "kind": "listening",
+      "window": {
+        "start_ms": 6300,
+        "end_ms": 7100
+      },
+      "cue_ids": [
+        "j4"
+      ],
+      "prompt": "Write what you hear."
+    }
+  ]
+}
