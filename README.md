@@ -1,12 +1,22 @@
 # Kerkizo
 
-**Translate a film with your AI coding agent.** Give instructions in plain language, watch the film in Kerkizo and make the calls that depend on what you see and hear. Your agent can work from the lines you’ve translated, follow up on comments you leave in a scene and bring you back to the passages it changed.
+**Review and revise subtitles with your AI coding agent in one shared project.**
+
+Kerkizo grew out of subtitling films with Codex and the latest frontier models. Each round of review meant creating and tracking temporary files for drafts, questions, replies and corrections. Even a short answer had to be matched to the right line in the right draft.
 
 ![Kerkizo showing a lighthouse scene and a listening question. The translator has selected “Fifteen seconds” and added a note from the field log.](docs/images/lantern-point.png)
 
 *Two transcripts disagree on a number. You can replay the line and give your agent an answer right where the question came up.*
 
-You work in the Linux desktop app. Your agent works on the same project through the [CLI](docs/cli-reference.md) and [Python API](docs/review-api.md). When a job calls for a custom check, the agent can read the [source code](src/kerkizo/), write a script and run it for you.
+## How you work together
+
+Kerkizo is designed around the handoff. You can fix a line yourself, leave a comment for your agent or answer a question about what you heard. When your agent picks up the project, it can see which lines you changed and which still need its attention.
+
+- **You review in the Linux desktop GUI.** Give your agent instructions in plain language, then play the video and check its changes against what you see and hear.
+- **Your agent works through the [CLI](docs/cli-reference.md) and [Python API](docs/review-api.md).** It can read the [source code](src/kerkizo/), write a script for a particular job and run it for you.
+- **You [take turns editing](docs/review-api.md#write-turns).** You save and close the film or episode. Your agent picks up that version and hands the revisions back for review. This way, you avoid having to merge simultaneous edits to the same scene.
+
+Kerkizo leaves the AI work to your external coding agent. This avoids duplicating the agent’s features in the editor and lets you use new models and tools as your agent adds support for them.
 
 ## Getting started
 
