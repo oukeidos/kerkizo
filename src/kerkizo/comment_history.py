@@ -2,7 +2,7 @@
 
 from copy import deepcopy
 
-from .formats import canonical, index, sha
+from .formats import bounds, canonical, index, names, sha
 
 
 def collect_notes(rows, request, origin, head, files, cues):
@@ -107,16 +107,31 @@ def resolve_notes(notes, past, reviews):
     return notes
 
 
-def touches(target, changes):
-    keys = set(target.get("cue_ids", []))
+def latest_cue_edit(target, start, decision, edits):
+    """Follow explicit descendants from the request, including the decision edit."""
+    keys = set(target["cue_ids"])
+    tracks = target.get("check_tracks", [])
+    latest = None
+    # History is newest first. Advance one revision at a time so a later
+    # relationship never makes an earlier edit to a different cue count.
+    for pos in range(start, -1, -1):
+        for edit, changed in edits[pos]:
+            if tracks and edit["track_id"] not in tracks:
+                continue
+            if edit["lineage"]:
+                keys.update(
+                    {e["child_id"] for e in edit["lineage"] if e["parent_id"] in keys}
+                )
+            if pos < decision and not keys.isdisjoint(changed):
+                latest = pos
+    return latest
+
+
+def touches_scope(target, changes):
     tracks = target.get("check_tracks", [])
     window = target.get("window")
-    for tid, ids, spans in changes:
+    for tid, spans in changes:
         if tracks and tid not in tracks:
-            continue
-        if keys:
-            if ids & keys:
-                return True
             continue
         if target.get("category") in ("scope/track", "scope/unit"):
             return True
@@ -133,24 +148,33 @@ def annotate(reviews, past, read):
     lookup = decisions(past)
     if not lookup:
         return [dict(row, decisions={}) for row in reviews]
-    from .formats import bounds
 
+    # Cue targets only need patch metadata. Load the old time spans lazily
+    # for reviews of a point, interval, track or entire unit.
+    revisions = {}
+    positions = {}
+    edits = []
+    for pos, patch in enumerate(past):
+        revisions[patch["base"]["revision_id"]] = pos
+        positions[patch["patch_id"]] = pos
+        edits.append(
+            [(e, set(e["remove"]) | set(names(e["put"]))) for e in patch["edits"]]
+        )
     affected = {}
 
-    def affected_by(p):
-        pid = p["patch_id"]
-        if pid not in affected:
+    def spans_at(pos):
+        if pos not in affected:
             changes = []
-            if p["edits"]:
+            p = past[pos]
+            if edits[pos]:
                 before = index(read(p["base"]["revision_id"]))
-                for e in p["edits"]:
-                    ids = set(e["remove"]) | {c["cue_id"] for c in e["put"]}
+                for e, ids in edits[pos]:
                     spans = [bounds(c) for c in e["put"]] + [
                         bounds(before[k]) for k in ids if k in before
                     ]
-                    changes.append((e["track_id"], ids, spans))
-            affected[pid] = changes
-        return affected[pid]
+                    changes.append((e["track_id"], spans))
+            affected[pos] = changes
+        return affected[pos]
 
     result = []
     for row in reviews:
@@ -163,16 +187,28 @@ def annotate(reviews, past, read):
             for k, d in resolved.items():
                 if d["decision"] == "defer":
                     continue
-                for p in past:
-                    if p["patch_id"] == d.get("closed_by", d["patch_id"]):
-                        break
-                    if touches(targets[k], affected_by(p)):
-                        resolved[k] = dict(
-                            d,
-                            decision="recheck",
-                            previous=d["decision"],
-                            affected_by=p["patch_id"],
-                        )
-                        break
+                decision = positions[d.get("closed_by", d["patch_id"])]
+                if decision == 0:
+                    continue
+                target = targets[k]
+                if target.get("cue_ids"):
+                    start = revisions[row["request"]["base"]["revision_id"]]
+                    latest = latest_cue_edit(target, start, decision, edits)
+                else:
+                    latest = next(
+                        (
+                            i
+                            for i in range(decision)
+                            if touches_scope(target, spans_at(i))
+                        ),
+                        None,
+                    )
+                if latest is not None:
+                    resolved[k] = dict(
+                        d,
+                        decision="recheck",
+                        previous=d["decision"],
+                        affected_by=past[latest]["patch_id"],
+                    )
         result.append(dict(row, decisions=resolved))
     return result
