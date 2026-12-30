@@ -2,7 +2,8 @@
 
 ## Unreleased
 
-- With libmpv 0.37 or later, the editor now reads 60 seconds ahead and refills when 10 seconds remain to reduce frequent disk reads. Each player budgets 1 GiB for read-ahead and 512 MiB for recent media so nearby rewinds can reuse the cache. Older versions keep their default buffering.
+- With libmpv 0.37 or later, the editor normally reads 60 seconds ahead and refills when 10 seconds remain. Each player budgets 1 GiB for read-ahead and 512 MiB for recent media so nearby rewinds can reuse the cache. Older versions keep their default buffering.
+- When playing a sequence of changes, the editor reads less for isolated ranges. Short ranges use 8 seconds of read-ahead. Ranges within 10 seconds of each other share the normal buffer. Stopping at the end of a review no longer needs a full minute of new media. Ordinary playback restores the normal buffer.
 
 ## 0.1.1 · 2026-12-30
 

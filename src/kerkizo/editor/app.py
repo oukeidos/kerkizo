@@ -24,7 +24,7 @@ from .diagnostics import describe as diagnostic
 from .gestures import Gestures
 from .hints import Hints
 from .inbox import Inbox
-from .player import Player
+from .player import NORMAL_BUFFER, Player, change_buffer
 from .save_job import SaveJob
 from .session import Session, normalize_newlines
 from .style import style
@@ -2063,9 +2063,11 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             self.seek(0)
             self.player.cmd("set", "pause", "no")
         else:
+            if self.player.prop("pause") == "yes":
+                self.player.set_read_ahead(NORMAL_BUFFER)
             self.player.cmd("cycle", "pause")
 
-    def seek(self, ms):
+    def seek(self, ms, *, read_ahead=NORMAL_BUFFER):
         if getattr(self, "slide_source", 0):
             GLib.source_remove(self.slide_source)
             self.slide_source = 0
@@ -2073,6 +2075,8 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
         self.stop_motion()
         self.at = max(0, min(round(ms), self.s.limit))
         if self.player and self.ready:
+            if read_ahead is not None:
+                self.player.set_read_ahead(read_ahead)
             self.player.cmd("seek", self.at / 1000, "absolute+exact")
         self.follow()
         self.live_point()
@@ -2097,10 +2101,10 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             raise ValueError(tr("Check range"))
         self.play_region(max(0, l - pad), min(self.s.limit, r + pad), repeat)
 
-    def play_region(self, l, r, repeat):
+    def play_region(self, l, r, repeat, *, read_ahead=NORMAL_BUFFER):
         if not self.ready:
             raise ValueError(tr("Preparing video"))
-        self.seek(l)
+        self.seek(l, read_ahead=read_ahead)
         self.region = (l, r, repeat)
         if repeat:
             self.player.cmd("set", "ab-loop-a", l / 1000)
@@ -2108,16 +2112,27 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             self.loop_button.set_label(tr("Stop loop"))
         self.player.cmd("set", "pause", "no")
 
-    def play_changes(self, spans):
+    def play_changes(self, spans, *, previous_end=None):
         if self.blind or not spans:
             raise ValueError(tr("No changed ranges to play"))
-        self.play_region(*spans[0], False)
+        self.play_region(
+            *spans[0], False, read_ahead=change_buffer(spans, previous_end)
+        )
         self.review_queue = spans[1:]
         self.status.set_text(
             tr("Playing changes · {count} left · F7 to stop").format(
                 count=len(self.review_queue)
             )
         )
+
+    def _finish_region(self):
+        self.player.cmd("set", "pause", "yes")
+        end = self.region[1]
+        if self.review_queue and not self.blind:
+            self.play_changes(self.review_queue, previous_end=end)
+        else:
+            # An ordinary seek here would read another minute while paused.
+            self.seek(end, read_ahead=None)
 
     def repeat(self):
         if self.region and self.region[2]:
@@ -2353,11 +2368,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
                 and not self.region[2]
                 and (self.at >= self.region[1] or p.prop("eof-reached") == "yes")
             ):
-                p.cmd("set", "pause", "yes")
-                if getattr(self, "review_queue", None) and not self.blind:
-                    self.play_changes(self.review_queue)
-                else:
-                    self.seek(self.region[1])
+                self._finish_region()
         if self.placement.check.get_active():
             self.placement.sync()
         paused = p.prop("pause") == "yes"

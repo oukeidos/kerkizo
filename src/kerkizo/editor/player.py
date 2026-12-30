@@ -2,6 +2,7 @@
 
 import ctypes as C
 import locale
+import math
 import subprocess as sp
 from collections import deque
 from threading import Event, Thread
@@ -49,6 +50,22 @@ def check(code):
 
 # mpv 0.37 (client API 2.2) first honors the refill threshold for cache-secs.
 MIN_CACHE_API = (2 << 16) | 2
+NORMAL_BUFFER = (60, 10)  # Seconds ahead, seconds remaining before refill.
+
+
+def change_buffer(spans, previous_end):
+    """Keep nearby changes in one read, including the last range of a group."""
+    start, end = spans[0]
+    gap = NORMAL_BUFFER[1] * 1000
+    if previous_end is not None and start - previous_end <= gap:
+        return NORMAL_BUFFER
+    if len(spans) > 1 and spans[1][0] - end <= gap:
+        return NORMAL_BUFFER
+    if previous_end is None and len(spans) == 1:
+        return NORMAL_BUFFER
+    # Leave a second beyond the refill threshold for rounding and decoder lead.
+    ahead = max(8, math.ceil((end - start) / 1000) + 3)
+    return (ahead, 2) if ahead < NORMAL_BUFFER[0] else NORMAL_BUFFER
 
 
 def _cache_options():
@@ -56,8 +73,8 @@ def _cache_options():
         return {}
     return {
         "cache": "yes",
-        "cache-secs": "60",
-        "demuxer-hysteresis-secs": "10",
+        "cache-secs": str(NORMAL_BUFFER[0]),
+        "demuxer-hysteresis-secs": str(NORMAL_BUFFER[1]),
         "demuxer-max-bytes": "1GiB",
         "demuxer-max-back-bytes": "512MiB",
     }
@@ -68,6 +85,7 @@ class Player:
         locale.setlocale(locale.LC_NUMERIC, "C")
         self.stream_thread = None
         self.buffer = None
+        self._read_ahead = NORMAL_BUFFER
         self.h = create()
         for k, v in dict(
             vo="libmpv",
@@ -92,6 +110,19 @@ class Player:
 
     def cmd(self, *args):
         check(command(self.h, (S * (len(args) + 1))(*(str(a).encode() for a in args))))
+
+    def set_read_ahead(self, profile):
+        if profile == self._read_ahead or client_api_version() < MIN_CACHE_API:
+            return
+        ahead, refill = profile
+        # Keep the threshold below the target throughout the transition.
+        if ahead > self._read_ahead[0]:
+            self.cmd("set", "cache-secs", ahead)
+        if refill != self._read_ahead[1]:
+            self.cmd("set", "demuxer-hysteresis-secs", refill)
+        if ahead < self._read_ahead[0]:
+            self.cmd("set", "cache-secs", ahead)
+        self._read_ahead = profile
 
     def prop(self, name):
         p = get(self.h, name.encode())
