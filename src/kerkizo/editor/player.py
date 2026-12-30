@@ -28,6 +28,7 @@ def bind(name, result, *args):
     return fn
 
 
+client_api_version = bind("client_api_version", C.c_ulong)
 create = bind("create", P)
 option = bind("set_option_string", C.c_int, P, S, S)
 init = bind("initialize", C.c_int, P)
@@ -44,6 +45,22 @@ destroy = bind("terminate_destroy", None, P)
 def check(code):
     if code < 0:
         raise RuntimeError("mpv error " + str(code))
+
+
+# mpv 0.37 (client API 2.2) first honors the refill threshold for cache-secs.
+MIN_CACHE_API = (2 << 16) | 2
+
+
+def _cache_options():
+    if client_api_version() < MIN_CACHE_API:
+        return {}
+    return {
+        "cache": "yes",
+        "cache-secs": "60",
+        "demuxer-hysteresis-secs": "10",
+        "demuxer-max-bytes": "1GiB",
+        "demuxer-max-back-bytes": "512MiB",
+    }
 
 
 class Player:
@@ -63,6 +80,7 @@ class Player:
                 "osc": "no",
                 "osd-level": "0",
             },
+            **_cache_options(),
             **({"ao": "null"} if silent else {}),
         ).items():
             check(option(self.h, k.encode(), v.encode()))

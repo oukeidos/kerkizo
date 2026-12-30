@@ -1,5 +1,9 @@
 # Kerkizo changelog
 
+## Unreleased
+
+- With libmpv 0.37 or later, the editor now reads 60 seconds ahead and refills when 10 seconds remain to reduce frequent disk reads. Each player budgets 1 GiB for read-ahead and 512 MiB for recent media so nearby rewinds can reuse the cache. Older versions keep their default buffering.
+
 ## 0.1.1 · 2026-12-30
 
 - Protected unapplied subtitle text and timing from Redo, including after draft recovery.
