@@ -1,6 +1,6 @@
 # Kerkizo changelog
 
-## Unreleased
+## 0.1.2 · 2026-12-30
 
 - Reduced disk activity during playback, especially when reviewing widely spaced changes (libmpv 0.37 or later).
 - The spectrogram reads less data and shows short audio gaps more accurately.

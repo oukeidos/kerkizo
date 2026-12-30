@@ -4,7 +4,7 @@ build-backend = "uv_build"
 
 [project]
 name = "kerkizo"
-version = "0.1.1"
+version = "0.1.2"
 description = "Local subtitle editor and v3 review tools"
 readme = "README.md"
 license = "MIT"
