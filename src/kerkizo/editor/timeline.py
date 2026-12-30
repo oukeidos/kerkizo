@@ -52,6 +52,8 @@ def surface_for(key, limit, cancelled):
 
 
 class Timeline:
+    prefetch_tiles = True
+
     def width(self):
         return max(1, self.canvas.get_width()) * 1000 / self.zoom
 
@@ -151,7 +153,9 @@ class Timeline:
         size = 12000 * stride
         first = int(self.start // size) * size
         stop = min(self.s.limit, math.ceil(self.start + span))
-        window = (stride, first, math.ceil(stop / size))
+        # Isolated review ranges jump away before either neighbor is needed.
+        prefetch = self.prefetch_tiles or not self.following
+        window = (stride, first, math.ceil(stop / size), prefetch)
         if not force and window == self.tile_window:
             return
         self.tile_window = window
@@ -166,8 +170,9 @@ class Timeline:
         )
         visible = [(*prefix, x) for x in range(first, stop, size)]
         end = first + len(visible) * size
+        neighbors = (end, first - size) if prefetch else ()
         self.wanted = visible + [
-            (*prefix, x) for x in (end, first - size) if 0 <= x < self.s.limit
+            (*prefix, x) for x in neighbors if 0 <= x < self.s.limit
         ]
         self.visible_tiles = visible
         self.spec = self.cached_specs.get(visible[0]) if visible else None

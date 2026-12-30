@@ -10,7 +10,7 @@ import numpy as np
 from ..formats import digest
 from ..store import stamp
 
-VERSION = b"peaks-5ms-v1"
+VERSION = b"peaks-5ms-v2"
 LIMIT = 128
 
 

@@ -2064,6 +2064,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
             self.player.cmd("set", "pause", "no")
         else:
             if self.player.prop("pause") == "yes":
+                self.prefetch_tiles = True
                 self.player.set_read_ahead(NORMAL_BUFFER)
             self.player.cmd("cycle", "pause")
 
@@ -2076,6 +2077,7 @@ class Editor(Hints, Updates, Gestures, Timeline, Inbox, Comments, CommentLane):
         self.at = max(0, min(round(ms), self.s.limit))
         if self.player and self.ready:
             if read_ahead is not None:
+                self.prefetch_tiles = read_ahead == NORMAL_BUFFER
                 self.player.set_read_ahead(read_ahead)
             self.player.cmd("seek", self.at / 1000, "absolute+exact")
         self.follow()

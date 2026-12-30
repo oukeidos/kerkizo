@@ -207,33 +207,55 @@ class Player:
         self.buffer = None
 
 
-def spectrum(path, index, start, length, channel="mono"):
-    # ffmpeg rebases PTS to input start, fills timestamp gaps before cropping.
+def _samples(path, index, start, length, channel):
+    """Decode mono PCM on the container clock, correcting gaps at 5 ms resolution."""
     pan = channel_filter(channel)
-    data = sp.check_output(
-        [
-            "ffmpeg",
-            "-v",
-            "error",
-            *(["-ss", str(start - 120)] if start > 120 else []),
-            "-i",
-            str(path),
-            "-map",
-            f"0:a:{index}",
-            "-af",
-            pan + "aresample=24000:async=1:first_pts=0",
-            "-ss",
-            str(min(start, 120)),
-            "-t",
-            str(length),
-            "-ac",
-            "1",
-            "-f",
-            "f32le",
-            "-",
-        ]
-    )
-    samples = np.frombuffer(data, "<f4")
+
+    def decode(seek, guard=""):
+        return sp.check_output(
+            [
+                "ffmpeg",
+                "-v",
+                "error",
+                *(["-ss", str(seek)] if seek else []),
+                "-i",
+                str(path),
+                "-map",
+                f"0:a:{index}",
+                "-af",
+                guard + pan + "aresample=24000:async=1:first_pts=0:min_hard_comp=0.005",
+                "-ss",
+                str(start - seek),
+                "-t",
+                str(length),
+                "-ac",
+                "1",
+                "-f",
+                "f32le",
+                "-",
+            ]
+        )
+
+    # Seek near the tile, retaining a second of decoder warm-up even if the
+    # first packet arrives late. A long GOP can land *after* the requested
+    # audio. Reject that seek before aresample can fill the omission with
+    # silence. Move rejected frames past the trim bound to stop immediately.
+    if start > 5:
+        cut = math.ceil(2 + length) + 1
+        guard = f"asetpts='if(lte(STARTPTS*TB,1),PTS,{cut + 1}/TB)',atrim=end={cut},"
+        try:
+            data = decode(start - 2, guard)
+        except sp.CalledProcessError:
+            # Some demuxers fail outright when seeking near the end.
+            data = b""
+        if data:
+            return data
+    # Use the original long lead-in for uncertain seeks and near the origin.
+    return decode(max(0, start - 120))
+
+
+def spectrum(path, index, start, length, channel="mono"):
+    samples = np.frombuffer(_samples(path, index, start, length, channel), "<f4")
     frames = np.lib.stride_tricks.sliding_window_view(np.pad(samples, (288, 288)), 576)[
         ::120
     ]
